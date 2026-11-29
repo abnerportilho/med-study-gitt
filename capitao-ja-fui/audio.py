@@ -205,26 +205,14 @@ for S_ in SCENES:
                 x = decay(sine(note([72, 76, 79, 84][k % 4]), 0.3), 8) * 0.12; j = int((3.2 + k * 0.2) * SR); m[j:j + len(x)] += x[: len(m) - j]
         if S_ is SCENES[8]:  # cena 9: música para no aviso do banco
             m[int(5.4 * SR):] = 0
-        add(st, m)
+        add(st, m, 0.55)
     for (t0, name, g) in S_["sfx"]:
         add(st + t0, S(name), g)
-    # balbucio de vozes (estilo HQ animada)
-    pitch = {"ed": 135, "em": 235, "li": 195, "att": 250, "sen": 260, "phone": 170, "nar": 85}
-    for b in S_["balloons"]:
-        who = b["who"]; f0 = pitch.get(who, 180)
-        n_syl = max(1, int(len(b["text"]) / 3.2))
-        dur = min(b["t1"] - b["t0"] - 0.2, 0.25 + len(b["text"]) * 0.045)
-        rr = random.Random(hash(b["text"]) & 0xffff)
-        for k in range(n_syl):
-            t0 = b["t0"] + 0.1 + k * dur / n_syl
-            sd = dur / n_syl * 0.85
-            f = f0 * (1 + rr.uniform(-0.12, 0.18))
-            t = tt(sd)
-            form = rr.choice([(700, 1200), (400, 2000), (300, 900), (500, 1700)])
-            x = sum(np.sin(2 * np.pi * f * h * t) * (1.0 / h) * (1.5 if abs(f * h - form[0]) < 200 or abs(f * h - form[1]) < 300 else 0.4) for h in range(1, 12))
-            x = env(x, 0.01, 0.03) * (0.06 if who != "nar" else 0.08)
-            if who == "phone": x = np.clip(x * 3, -0.08, 0.08)
-            add(st + t0, x)
+    for b in S_["balloons"]:  # dublagem (Piper local)
+        if b.get("vfile"):
+            with wave.open(b["vfile"]) as w:
+                v = np.frombuffer(w.readframes(w.getnframes()), np.int16) / 32768
+            add(st + b["t0"] + 0.1, v, 1.6)
 
 mix = mix / (np.max(np.abs(mix)) + 1e-9) * 0.89
 pcm = (mix * 32767).astype(np.int16)

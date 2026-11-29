@@ -22,9 +22,14 @@ def sfx(t, name, gain=1.0):
     SCENES[-1]["sfx"].append((t, name, gain))
 
 
+import json, os
+VOZ = json.load(open(os.path.join(HERE, "vozes", "index.json"))) if os.path.exists(os.path.join(HERE, "vozes", "index.json")) else {}
+
+
 def speaking(bs, who, t):
     for b in bs:
-        if b["who"] == who and b["t0"] + 0.1 <= t < min(b["t1"], b["t0"] + 0.25 + len(b["text"]) * 0.045):
+        dv = b.get("vdur") or len(b["text"]) * 0.045 + 0.15
+        if b["who"] == who and b["t0"] + 0.1 <= t < min(b["t1"], b["t0"] + 0.1 + dv):
             return True
     return False
 
@@ -314,7 +319,7 @@ def s01(t, S):
 say(0.4, 8.0, "nar", "EXISTEM HOMENS CAPAZES DE VOAR.", 540, 150, style="caption", maxw=860, fs=50)
 say(2.2, 8.0, "nar", "HOMENS CAPAZES DE DESTRUIR PLANETAS.", 540, 290, style="caption", maxw=860, fs=50)
 say(4.2, 8.0, "nar", "E EXISTE UM HOMEM CAPAZ DE ESTAR EM QUALQUER LUGAR DO MUNDO!", 540, 470, style="caption", maxw=860, fs=50)
-say(7.0, 10.0, "ed", "QUALQUER LUGAR TAMBÉM É EXAGERO, NÉ, PARCEIRO?", 640, 760, tail=(-120, 220))
+say(7.0, 10.0, "ed", "QUALQUER LUGAR AÍ JÁ É FORÇAÇÃO DE BARRA, NÉ, CUMPADI?", 640, 760, tail=(-120, 220))
 sfx(0.0, "epic_start")
 sfx(6.8, "scratch")
 sfx(10.0, "hit")
@@ -377,9 +382,9 @@ def s02(t, S):
 
 
 say(0.4, 3.6, "phone", "CAPITÃO! PRECISAMOS DE VOCÊ! PARIS ESTÁ SENDO ATACADA!", 560, 330, tail=(-40, 300), style="phone", maxw=760)
-say(3.8, 5.4, "ed", "PARIS?", 540, 330, tail=(0, 180), style="shout", fs=80)
-say(6.5, 8.4, "ed", "SERVE ESSA?", 330, 820, tail=(-60, 200))
-say(8.5, 11.5, "att", "VAI PAGAR OS TRÊS SALGADOS QUE TÁ DEVENDO?", 640, 620, tail=(140, 220), maxw=700)
+say(3.8, 5.4, "ed", "PARIS?! COÉ?", 540, 330, tail=(0, 180), style="shout", fs=80)
+say(6.5, 8.4, "ed", "SERVE ESSA AQUI, MERMÃO?", 330, 820, tail=(-60, 200))
+say(8.5, 11.5, "att", "AÍ, MALANDRO! VAI PAGAR OS TRÊS SALGADO QUE TU TÁ PENDURADO?", 640, 620, tail=(140, 220), maxw=700)
 sfx(0.0, "ring")
 sfx(4.6, "charge")
 sfx(5.5, "puf")
@@ -442,7 +447,7 @@ def s03(t, S):
 
 
 say(0.5, 5.0, "nar", "SEU PODER NÃO POSSUI LIMITES GEOGRÁFICOS. APENAS FINANCEIROS.", 540, 300, style="caption", maxw=860, fs=56)
-say(8.6, 12.0, "ed", "NASCI COM O PODER DE UM DEUS E O LIMITE DE UM ESTAGIÁRIO.", 540, 260, tail=(0, 260), maxw=820, fs=58)
+say(8.6, 12.0, "ed", "NASCI COM PODER DE DEUS E LIMITE DE ESTAGIÁRIO, PAI. TÁ DE SACANAGEM.", 540, 260, tail=(0, 260), maxw=820, fs=58)
 sfx(0.5, "lock")
 sfx(0.85, "lock")
 sfx(1.2, "lock")
@@ -503,12 +508,12 @@ def s04(t, S):
     return img
 
 
-say(0.6, 2.9, "em", "EDMILSON! TU NÃO DISSE QUE IA SALVAR O MUNDO?", 660, 330, tail=(80, 360), maxw=760)
-say(2.9, 5.3, "ed", "TÔ ESPERANDO UMA OPORTUNIDADE INTERNACIONAL.", 400, 500, tail=(-80, 300), maxw=700)
-say(5.3, 7.0, "em", "SALVA A CONTA DE LUZ PRIMEIRO!", 680, 300, tail=(100, 380), style="shout", maxw=640)
-say(7.0, 8.5, "ed", "ISSO É UMA AMEAÇA?", 330, 400, tail=(-40, 320))
-say(8.5, 10.1, "em", "É UM AVISO DE CORTE.", 720, 400, tail=(80, 300))
-say(10.6, 13.0, "em", "DESGRAÇADO! ATÉ PRA DISCUTIR TU USA ESSE PODER!", 560, 420, tail=(200, 360), style="shout", maxw=700)
+say(0.6, 2.9, "em", "Ô EDMILSON! TU NÃO TAVA DE CAÔ QUE IA SALVAR O MUNDO?", 660, 330, tail=(80, 360), maxw=760)
+say(2.9, 5.3, "ed", "TÔ NO AGUARDO DE UMA PARADA INTERNACIONAL, MOZÃO.", 400, 500, tail=(-80, 300), maxw=700)
+say(5.3, 7.0, "em", "SALVA A CONTA DE LUZ PRIMEIRO, VACILÃO!", 680, 300, tail=(100, 380), style="shout", maxw=640)
+say(7.0, 8.5, "ed", "QUAL FOI? TÁ ME AMEAÇANDO?", 330, 400, tail=(-40, 320))
+say(8.5, 10.1, "em", "É AVISO DE CORTE, MEU FILHO.", 720, 400, tail=(80, 300))
+say(10.6, 13.0, "em", "DESGRAÇADO! ATÉ PRA DISCUTIR TU METE O PÉ COM ESSE PODER!", 560, 420, tail=(200, 360), style="shout", maxw=700)
 sfx(0.1, "door")
 sfx(5.6, "whoosh")
 sfx(10.15, "puf")
@@ -550,12 +555,12 @@ def s05(t, S):
     return img
 
 
-say(0.8, 3.6, "ed", "AMOR, PRECISO DE UM INVESTIMENTO PRA CONHECER PARIS.", 420, 380, tail=(-100, 360), maxw=720)
+say(0.8, 3.6, "ed", "AMOR, BROTEI AQUI PRA PEDIR UM INVESTIMENTO PRA CONHECER PARIS.", 420, 380, tail=(-100, 360), maxw=720)
 say(3.6, 4.7, "li", "QUANTO?", 760, 560, tail=(40, 160))
-say(4.7, 5.8, "ed", "DEZ REAIS.", 330, 600, tail=(-40, 200))
-say(6.9, 9.6, "li", "TU VAI PRA PARIS COM DEZ REAIS? VAI PRA PARIS LANCHES.", 640, 420, tail=(140, 300), maxw=760)
+say(4.7, 5.8, "ed", "DEZ CONTO.", 330, 600, tail=(-40, 200))
+say(6.9, 9.6, "li", "TU VAI PRA PARIS COM DEZ CONTO? VAI PRO PARIS LANCHES, MEU BEM.", 640, 420, tail=(140, 300), maxw=760)
 say(9.6, 10.6, "ed", "...", 300, 620, tail=(-20, 160), fs=80)
-say(10.6, 14.0, "li", "TU NÃO É SUPER-HERÓI. TU É UM VALE-TRANSPORTE COM ANSIEDADE.", 600, 380, tail=(180, 340), maxw=800)
+say(10.6, 14.0, "li", "TU NÃO É SUPER-HERÓI, NÃO. TU É UM VALE-TRANSPORTE COM CRISE DE ANSIEDADE.", 600, 380, tail=(180, 340), maxw=800)
 sfx(0.2, "puf")
 sfx(5.8, "zoom")
 sfx(9.6, "cricket")
@@ -629,9 +634,9 @@ def s06(t, S):
     return img
 
 
-say(0.2, 2.8, "li", "POR QUE TU NÃO TRABALHA COM ENTREGA INSTANTÂNEA?", 600, 420, tail=(180, 340), maxw=760)
-say(6.4, 9.3, "ed", "VOU SER O ELON MUSK DE REALENGO!", 560, 900, tail=(-170, 200), style="shout", maxw=620)
-say(9.6, 12.8, "li", "COMEÇA PAGANDO MEU DINHEIRO, ELON.", 640, 450, tail=(140, 320), maxw=700)
+say(0.2, 2.8, "li", "E SE TU DESSE O PAPO DE ENTREGA INSTANTÂNEA, HEIN?", 600, 420, tail=(180, 340), maxw=760)
+say(6.4, 9.3, "ed", "É O PAPO! VOU SER O ELON MUSK DE REALENGO, RAPAZIADA!", 560, 900, tail=(-170, 200), style="shout", maxw=620)
+say(9.6, 12.8, "li", "PRIMEIRO DEVOLVE MEU DINHEIRO, ELON DA SHOPEE.", 640, 450, tail=(140, 320), maxw=700)
 sfx(2.8, "bulb")
 sfx(3.2, "cash")
 sfx(9.4, "scratch")
@@ -669,9 +674,9 @@ def s07(t, S):
 
 
 say(0.3, 3.8, "phone", "PRECISO ENTREGAR UM DOCUMENTO NA BARRA DA TIJUCA. PAGO DUZENTOS REAIS.", 560, 400, tail=(-120, 330), style="phone", maxw=800)
-say(3.9, 6.3, "ed", "FINALMENTE! MEU PRIMEIRO CONTRATO CORPORATIVO!", 450, 380, tail=(-160, 300), style="shout", maxw=680)
-say(8.2, 9.8, "li", "TU NUNCA FOI NA BARRA?", 720, 520, tail=(80, 240))
-say(9.8, 11.8, "ed", "JÁ PASSEI PERTO NO GOOGLE MAPS.", 400, 520, tail=(-110, 300), maxw=640)
+say(3.9, 6.3, "ed", "AGORA FOI, RAPAZIADA! PRIMEIRO CONTRATO CORPORATIVO!", 450, 380, tail=(-160, 300), style="shout", maxw=680)
+say(8.2, 9.8, "li", "PERA... TU NUNCA PISOU NA BARRA?", 720, 520, tail=(80, 240))
+say(9.8, 11.8, "ed", "JÁ PASSEI PERTINHO... NO GOOGLE MAPS.", 400, 520, tail=(-110, 300), maxw=640)
 sfx(0.1, "ping")
 sfx(3.9, "fanfare")
 sfx(6.4, "fizzle")
@@ -738,10 +743,10 @@ def s08(t, S):
 
 
 say(0.2, 1.8, "nar", "LILLY EMPRESTOU A PASSAGEM.", 540, 120, style="caption", fs=50)
-say(1.8, 4.4, "sen", "UÉ, TU NÃO É AQUELE SUPER-HERÓI QUE SE TELETRANSPORTA?", 640, 400, tail=(200, 760), maxw=760)
-say(4.4, 5.6, "ed", "SOU.", 300, 560, tail=(120, 400), fs=70)
-say(5.6, 7.4, "sen", "E TÁ FAZENDO O QUÊ AQUI?", 680, 460, tail=(170, 700))
-say(7.4, 9.1, "ed", "ATUALIZANDO O MAPA.", 360, 560, tail=(80, 400))
+say(1.8, 4.4, "sen", "UÉ, TU NÃO É AQUELE SUPER-HERÓI QUE SOME NO PUF?", 640, 400, tail=(200, 760), maxw=760)
+say(4.4, 5.6, "ed", "SOU EU MESMO, TIA.", 300, 560, tail=(120, 400), fs=70)
+say(5.6, 7.4, "sen", "E TÁ FAZENDO O QUÊ NESSE BUSÃO LOTADO?", 680, 460, tail=(170, 700))
+say(7.4, 9.1, "ed", "ATUALIZANDO O MAPA, TIA.", 360, 560, tail=(80, 400))
 sfx(9.2, "levelup")
 
 
@@ -802,7 +807,7 @@ def s09(t, S):
     return img
 
 
-say(7.5, 11.6, "ed", "NEM O TELETRANSPORTE É MAIS RÁPIDO QUE ESSE BANCO, MERMÃO!", 540, 420, tail=(0, 360), style="shout", maxw=760)
+say(7.5, 11.6, "ed", "NEM O TELETRANSPORTE É MAIS RÁPIDO QUE ESSE BANCO, MERMÃO! QUE ISSO!", 540, 420, tail=(0, 360), style="shout", maxw=760)
 sfx(1.6, "pix")
 sfx(1.9, "cash")
 sfx(5.4, "scratch")
@@ -913,8 +918,8 @@ def s10(t, S):
 say(2.9, 5.4, "nar", "MAS QUEM ERA A CLIENTE NOVA...?", 540, 160, style="caption", fs=52)
 say(8.3, 10.6, "em", "AMOR?", 280, 260, tail=(0, 200), fs=90)
 say(9.4, 10.6, "li", "AMOR?", 800, 260, tail=(0, 200), fs=90)
-say(12.3, 15.7, "em", "PENSA BEM PRA ONDE TU VAI, PORQUE EU SEI TODOS OS LUGARES QUE TU CONHECE.", 540, 330, tail=(140, 360), maxw=860, fs=56)
-say(15.9, 18.4, "ed", "FODEU. PRECISO CONHECER OUTRO PAÍS.", 540, 300, tail=(0, 260), maxw=760, fs=64)
+say(12.3, 15.7, "em", "PENSA BEM PRA ONDE TU VAI METER O PÉ, PORQUE EU CONHEÇO TODOS OS LUGAR QUE TU CONHECE.", 540, 330, tail=(140, 360), maxw=860, fs=56)
+say(15.9, 18.4, "ed", "FODEU, PAI. VOU TER QUE CONHECER OUTRO PAÍS.", 540, 300, tail=(0, 260), maxw=760, fs=64)
 sfx(0.1, "ping")
 sfx(2.2, "puf")
 sfx(5.4, "novela")
@@ -952,6 +957,11 @@ for S in SCENES:
     S["start"] = _t
     _t += S["dur"]
 TOTAL = _t
+for si, S in enumerate(SCENES):
+    for bi, b in enumerate(S["balloons"]):
+        v = VOZ.get(f"{si}:{bi}")
+        if v:
+            b["vdur"], b["vfile"] = v["dur"], os.path.join(HERE, v["file"])
 
 
 def render(gt):
