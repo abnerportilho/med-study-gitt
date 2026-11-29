@@ -208,11 +208,14 @@ for S_ in SCENES:
         add(st, m, 0.55)
     for (t0, name, g) in S_["sfx"]:
         add(st + t0, S(name), g)
-    for b in S_["balloons"]:  # dublagem (Piper local)
+    last = 0.0
+    for b in sorted(S_["balloons"], key=lambda b: b["t0"]):  # dublagem (Piper local), sem sobrepor falas
         if b.get("vfile"):
             with wave.open(b["vfile"]) as w:
                 v = np.frombuffer(w.readframes(w.getnframes()), np.int16) / 32768
-            add(st + b["t0"] + 0.1, v, 1.6)
+            t0 = max(b["t0"] + 0.1, last + 0.05)
+            add(st + t0, v, 1.6)
+            last = t0 + len(v) / SR
 
 mix = mix / (np.max(np.abs(mix)) + 1e-9) * 0.89
 pcm = (mix * 32767).astype(np.int16)
