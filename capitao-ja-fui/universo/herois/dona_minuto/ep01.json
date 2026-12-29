@@ -1,0 +1,418 @@
+{
+  "n": 1,
+  "titulo": "DEZ CONTO O ARREPENDIMENTO",
+  "proximo": "O PIX QUE FICOU",
+  "cenas": [
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "neide",
+          "pos": "L",
+          "pose": "cross",
+          "expr": "suspicious"
+        },
+        {
+          "id": "cida",
+          "pos": "C",
+          "pose": "hold",
+          "expr": "happy"
+        },
+        {
+          "id": "beto",
+          "pos": "R",
+          "pose": "give",
+          "expr": "smug"
+        }
+      ],
+      "beats": [
+        {
+          "narrador": "Na Zona Oeste, uma mulher alimenta cento e doze bocas."
+        },
+        {
+          "fala": "neide",
+          "texto": "Cida, tu almoçou?"
+        },
+        {
+          "fala": "cida",
+          "texto": "Lambi a concha, tô suave."
+        },
+        {
+          "fala": "beto",
+          "texto": "Cinquenta na mão, quarenta de troco. Volta sempre!"
+        },
+        {
+          "som": "door"
+        },
+        {
+          "fala": "cida",
+          "texto": "Ô Beto, qual foi?!"
+        }
+      ],
+      "local": "lanchonete",
+      "placa": "CAMPO GRANDE • PF R$ 18"
+    },
+    {
+      "shot": "split",
+      "musica": "novela",
+      "elenco": [
+        {
+          "id": "cida",
+          "pos": "L",
+          "pose": "point",
+          "expr": "shock"
+        },
+        {
+          "id": "beto",
+          "pos": "R",
+          "pose": "shrug",
+          "expr": "normal"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "cida",
+          "texto": "Cinquenta menos dezoito, cria!"
+        },
+        {
+          "fala": "beto",
+          "texto": "Trinta e dois. Pô, mole."
+        },
+        {
+          "fala": "cida",
+          "texto": "Tu deu quarenta!"
+        },
+        {
+          "fala": "beto",
+          "texto": "Por isso o cara me chamou de meu príncipe."
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "onibus",
+      "elenco": [
+        {
+          "id": "beto",
+          "pos": "L",
+          "pose": "point",
+          "expr": "panic"
+        },
+        {
+          "id": "cida",
+          "pos": "R",
+          "pose": "hips",
+          "expr": "angry"
+        }
+      ],
+      "beats": [
+        {
+          "som": "whoosh"
+        },
+        {
+          "fala": "beto",
+          "texto": "Ih, meteu o pé no busão!"
+        },
+        {
+          "fala": "cida",
+          "texto": "Tem quantos segundos?"
+        },
+        {
+          "fala": "beto",
+          "texto": "Quarenta e três. Vai correr atrás?"
+        },
+        {
+          "fala": "cida",
+          "texto": "Vou botar esse bonde de ré."
+        }
+      ],
+      "local": "rua"
+    },
+    {
+      "shot": "close",
+      "musica": "epic",
+      "elenco": [
+        {
+          "id": "cida",
+          "pos": "C",
+          "pose": "strain",
+          "expr": "strain"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "cida",
+          "texto": "Volta só quarenta e três segundinhos, vai."
+        },
+        {
+          "falha": "cida"
+        },
+        {
+          "notificacao": [
+            "DONA MINUTO",
+            "Mínimo de 1 minuto • R$ 10"
+          ],
+          "cor": "vermelho"
+        },
+        {
+          "fala": "cida",
+          "texto": "Pô, nem o estacionamento é tão filho da mãe."
+        },
+        {
+          "fala": "cida",
+          "texto": "Me dá um minuto que eu pioro."
+        },
+        {
+          "som": "charge"
+        },
+        {
+          "puf": "cida",
+          "acao": "some",
+          "palavra": "TIC!"
+        },
+        {
+          "puf": "cida",
+          "acao": "aparece",
+          "palavra": "CAT!"
+        },
+        {
+          "onomatopeia": "VRUUUM!"
+        }
+      ]
+    },
+    {
+      "shot": "mapa",
+      "musica": "epic",
+      "elenco": [],
+      "beats": [
+        {
+          "narrador": "A Terra recua um minuto. O Sol recolhe um raio."
+        },
+        {
+          "narrador": "Em Campo Grande, uma mosca sai de ré da farofa."
+        },
+        {
+          "notificacao": [
+            "EXTRATO",
+            "Volta de 1 min • − R$ 10"
+          ],
+          "cor": "vermelho"
+        }
+      ],
+      "pinos": [
+        "Tóquio",
+        "Cairo",
+        "Realengo",
+        "Campo Grande"
+      ],
+      "desbloqueado": "Campo Grande"
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "neide",
+          "pos": "L",
+          "pose": "cross",
+          "expr": "suspicious"
+        },
+        {
+          "id": "cida",
+          "pos": "C",
+          "pose": "hold",
+          "expr": "happy"
+        },
+        {
+          "id": "beto",
+          "pos": "R",
+          "pose": "give",
+          "expr": "smug"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "neide",
+          "texto": "Cida, tu almoçou?"
+        },
+        {
+          "fala": "cida",
+          "texto": "Lambi a concha. BETO, SEGURA ESSA NOTA!"
+        },
+        {
+          "fala": "beto",
+          "texto": "Cinquenta na mão, quaren..."
+        },
+        {
+          "fala": "cida",
+          "texto": "Trinta e dois. Guarda esses oito aqui, ó."
+        },
+        {
+          "som": "cash"
+        },
+        {
+          "fala": "beto",
+          "texto": "Coé, nem deu tempo de eu ser príncipe."
+        }
+      ],
+      "local": "lanchonete",
+      "placa": "CAMPO GRANDE • PF R$ 18"
+    },
+    {
+      "shot": "fantasia",
+      "musica": "fantasia",
+      "elenco": [
+        {
+          "id": "cida",
+          "pos": "C",
+          "pose": "up2",
+          "expr": "starry"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "cida",
+          "texto": "SALVEI OITO CONTO!",
+          "estilo": "grito"
+        },
+        {
+          "som": "fanfare"
+        },
+        {
+          "fala": "cida",
+          "texto": "E nem suei a blusa, tá maluco!"
+        },
+        {
+          "notificacao": [
+            "EXTRATO",
+            "Saldo disponível • R$ 60"
+          ],
+          "cor": "vermelho"
+        }
+      ],
+      "chuva": "dinheiro"
+    },
+    {
+      "shot": "split",
+      "musica": "sad",
+      "elenco": [
+        {
+          "id": "neide",
+          "pos": "L",
+          "pose": "nails",
+          "expr": "suspicious"
+        },
+        {
+          "id": "cida",
+          "pos": "C",
+          "pose": "phone",
+          "expr": "smug"
+        },
+        {
+          "id": "beto",
+          "pos": "R",
+          "pose": "point",
+          "expr": "shock"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "neide",
+          "texto": "Que dez conto é esse aí na tela?"
+        },
+        {
+          "fala": "cida",
+          "texto": "Voltei um minuto. Só eu e o banco lembra."
+        },
+        {
+          "fala": "beto",
+          "texto": "Tu pagou dez pra salvar oito?"
+        },
+        {
+          "pausa": 1.0
+        },
+        {
+          "fala": "cida",
+          "texto": "Já perdi bem mais indo a pé."
+        },
+        {
+          "som": "rimshot"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "novela",
+      "elenco": [
+        {
+          "id": "neide",
+          "pos": "L",
+          "pose": "give",
+          "expr": "happy"
+        },
+        {
+          "id": "cida",
+          "pos": "R",
+          "pose": "hips",
+          "expr": "suspicious"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "neide",
+          "texto": "Vi tu arrancar oito da mão dele antes da burrada."
+        },
+        {
+          "fala": "neide",
+          "texto": "Quero me aposentar. Tu topa tocar isso aqui?"
+        },
+        {
+          "fala": "cida",
+          "texto": "Papo reto? Com chapa, freezer, tudo?"
+        },
+        {
+          "fala": "neide",
+          "texto": "Até o banquinho com a perna de lista telefônica."
+        }
+      ],
+      "local": "lanchonete"
+    },
+    {
+      "shot": "close",
+      "musica": "epic",
+      "elenco": [
+        {
+          "id": "cida",
+          "pos": "C",
+          "pose": "phone",
+          "expr": "panic"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "telefone",
+          "texto": "Mil de entrada até sexta. E tem que saber fechar o caixa, hein!"
+        },
+        {
+          "fala": "cida",
+          "texto": "Sessenta no banco. Se eu juntar com o que eu tenho em casa..."
+        },
+        {
+          "pausa": 0.8
+        },
+        {
+          "fala": "cida",
+          "texto": "Dá sessenta e um elástico."
+        },
+        {
+          "som": "bulb"
+        },
+        {
+          "fala": "cida",
+          "texto": "Beto, abre teu PIX aí. Vou fazer uma experiência."
+        }
+      ]
+    }
+  ]
+}

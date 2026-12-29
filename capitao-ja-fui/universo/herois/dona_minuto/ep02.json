@@ -1,0 +1,400 @@
+{
+  "n": 2,
+  "titulo": "O PIX QUE FICOU",
+  "proximo": "DESDIZ AÍ",
+  "cenas": [
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "beto",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "suspicious"
+        },
+        {
+          "id": "cida",
+          "pos": "R",
+          "pose": "hips",
+          "expr": "sly"
+        }
+      ],
+      "beats": [
+        {
+          "narrador": "Faltam quatro dias e novecentos e quarenta reais."
+        },
+        {
+          "fala": "beto",
+          "texto": "Vai fazer experiência comigo de novo?"
+        },
+        {
+          "fala": "cida",
+          "texto": "Aquilo era air fryer, Beto. Tu que enfiou o garfo."
+        },
+        {
+          "fala": "cida",
+          "texto": "Vou te mandar cinquentão. Fica de olho."
+        },
+        {
+          "fala": "beto",
+          "texto": "Sem caô? Hoje é meu aniversário?"
+        }
+      ],
+      "local": "quarto"
+    },
+    {
+      "shot": "celular",
+      "musica": "none",
+      "elenco": [],
+      "beats": [
+        {
+          "som": "pix"
+        },
+        {
+          "notificacao": [
+            "EXTRATO",
+            "Saldo disponível • R$ 10"
+          ],
+          "cor": "vermelho"
+        },
+        {
+          "narrador": "O dinheiro cruza o quarto à velocidade da luz."
+        }
+      ],
+      "tela": {
+        "tipo": "chat",
+        "de": "PIX ENVIADO",
+        "texto": "R$ 50 para Beto Gomes"
+      }
+    },
+    {
+      "shot": "split",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "beto",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "happy"
+        },
+        {
+          "id": "cida",
+          "pos": "R",
+          "pose": "give",
+          "expr": "happy"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "beto",
+          "texto": "Aí, sim. Dá pra inteirar a roda da bike."
+        },
+        {
+          "fala": "cida",
+          "texto": "E aí?"
+        },
+        {
+          "fala": "beto",
+          "texto": "Aro vinte e seis."
+        },
+        {
+          "fala": "cida",
+          "texto": "E a palavrinha mágica?"
+        },
+        {
+          "fala": "beto",
+          "texto": "Tubeless?"
+        },
+        {
+          "som": "cricket"
+        }
+      ]
+    },
+    {
+      "shot": "close",
+      "musica": "novela",
+      "elenco": [
+        {
+          "id": "cida",
+          "pos": "C",
+          "pose": "cross",
+          "expr": "angry"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "cida",
+          "texto": "Vou voltar só pra ouvir de novo o obrigado que tu nunca deu."
+        },
+        {
+          "fala": "cida",
+          "texto": "Dois minutos, pra dar tempo de criar educação."
+        },
+        {
+          "falha": "cida"
+        },
+        {
+          "notificacao": [
+            "SALDO INSUFICIENTE",
+            "Faltam R$ 10"
+          ],
+          "cor": "vermelho"
+        },
+        {
+          "fala": "cida",
+          "texto": "Vai no intensivão mesmo."
+        },
+        {
+          "som": "charge"
+        },
+        {
+          "puf": "cida",
+          "acao": "some",
+          "palavra": "TIC!"
+        },
+        {
+          "puf": "cida",
+          "acao": "aparece",
+          "palavra": "CAT!"
+        },
+        {
+          "onomatopeia": "RÉÉÉ!"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "beto",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "suspicious"
+        },
+        {
+          "id": "cida",
+          "pos": "R",
+          "pose": "hips",
+          "expr": "sly"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "beto",
+          "texto": "Vai fazer experiência comigo de novo?"
+        },
+        {
+          "fala": "cida",
+          "texto": "Olha o PIX que eu te mandei."
+        },
+        {
+          "fala": "beto",
+          "texto": "Tu me mandou foi um vídeo de um gato tossindo."
+        },
+        {
+          "fala": "cida",
+          "texto": "No banco, mané!"
+        },
+        {
+          "fala": "beto",
+          "texto": "Tá zerado desde o Carnaval."
+        }
+      ],
+      "local": "quarto"
+    },
+    {
+      "shot": "celular",
+      "musica": "sad",
+      "elenco": [],
+      "beats": [
+        {
+          "notificacao": [
+            "EXTRATO",
+            "PIX − R$ 50 • Volta − R$ 10"
+          ],
+          "cor": "vermelho"
+        },
+        {
+          "som": "violin"
+        },
+        {
+          "narrador": "Duas contas vazias. Um comprovante legítimo."
+        }
+      ],
+      "tela": {
+        "tipo": "banco",
+        "saldo": "R$ 0,00"
+      }
+    },
+    {
+      "shot": "split",
+      "musica": "novela",
+      "elenco": [
+        {
+          "id": "cida",
+          "pos": "L",
+          "pose": "face",
+          "expr": "panic"
+        },
+        {
+          "id": "beto",
+          "pos": "R",
+          "pose": "shrug",
+          "expr": "suspicious"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "cida",
+          "texto": "Meu débito ficou. Teu crédito rodou junto com o planeta."
+        },
+        {
+          "fala": "beto",
+          "texto": "Então tem cinquenta conto solto por aí?"
+        },
+        {
+          "fala": "cida",
+          "texto": "É.",
+          "estilo": "grito"
+        },
+        {
+          "fala": "beto",
+          "texto": "Se bater aqui em casa, eu agradeço."
+        },
+        {
+          "som": "rimshot"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "neide",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "normal"
+        },
+        {
+          "id": "cida",
+          "pos": "C",
+          "pose": "kneel",
+          "expr": "deflated"
+        },
+        {
+          "id": "beto",
+          "pos": "R",
+          "pose": "point",
+          "expr": "sly"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "neide",
+          "texto": "Cadê o dinheiro do ponto?"
+        },
+        {
+          "fala": "cida",
+          "texto": "Foi pra roda da bicicleta. Nem a roda sabe."
+        },
+        {
+          "fala": "beto",
+          "texto": "Peraí. Se alguém te pagar antes, o crédito fica?"
+        },
+        {
+          "fala": "cida",
+          "texto": "No meu extrato fica tudo. Até o vexame."
+        },
+        {
+          "fala": "neide",
+          "texto": "Então vende o vexame dos outros, ué."
+        }
+      ],
+      "local": "lanchonete"
+    },
+    {
+      "shot": "fantasia",
+      "musica": "fantasia",
+      "elenco": [
+        {
+          "id": "cida",
+          "pos": "L",
+          "pose": "up",
+          "expr": "starry"
+        },
+        {
+          "id": "beto",
+          "pos": "R",
+          "pose": "give",
+          "expr": "smug"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "cida",
+          "texto": "Segunda chance! Pra quem fez merda agora!"
+        },
+        {
+          "fala": "beto",
+          "texto": "Merda antiga só com orçamento."
+        },
+        {
+          "fala": "cida",
+          "texto": "Pega a cartolina da promoção de fígado."
+        },
+        {
+          "fala": "beto",
+          "texto": "Escreve atrás. Na frente já tá pedindo desculpa."
+        }
+      ],
+      "chuva": "confete"
+    },
+    {
+      "shot": "wide",
+      "musica": "novela",
+      "elenco": [
+        {
+          "id": "cida",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "happy"
+        },
+        {
+          "id": "neide",
+          "pos": "R",
+          "pose": "point",
+          "expr": "suspicious"
+        }
+      ],
+      "beats": [
+        {
+          "som": "ring"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Alô? Sou o noivo do churrasco aí da esquina."
+        },
+        {
+          "fala": "telefone",
+          "texto": "Mandei um áudio pra minha mina. Tem como desmandar?"
+        },
+        {
+          "fala": "cida",
+          "texto": "Tem quantos segundos?"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Vinte. Mas eu falei o nome de três."
+        },
+        {
+          "som": "sting"
+        }
+      ],
+      "local": "lanchonete",
+      "placa": "SEGUNDA CHANCE • R$ 30"
+    }
+  ]
+}

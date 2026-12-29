@@ -1,0 +1,158 @@
+{
+  "id": "dona_minuto",
+  "serie": "DONA MINUTO",
+  "slogan": "O tempo voa no débito.",
+  "poder": "Faz o universo inteiro voltar no tempo a dez reais por minuto, só no saldo disponível e sem fração. Só ela e o extrato do banco dela lembram da volta, inclusive dos débitos e créditos já lançados.",
+  "cast": {
+    "cida": {
+      "nome": "Aparecida Gomes",
+      "descricao": "Cida, 38 anos, vende quentinha em Campo Grande, Zona Oeste do Rio. Faz conta de cabeça e tira o próprio salário da conta pra dar lucro. Bordão — Me dá um minuto que eu pioro.",
+      "visual": {
+        "body": "f",
+        "skin": [
+          105,
+          59,
+          42
+        ],
+        "top": [
+          255,
+          208,
+          12
+        ],
+        "bottom": [
+          30,
+          27,
+          24
+        ],
+        "hair": "bun",
+        "hc": [
+          32,
+          22,
+          18
+        ],
+        "earrings": true,
+        "sleeve": "none",
+        "feet": "shoe",
+        "cape": true,
+        "cape_color": [
+          30,
+          27,
+          24
+        ],
+        "emblem": true,
+        "emblem_text": "DM",
+        "emblem_color": [
+          30,
+          27,
+          24
+        ],
+        "emblem_ink": [
+          255,
+          220,
+          40
+        ]
+      },
+      "voz": 215,
+      "heroi": true
+    },
+    "beto": {
+      "nome": "Beto Gomes",
+      "descricao": "Irmão e entregador, 26 anos. Cronometra os trajetos e arredonda pra cima na hora de cobrar. Bordão — Ida é um preço, volta é outra treta.",
+      "visual": {
+        "body": "m",
+        "skin": [
+          128,
+          77,
+          54
+        ],
+        "top": [
+          39,
+          160,
+          146
+        ],
+        "hair": "cap",
+        "hc": [
+          35,
+          42,
+          60
+        ],
+        "shorts": true,
+        "feet": "chinelo"
+      },
+      "voz": 136
+    },
+    "neide": {
+      "nome": "Neide Luz",
+      "descricao": "Dona da lanchonete, 64 anos. Quer se aposentar e só passa o ponto pra quem souber fechar o caixa. Bordão — Lucro eu aceito até em moeda.",
+      "visual": {
+        "body": "f",
+        "skin": [
+          231,
+          170,
+          126
+        ],
+        "top": [
+          153,
+          65,
+          120
+        ],
+        "hair": "bob",
+        "hc": [
+          204,
+          198,
+          190
+        ],
+        "glasses": true,
+        "apron": [
+          245,
+          228,
+          199
+        ],
+        "feet": "sandal"
+      },
+      "voz": 232
+    }
+  },
+  "episodios": [
+    {
+      "n": 1,
+      "titulo": "DEZ CONTO O ARREPENDIMENTO",
+      "sinopse": "Cida volta um minuto pra impedir Beto de dar oito reais de troco a mais e comemora o prejuízo de dois. Neide vê a proeza e oferece o ponto por mil de entrada até sexta."
+    },
+    {
+      "n": 2,
+      "titulo": "O PIX QUE FICOU",
+      "sinopse": "Pra testar o poder, Cida manda um PIX de cinquenta pro irmão e volta um minuto só pra ouvir de novo o obrigado que ele nunca deu. O débito ficou, Beto não recebeu nada e agora tem um cartaz na lanchonete vendendo segunda chance."
+    },
+    {
+      "n": 3,
+      "titulo": "DESDIZ AÍ",
+      "sinopse": "Um noivo paga trinta pra desfazer um áudio de bêbado e agradece mandando o mesmo caô por escrito. Cida embolsa vinte limpos e o grupo das noivas de Campo Grande pede atendimento coletivo."
+    },
+    {
+      "n": 4,
+      "titulo": "ATACADO DO REMORSO",
+      "sinopse": "Cida sincroniza doze pedidos de desculpa e desfaz todos com uma volta só, inclusive o dela por ter chamado Neide de mão de vaca. Neide esquece o insulto, mas lê a tabela de preços e quer aluguel do minuto."
+    },
+    {
+      "n": 5,
+      "titulo": "HORA DO RUSH",
+      "sinopse": "Pra fugir do aluguel, Cida atende no busão e faz o motorista passar seis vezes pelo mesmo quebra-mola. Desembarca com os mil da entrada e uma mensagem de Beto pedindo que ela apague os últimos vinte minutos."
+    },
+    {
+      "n": 6,
+      "titulo": "VINTE MINUTOS DE FAMA",
+      "sinopse": "Beto fez uma live ensinando a receita secreta de Neide e só no fim mostrou o sachê de tempero pronto. Cida gasta duzentos pra cortar a transmissão antes de começar e descobre quem pagou pelo anúncio."
+    },
+    {
+      "n": 7,
+      "titulo": "PUBLICIDADE PERDIDA",
+      "sinopse": "Neide cobra de Cida os duzentos de cachê que a marca ia pagar e aceita receber em quentinhas, bem no dia da entrada. Com oitocentos no banco e a chapa cheia, Cida anuncia a última volta da casa a duzentos e dez."
+    },
+    {
+      "n": 8,
+      "titulo": "PASSA O PONTO",
+      "sinopse": "Neide compra a volta pra saborear duas vezes a primeira garfada da despedida, e Cida paga os mil e assume a chapa. Na inauguração, o banco oferece devolver cada minuto cobrado indevidamente e o calendário começa a andar pra trás."
+    }
+  ]
+}

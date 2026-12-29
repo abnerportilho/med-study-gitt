@@ -1,0 +1,430 @@
+{
+  "n": 5,
+  "titulo": "O JUIZ PEDE VISTA",
+  "proximo": "TUDO DENTRO",
+  "cenas": [
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "beats": [
+        {
+          "fala": "dario",
+          "texto": "Três certidões originais. Bora bater ponto!"
+        },
+        {
+          "puf": "lourdes",
+          "acao": "aparece",
+          "palavra": "PLIM!"
+        },
+        {
+          "onomatopeia": "PÁ! PÁ!"
+        },
+        {
+          "notificacao": [
+            "MESA 4",
+            "Três retornos confirmados"
+          ],
+          "cor": "verde"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Hoje eu tenho unha às duas, hein."
+        },
+        {
+          "fala": "ivo",
+          "texto": "Sossega. O juiz já tá na chamada."
+        },
+        {
+          "fala": "dario",
+          "texto": "Bota no viva-voz que minha mão tá suando."
+        }
+      ],
+      "local": "bar",
+      "placa": "QUARTA • 10H",
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "normal"
+        },
+        {
+          "id": "ivo",
+          "pos": "C",
+          "pose": "phone",
+          "expr": "suspicious"
+        },
+        {
+          "id": "lourdes",
+          "pos": "R",
+          "pose": "nails",
+          "expr": "smug"
+        }
+      ]
+    },
+    {
+      "shot": "celular",
+      "musica": "novela",
+      "beats": [
+        {
+          "som": "ping"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Reconheço a firma. Esse rabisco é meu."
+        },
+        {
+          "fala": "telefone",
+          "texto": "Esse círculo aí também."
+        },
+        {
+          "fala": "telefone",
+          "texto": "Foi o fundo do meu copo."
+        }
+      ],
+      "tela": {
+        "tipo": "chat",
+        "de": "JUIZ • VÍDEO",
+        "texto": "Conexão instável"
+      }
+    },
+    {
+      "shot": "split",
+      "musica": "sad",
+      "beats": [
+        {
+          "fala": "dario",
+          "texto": "Dá o papo, meritíssimo. Tá escrito bar ou lar?"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Peço vista."
+        },
+        {
+          "fala": "ivo",
+          "texto": "Pô, vai enrolar agora?"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Vista, meu filho! Cadê meus óculos?"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Vê se tá na tua testa, criatura."
+        }
+      ],
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "panic"
+        },
+        {
+          "id": "ivo",
+          "pos": "C",
+          "pose": "cross",
+          "expr": "angry"
+        },
+        {
+          "id": "lourdes",
+          "pos": "R",
+          "pose": "shrug",
+          "expr": "normal"
+        }
+      ]
+    },
+    {
+      "shot": "close",
+      "musica": "none",
+      "beats": [
+        {
+          "som": "cricket"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Achei. Tava na testa mesmo."
+        },
+        {
+          "fala": "ivo",
+          "texto": "Então lê aí, na moral."
+        },
+        {
+          "fala": "telefone",
+          "texto": "Esse é de longe. Afasta o telefone."
+        },
+        {
+          "fala": "ivo",
+          "texto": "Se eu afastar mais, cai na fritadeira."
+        }
+      ],
+      "elenco": [
+        {
+          "id": "ivo",
+          "pos": "C",
+          "pose": "phone",
+          "expr": "suspicious"
+        }
+      ]
+    },
+    {
+      "shot": "fantasia",
+      "musica": "fantasia",
+      "beats": [
+        {
+          "narrador": "Dário pretende convocar a maior autoridade em caligrafia da família."
+        },
+        {
+          "fala": "dario",
+          "texto": "Vovó era professora. Vem cá, vó!"
+        },
+        {
+          "falha": "dario"
+        },
+        {
+          "notificacao": [
+            "PONTO NEGADO",
+            "Certidão plastificada é cópia"
+          ],
+          "cor": "vermelho"
+        },
+        {
+          "fala": "dario",
+          "texto": "Pô, plastificaram a xerox?"
+        }
+      ],
+      "chuva": "confete",
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "C",
+          "pose": "up",
+          "expr": "strain"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "beats": [
+        {
+          "fala": "lourdes",
+          "texto": "A original tá com ela."
+        },
+        {
+          "fala": "dario",
+          "texto": "Como assim, mãe?"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Tua vó levou os documentos. Ia viajar sem identidade?"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Dá licença, família. Tirei uma foto do papel."
+        },
+        {
+          "som": "bulb"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Dois dedinhos aqui e…"
+        }
+      ],
+      "local": "bar",
+      "placa": "11H35",
+      "elenco": [
+        {
+          "id": "lourdes",
+          "pos": "L",
+          "pose": "hips",
+          "expr": "smug"
+        },
+        {
+          "id": "dario",
+          "pos": "C",
+          "pose": "hold",
+          "expr": "deflated"
+        },
+        {
+          "id": "ivo",
+          "pos": "R",
+          "pose": "phone",
+          "expr": "normal"
+        }
+      ]
+    },
+    {
+      "shot": "celular",
+      "musica": "epic",
+      "beats": [
+        {
+          "onomatopeia": "ZOOM!"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Agora li! Bar do Méier, com tudo dentro."
+        },
+        {
+          "fala": "telefone",
+          "texto": "Inclusive os copos. Tá sublinhado duas vezes."
+        }
+      ],
+      "tela": {
+        "tipo": "chat",
+        "de": "IVO • FOTO AMPLIADA",
+        "texto": "VALE O BAR DO MÉIER COM TUDO DENTRO"
+      }
+    },
+    {
+      "shot": "split",
+      "musica": "novela",
+      "beats": [
+        {
+          "fala": "dario",
+          "texto": "Aê! Nosso lar tá salvo!"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Nosso lar é alugado, seu besta."
+        },
+        {
+          "fala": "dario",
+          "texto": "Peraí. Nosso bar fica em Realengo."
+        },
+        {
+          "fala": "lourdes",
+          "texto": "E veio de onde, cria?"
+        },
+        {
+          "fala": "dario",
+          "texto": "Do Méier. A gente trouxe até o balcão."
+        },
+        {
+          "fala": "ivo",
+          "texto": "E eu acabei de pagar a última prestação do freezer."
+        }
+      ],
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "L",
+          "pose": "up2",
+          "expr": "happy"
+        },
+        {
+          "id": "ivo",
+          "pos": "C",
+          "pose": "face",
+          "expr": "shock"
+        },
+        {
+          "id": "lourdes",
+          "pos": "R",
+          "pose": "nails",
+          "expr": "sly"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "sad",
+      "beats": [
+        {
+          "fala": "ivo",
+          "texto": "Plano A, ganhar. Plano B, tirar tudo daqui."
+        },
+        {
+          "fala": "dario",
+          "texto": "E o plano C?"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Botar rodinha no que sobrar."
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Amanhã, dez em ponto. Sem caô, hein!"
+        },
+        {
+          "puf": "lourdes",
+          "acao": "some",
+          "palavra": "FUI!"
+        },
+        {
+          "som": "lock"
+        },
+        {
+          "notificacao": [
+            "16H",
+            "Mesa encerrada"
+          ],
+          "cor": "vermelho"
+        }
+      ],
+      "local": "bar",
+      "placa": "15H58",
+      "elenco": [
+        {
+          "id": "ivo",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "strain"
+        },
+        {
+          "id": "dario",
+          "pos": "C",
+          "pose": "shrug",
+          "expr": "sad"
+        },
+        {
+          "id": "lourdes",
+          "pos": "R",
+          "pose": "point",
+          "expr": "suspicious"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "beats": [
+        {
+          "fala": "dario",
+          "texto": "Coé, tu tirou até a porta?"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Tava abrindo pra dentro."
+        },
+        {
+          "som": "rimshot"
+        },
+        {
+          "fala": "dario",
+          "texto": "Que barulho é esse no meu bolso?"
+        },
+        {
+          "fala": "ivo",
+          "texto": "É o gelo. Segura aí que eu vou buscar o resto."
+        }
+      ],
+      "local": "rua",
+      "placa": "23H15 • CALÇADA",
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "L",
+          "pose": "face",
+          "expr": "shock"
+        },
+        {
+          "id": "ivo",
+          "pos": "R",
+          "pose": "give",
+          "expr": "smug"
+        }
+      ]
+    }
+  ]
+}

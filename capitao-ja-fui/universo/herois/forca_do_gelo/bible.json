@@ -1,0 +1,153 @@
+{
+  "id": "forca_do_gelo",
+  "serie": "FORÇA DO GELO",
+  "slogan": "Quanto mais fria a relação, mais peso ela levanta.",
+  "poder": "Tem força pra levantar um continente com o mindinho enquanto a namorada estiver dando um gelo nela de verdade. Basta a primeira palavra dirigida a ela, até por mensagem, pra força voltar ao normal. Término também corta o efeito.",
+  "cast": {
+    "jo": {
+      "nome": "Jordana Freitas",
+      "descricao": "Jô, 31 anos, faz mudanças em Madureira, Zona Norte do Rio. Foge de conversa séria pegando no pesado e jura que isso é maturidade. Bordão — Deixa que eu carrego esse caô.",
+      "visual": {
+        "body": "f",
+        "skin": [
+          82,
+          47,
+          37
+        ],
+        "top": [
+          12,
+          226,
+          151
+        ],
+        "bottom": [
+          13,
+          61,
+          51
+        ],
+        "hair": "short",
+        "hc": [
+          245,
+          244,
+          212
+        ],
+        "sleeve": "none",
+        "feet": "shoe",
+        "feetc": [
+          13,
+          61,
+          51
+        ],
+        "emblem": true,
+        "emblem_text": "FG",
+        "emblem_color": [
+          10,
+          55,
+          44
+        ],
+        "emblem_ink": [
+          140,
+          255,
+          191
+        ]
+      },
+      "voz": 204,
+      "heroi": true
+    },
+    "rute": {
+      "nome": "Rute Paiva",
+      "descricao": "Namorada de Jô, 34 anos, técnica de som. Quer uma casa pras duas e um domingo sem frete. Bordão — Eu ouvi, só tô esperando fazer sentido.",
+      "visual": {
+        "body": "f",
+        "skin": [
+          190,
+          119,
+          84
+        ],
+        "top": [
+          235,
+          75,
+          137
+        ],
+        "hair": "long",
+        "hc": [
+          49,
+          26,
+          27
+        ],
+        "glasses": true,
+        "earrings": true,
+        "feet": "sandal"
+      },
+      "voz": 228
+    },
+    "nando": {
+      "nome": "Fernando Freitas",
+      "descricao": "Pai de Jô, 62 anos, sócio da firma e mestre em transformar favor em contrato. Bordão — Cabe sim, de ladinho.",
+      "visual": {
+        "body": "m",
+        "skin": [
+          98,
+          60,
+          43
+        ],
+        "top": [
+          238,
+          165,
+          46
+        ],
+        "hair": "cap",
+        "hc": [
+          78,
+          58,
+          41
+        ],
+        "shorts": true,
+        "feet": "shoe",
+        "stubble": true
+      },
+      "voz": 158
+    }
+  },
+  "episodios": [
+    {
+      "n": 1,
+      "titulo": "O PESO DO SILÊNCIO",
+      "sinopse": "Rute dá um gelo em Jô por esquecer a visita ao apartamento e Jô volta pra casa carregando o caminhão que ficou sem gasolina. Um vídeo da façanha rende um frete capaz de pagar a caução das duas."
+    },
+    {
+      "n": 2,
+      "titulo": "SÓ UM PIANINHO",
+      "sinopse": "Jô ergue um piano de cauda com a unha e só consegue pousar no ponto de ônibus porque Rute manda um oi. O dono aceita esperar até amanhã e Nando já vendeu ingresso pro recital no ponto."
+    },
+    {
+      "n": 3,
+      "titulo": "BIS NO PONTO",
+      "sinopse": "O recital paga o guincho do piano e Jô promete a Rute que nunca vai comprar briga por dinheiro. Aí chega o orçamento de Nando com uma linha de dez por cento pra irritação da nora."
+    },
+    {
+      "n": 4,
+      "titulo": "TAXA DE ABORRECIMENTO",
+      "sinopse": "Rute exige a parte dela e usa a grana pra contratar a concorrência pra levar as coisas de Jô. Jô acha que levou um pé até ver no recibo o endereço do apartamento dos sonhos."
+    },
+    {
+      "n": 5,
+      "titulo": "A CHAVE É O PIX",
+      "sinopse": "Rute conseguiu reservar o apê e Jô confessa que gastou a parte dela da caução dando sinal num caminhão que nem motor tem. O gelo volta tão forte que Jô arranca a porta do banco tentando entrar pra pedir crédito."
+    },
+    {
+      "n": 6,
+      "titulo": "CRÉDITO NA PRAÇA",
+      "sinopse": "O gerente desconta o conserto da porta do valor aprovado e ainda faltam seiscentos pra caução. Na praça, Nando fecha um serviço de setecentos pra mudar um bar inteiro de calçada antes do almoço."
+    },
+    {
+      "n": 7,
+      "titulo": "A ÚLTIMA PALAVRA",
+      "sinopse": "Jô conta do frete e pede desculpa sem pedir silêncio em troca, bem na hora em que Rute resolve dizer que também ama a vacilona. Sem força e com uma hora no relógio, Jô vê a fila de fregueses querendo saber onde vai ser a saideira."
+    },
+    {
+      "n": 8,
+      "titulo": "DE LADINHO",
+      "sinopse": "Cada freguês leva a própria cadeira pra outra calçada, Nando passa o balcão de ladinho e os setecentos garantem a chave e a primeira rodada. No primeiro domingo de paz no apê, Jô levanta o prédio pra buscar a chave que caiu no bueiro e Rute pergunta de quem é o gelo."
+    }
+  ]
+}

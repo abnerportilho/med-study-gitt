@@ -1,0 +1,357 @@
+{
+  "n": 4,
+  "titulo": "TAXA DE ABORRECIMENTO",
+  "proximo": "A CHAVE É O PIX",
+  "cenas": [
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "rute",
+          "pos": "L",
+          "pose": "give",
+          "expr": "smug"
+        },
+        {
+          "id": "nando",
+          "pos": "C",
+          "pose": "face",
+          "expr": "deflated"
+        },
+        {
+          "id": "jo",
+          "pos": "R",
+          "pose": "cross",
+          "expr": "suspicious"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "rute",
+          "texto": "Duzentos conto. Minha chave é o CPF."
+        },
+        {
+          "fala": "nando",
+          "texto": "Mas esse orçamento nem fechou, Rute!"
+        },
+        {
+          "fala": "rute",
+          "texto": "A irritação já foi entregue."
+        },
+        {
+          "fala": "jo",
+          "texto": "Paga, pai. Com recibo e tudo."
+        }
+      ],
+      "local": "escritorio",
+      "placa": "FREITAS • MEI"
+    },
+    {
+      "shot": "close",
+      "musica": "sad",
+      "elenco": [
+        {
+          "id": "nando",
+          "pos": "C",
+          "pose": "phone",
+          "expr": "cry"
+        }
+      ],
+      "beats": [
+        {
+          "som": "pix"
+        },
+        {
+          "notificacao": [
+            "PIX ENVIADO",
+            "Rute • R$ 200"
+          ],
+          "cor": "vermelho"
+        },
+        {
+          "fala": "nando",
+          "texto": "Pronto. Agora tu fica de mal com ela até sexta?"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Seu Nando, meu estresse é avulso."
+        },
+        {
+          "fala": "nando",
+          "texto": "Tem plano família?"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "rute",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "happy"
+        },
+        {
+          "id": "jo",
+          "pos": "R",
+          "pose": "hold",
+          "expr": "shock"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "rute",
+          "texto": "Isso, pega as caixas da Jordana. Já deixei pago."
+        },
+        {
+          "fala": "jo",
+          "texto": "Coé, amor! Tu contratou os caras da outra rua?"
+        },
+        {
+          "fala": "rute",
+          "texto": "Hoje tu vai ver uma mudança sentada."
+        },
+        {
+          "fala": "jo",
+          "texto": "E minhas paradas vão pra onde?"
+        },
+        {
+          "fala": "rute",
+          "texto": "Te mandei o recibo, ansiosa!"
+        }
+      ],
+      "local": "rua",
+      "placa": "MUDANÇAS RELÂMPAGO"
+    },
+    {
+      "shot": "wide",
+      "musica": "sad",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "panic"
+        },
+        {
+          "id": "nando",
+          "pos": "R",
+          "pose": "point",
+          "expr": "suspicious"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "jo",
+          "texto": "Meu colchão vazou. Até o prego da foto sumiu."
+        },
+        {
+          "fala": "nando",
+          "texto": "Tu viu o recibo?"
+        },
+        {
+          "fala": "jo",
+          "texto": "Meu pacote acabou. Só entra zap sem baixar nada."
+        },
+        {
+          "fala": "nando",
+          "texto": "Então levanta o armário. Se subir, ainda tão juntas."
+        }
+      ],
+      "local": "quarto"
+    },
+    {
+      "shot": "close",
+      "musica": "epic",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "C",
+          "pose": "strain",
+          "expr": "strain"
+        }
+      ],
+      "beats": [
+        {
+          "som": "charge"
+        },
+        {
+          "falha": "jo"
+        },
+        {
+          "onomatopeia": "CREC!"
+        },
+        {
+          "fala": "jo",
+          "texto": "Não subiu, pai."
+        },
+        {
+          "fala": "jo",
+          "texto": "Acabou. Tomei um pé com nota fiscal."
+        },
+        {
+          "som": "violin"
+        },
+        {
+          "fala": "jo",
+          "texto": "E fiquei com o puxador."
+        }
+      ]
+    },
+    {
+      "shot": "fantasia",
+      "musica": "fantasia",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "L",
+          "pose": "kneel",
+          "expr": "cry"
+        },
+        {
+          "id": "nando",
+          "pos": "R",
+          "pose": "hold",
+          "expr": "sad"
+        }
+      ],
+      "beats": [
+        {
+          "narrador": "Jordana já vê o Carnaval dos solteiros."
+        },
+        {
+          "fala": "nando",
+          "texto": "Olha o bloco do Eu Te Avisei aí!"
+        },
+        {
+          "fala": "jo",
+          "texto": "Pai, até na minha bad tu tá de penetra?"
+        },
+        {
+          "fala": "nando",
+          "texto": "Vim buscar o armário."
+        }
+      ],
+      "chuva": "confete"
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "sad"
+        },
+        {
+          "id": "nando",
+          "pos": "R",
+          "pose": "give",
+          "expr": "normal"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "nando",
+          "texto": "Comprei uma bala. Senha tá no papel."
+        },
+        {
+          "fala": "jo",
+          "texto": "Pai, ela tava falando comigo. Claro que não ia subir!"
+        },
+        {
+          "fala": "nando",
+          "texto": "Ih, é mesmo. Devolve o puxador."
+        },
+        {
+          "fala": "jo",
+          "texto": "Baixou! Lê pra mim que eu tô tremendo."
+        }
+      ],
+      "local": "lanchonete",
+      "placa": "WI-FI • SÓ CLIENTE"
+    },
+    {
+      "shot": "celular",
+      "musica": "novela",
+      "elenco": [],
+      "beats": [
+        {
+          "som": "ping"
+        },
+        {
+          "notificacao": [
+            "FRETE QUITADO",
+            "R$ 200 • entrega agendada"
+          ],
+          "cor": "verde"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Amor, reconhece o endereço?"
+        }
+      ],
+      "tela": {
+        "tipo": "chat",
+        "de": "RECIBO",
+        "texto": "Destino • Rua do Sol, 82 • apê 302"
+      }
+    },
+    {
+      "shot": "split",
+      "musica": "epic",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "starry"
+        },
+        {
+          "id": "rute",
+          "pos": "C",
+          "pose": "phone",
+          "expr": "happy"
+        },
+        {
+          "id": "nando",
+          "pos": "R",
+          "pose": "face",
+          "expr": "shock"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "jo",
+          "texto": "É o da varanda que dá pra quadra de samba!"
+        },
+        {
+          "fala": "rute",
+          "texto": "Reservei, boba. As caixas chegam depois da vistoria."
+        },
+        {
+          "fala": "jo",
+          "texto": "Achei que tu tinha me despachado."
+        },
+        {
+          "fala": "rute",
+          "texto": "Despachei. Pra morar comigo."
+        },
+        {
+          "fala": "nando",
+          "texto": "E o frete ficou com a concorrência. Eu que levei um pé."
+        },
+        {
+          "som": "sting"
+        },
+        {
+          "fala": "rute",
+          "texto": "Me manda teus mil e quinhentos agora pra pegar a chave?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,359 @@
+{
+  "n": 1,
+  "titulo": "O PESO DO SILÊNCIO",
+  "proximo": "SÓ UM PIANINHO",
+  "cenas": [
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "happy"
+        },
+        {
+          "id": "nando",
+          "pos": "R",
+          "pose": "phone",
+          "expr": "suspicious"
+        }
+      ],
+      "beats": [
+        {
+          "narrador": "Madureira. Cai a tarde. E com ela, um compromisso."
+        },
+        {
+          "fala": "nando",
+          "texto": "Filha, por que tu botou alarme escrito VISITA?"
+        },
+        {
+          "fala": "jo",
+          "texto": "Pra lembrar de visitar..."
+        },
+        {
+          "som": "scratch"
+        },
+        {
+          "fala": "jo",
+          "texto": "Puta que pariu, o apê!"
+        }
+      ],
+      "local": "rua",
+      "placa": "MUDANÇAS FREITAS"
+    },
+    {
+      "shot": "split",
+      "musica": "novela",
+      "elenco": [
+        {
+          "id": "rute",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "angry"
+        },
+        {
+          "id": "jo",
+          "pos": "R",
+          "pose": "phone",
+          "expr": "panic"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "rute",
+          "texto": "Duas horas na portaria, Jô."
+        },
+        {
+          "fala": "jo",
+          "texto": "Mozão, encaixei um fretezinho e me varreu da mente."
+        },
+        {
+          "fala": "rute",
+          "texto": "Eu medi a sala com o fio do fone. Sozinha."
+        },
+        {
+          "fala": "jo",
+          "texto": "Deu pra botar nosso sofá?"
+        },
+        {
+          "fala": "rute",
+          "texto": "Agora eu vou ficar na minha. Tô bolada contigo."
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "sad",
+      "elenco": [
+        {
+          "id": "nando",
+          "pos": "L",
+          "pose": "point",
+          "expr": "deflated"
+        },
+        {
+          "id": "jo",
+          "pos": "R",
+          "pose": "phone",
+          "expr": "sad"
+        }
+      ],
+      "beats": [
+        {
+          "som": "thud"
+        },
+        {
+          "fala": "nando",
+          "texto": "Secou. Nem bafo de gasolina tem."
+        },
+        {
+          "fala": "jo",
+          "texto": "Rute? Alô? Tá aí, vida?"
+        },
+        {
+          "som": "cricket"
+        },
+        {
+          "fala": "jo",
+          "texto": "Pô, pai, empurra aí que eu pego na frente."
+        },
+        {
+          "fala": "nando",
+          "texto": "Com essa hérnia? Só se for pra dar seta."
+        }
+      ],
+      "local": "rua",
+      "placa": "RESERVA"
+    },
+    {
+      "shot": "close",
+      "musica": "epic",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "C",
+          "pose": "strain",
+          "expr": "strain"
+        }
+      ],
+      "beats": [
+        {
+          "narrador": "Um gelo de verdade desperta a Força do Gelo."
+        },
+        {
+          "som": "charge"
+        },
+        {
+          "puf": "jo",
+          "acao": "aparece",
+          "palavra": "VRUM!"
+        },
+        {
+          "onomatopeia": "UPA!"
+        },
+        {
+          "fala": "jo",
+          "texto": "Ué. Cadê o chão?"
+        },
+        {
+          "fala": "jo",
+          "texto": "Pai, tu tá filmando de baixo do caminhão?!"
+        },
+        {
+          "fala": "jo",
+          "texto": "Sai daí, mané!"
+        }
+      ]
+    },
+    {
+      "shot": "mapa",
+      "musica": "epic",
+      "elenco": [],
+      "beats": [
+        {
+          "narrador": "Com o mindinho, ergueria um continente."
+        },
+        {
+          "narrador": "Hoje, leva um ¾ pra casa."
+        }
+      ],
+      "pinos": [
+        "Madureira",
+        "África",
+        "Antártida"
+      ],
+      "desbloqueado": "Madureira"
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "L",
+          "pose": "up",
+          "expr": "smug"
+        },
+        {
+          "id": "nando",
+          "pos": "R",
+          "pose": "phone",
+          "expr": "starry"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "nando",
+          "texto": "Dá um tchau pro vídeo, cria!"
+        },
+        {
+          "fala": "jo",
+          "texto": "Segura meu chinelo, tá escapando."
+        },
+        {
+          "fala": "nando",
+          "texto": "Quer descansar na esquina?"
+        },
+        {
+          "fala": "jo",
+          "texto": "Deixa que eu carrego esse caô."
+        }
+      ],
+      "local": "rua",
+      "placa": "FRETE ATÉ EM LADEIRA"
+    },
+    {
+      "shot": "wide",
+      "musica": "novela",
+      "elenco": [
+        {
+          "id": "rute",
+          "pos": "L",
+          "pose": "cross",
+          "expr": "suspicious"
+        },
+        {
+          "id": "jo",
+          "pos": "C",
+          "pose": "up",
+          "expr": "happy"
+        },
+        {
+          "id": "nando",
+          "pos": "R",
+          "pose": "point",
+          "expr": "panic"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "rute",
+          "texto": "Jô."
+        },
+        {
+          "falha": "jo"
+        },
+        {
+          "som": "thud"
+        },
+        {
+          "onomatopeia": "BUM!"
+        },
+        {
+          "fala": "jo",
+          "texto": "Caraca! Foi tu falar e eu arreei!"
+        },
+        {
+          "fala": "nando",
+          "texto": "Ainda bem que já tava na vaga."
+        },
+        {
+          "fala": "rute",
+          "texto": "Tu lembrou do calço?"
+        },
+        {
+          "fala": "jo",
+          "texto": "Lembrei."
+        },
+        {
+          "fala": "rute",
+          "texto": "Do calço tu lembra."
+        }
+      ],
+      "local": "laje"
+    },
+    {
+      "shot": "celular",
+      "musica": "funk",
+      "elenco": [],
+      "beats": [
+        {
+          "som": "ping"
+        },
+        {
+          "notificacao": [
+            "NOVO FRETE",
+            "R$ 3.000 líquidos"
+          ],
+          "cor": "verde"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Vi a moça do caminhão. Três mil pra subir um instrumento. Fecha?"
+        }
+      ],
+      "tela": {
+        "tipo": "chat",
+        "de": "VÍDEO",
+        "texto": "82 mil visualizações"
+      }
+    },
+    {
+      "shot": "split",
+      "musica": "epic",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "shock"
+        },
+        {
+          "id": "rute",
+          "pos": "C",
+          "pose": "hold",
+          "expr": "suspicious"
+        },
+        {
+          "id": "nando",
+          "pos": "R",
+          "pose": "up2",
+          "expr": "happy"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "jo",
+          "texto": "Rute, é a caução todinha! Metade pra cada!"
+        },
+        {
+          "fala": "rute",
+          "texto": "E que instrumento paga três mil, criatura?"
+        },
+        {
+          "fala": "nando",
+          "texto": "Pelo áudio, coisa de criança."
+        },
+        {
+          "som": "sting"
+        },
+        {
+          "fala": "telefone",
+          "texto": "É só um pianinho. De cauda."
+        }
+      ]
+    }
+  ]
+}

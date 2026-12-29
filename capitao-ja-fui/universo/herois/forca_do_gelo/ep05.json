@@ -1,0 +1,347 @@
+{
+  "n": 5,
+  "titulo": "A CHAVE É O PIX",
+  "proximo": "CRÉDITO NA PRAÇA",
+  "cenas": [
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "rute",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "happy"
+        },
+        {
+          "id": "jo",
+          "pos": "R",
+          "pose": "hold",
+          "expr": "panic"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "rute",
+          "texto": "Reserva até amanhã, meio-dia. Minha metade já foi."
+        },
+        {
+          "fala": "jo",
+          "texto": "Meio-dia cravado ou meio-dia de quem tá vindo de Bangu?"
+        },
+        {
+          "fala": "rute",
+          "texto": "Cravado. Faz o PIX aí, mozão."
+        },
+        {
+          "fala": "jo",
+          "texto": "Tu lembra que a gente queria uma coisa nossa?"
+        }
+      ],
+      "local": "praca",
+      "placa": "RUA DO SOL • 82"
+    },
+    {
+      "shot": "fantasia",
+      "musica": "fantasia",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "C",
+          "pose": "up2",
+          "expr": "starry"
+        }
+      ],
+      "beats": [
+        {
+          "narrador": "Na véspera, uma visão de futuro. Em doze parcelas."
+        },
+        {
+          "fala": "telefone",
+          "texto": "Caminhão baú, novinho de pintura. Sinal de mil e quinhentos."
+        },
+        {
+          "fala": "jo",
+          "texto": "Banco de couro?"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Capa. Mas engana legal."
+        },
+        {
+          "fala": "jo",
+          "texto": "Mete a chave PIX aí!"
+        }
+      ],
+      "chuva": "dinheiro"
+    },
+    {
+      "shot": "split",
+      "musica": "novela",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "L",
+          "pose": "shrug",
+          "expr": "deflated"
+        },
+        {
+          "id": "rute",
+          "pos": "R",
+          "pose": "cross",
+          "expr": "suspicious"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "jo",
+          "texto": "Dei minha metade de sinal num caminhão."
+        },
+        {
+          "fala": "rute",
+          "texto": "Tu comprou outro caminhão com a nossa casa?"
+        },
+        {
+          "fala": "jo",
+          "texto": "Pra gente parar de alugar o do meu tio, pô."
+        },
+        {
+          "fala": "rute",
+          "texto": "Então vende. Liga ele e leva na feira."
+        },
+        {
+          "fala": "jo",
+          "texto": "Aí que tá. Ligar é mó função."
+        }
+      ]
+    },
+    {
+      "shot": "celular",
+      "musica": "none",
+      "elenco": [],
+      "beats": [
+        {
+          "som": "ping"
+        },
+        {
+          "notificacao": [
+            "VENDA NO ESTADO",
+            "Motor não incluso"
+          ],
+          "cor": "vermelho"
+        },
+        {
+          "fala": "telefone",
+          "texto": "O motor da foto era do caminhão do lado, irmã."
+        }
+      ],
+      "tela": {
+        "tipo": "chat",
+        "de": "VENDEDOR",
+        "texto": "Retirada só de reboque"
+      }
+    },
+    {
+      "shot": "wide",
+      "musica": "novela",
+      "elenco": [
+        {
+          "id": "rute",
+          "pos": "L",
+          "pose": "point",
+          "expr": "furious"
+        },
+        {
+          "id": "jo",
+          "pos": "R",
+          "pose": "face",
+          "expr": "sad"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "rute",
+          "texto": "Tu viu um motor no chão e achou que era dele?"
+        },
+        {
+          "fala": "jo",
+          "texto": "Tava na sombra dele, vida."
+        },
+        {
+          "fala": "rute",
+          "texto": "Eu fiz três viradas de som pra juntar essa grana."
+        },
+        {
+          "fala": "jo",
+          "texto": "Vou resolver no banco. Fala alguma coisa."
+        },
+        {
+          "fala": "rute",
+          "texto": "Já falei até demais. Me dá um tempo."
+        }
+      ],
+      "local": "rua"
+    },
+    {
+      "shot": "close",
+      "musica": "epic",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "C",
+          "pose": "phone",
+          "expr": "sad"
+        }
+      ],
+      "beats": [
+        {
+          "pausa": 1.2
+        },
+        {
+          "narrador": "O silêncio volta. A calçada cede um palmo."
+        },
+        {
+          "som": "charge"
+        },
+        {
+          "puf": "jo",
+          "acao": "aparece",
+          "palavra": "CRAC!"
+        },
+        {
+          "onomatopeia": "TRINC!"
+        },
+        {
+          "fala": "jo",
+          "texto": "Ih. Voltou com ódio."
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "nando",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "happy"
+        },
+        {
+          "id": "jo",
+          "pos": "R",
+          "pose": "give",
+          "expr": "normal"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "nando",
+          "texto": "Bora pedir crédito no teu MEI. Puxa aí."
+        },
+        {
+          "fala": "jo",
+          "texto": "Tá emperrada essa porr..."
+        },
+        {
+          "som": "hit"
+        },
+        {
+          "onomatopeia": "CRÁÁÁ!"
+        },
+        {
+          "fala": "jo",
+          "texto": "Pai, pega a porta!"
+        },
+        {
+          "fala": "nando",
+          "texto": "Com a parede junto? Tá maluca?"
+        }
+      ],
+      "local": "banco",
+      "placa": "PUXE"
+    },
+    {
+      "shot": "wide",
+      "musica": "sad",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "L",
+          "pose": "strain",
+          "expr": "panic"
+        },
+        {
+          "id": "nando",
+          "pos": "R",
+          "pose": "point",
+          "expr": "suspicious"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "nando",
+          "texto": "Bota de volta bem devagarinho."
+        },
+        {
+          "som": "ping"
+        },
+        {
+          "notificacao": [
+            "RUTE",
+            "Chegou no banco?"
+          ],
+          "cor": "verde"
+        },
+        {
+          "falha": "jo"
+        },
+        {
+          "som": "thud"
+        },
+        {
+          "fala": "jo",
+          "texto": "Cheguei. A porta é que saiu."
+        },
+        {
+          "fala": "nando",
+          "texto": "Responde pra ela que tu abriu uma agência."
+        }
+      ],
+      "local": "banco",
+      "placa": "EMPURRE • LADO DE DENTRO"
+    },
+    {
+      "shot": "close",
+      "musica": "novela",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "C",
+          "pose": "phone",
+          "expr": "shock"
+        }
+      ],
+      "beats": [
+        {
+          "som": "ring"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Dona Jordana? Aqui é o gerente. Vi sua entrada pelas câmeras."
+        },
+        {
+          "fala": "jo",
+          "texto": "Pô, então já viu que eu preciso de crédito."
+        },
+        {
+          "fala": "telefone",
+          "texto": "Vi. A senhora prefere o orçamento do vidraceiro antes ou depois?"
+        },
+        {
+          "som": "sting"
+        }
+      ]
+    }
+  ]
+}

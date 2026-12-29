@@ -1,0 +1,164 @@
+{
+  "id": "seu_segunda_via",
+  "serie": "SEU SEGUNDA VIA",
+  "slogan": "Até a eternidade tem horário de atendimento.",
+  "poder": "Pode trazer qualquer morto de volta à vida apresentando a certidão de óbito original. O ressuscitado só fica entre os vivos em dia útil, das dez às quatro, e precisa bater ponto de novo com a certidão a cada manhã.",
+  "cast": {
+    "dario": {
+      "nome": "Dário Batista",
+      "descricao": "Despachante de 46 anos do Méier, Zona Norte do Rio. Consegue tirar qualquer pendência do caminho, menos uma conversa com a mãe. Bordão — Pra ontem vai ter taxa.",
+      "visual": {
+        "body": "m",
+        "skin": [
+          171,
+          106,
+          72
+        ],
+        "top": [
+          119,
+          43,
+          184
+        ],
+        "bottom": [
+          57,
+          26,
+          86
+        ],
+        "hair": "slick",
+        "hc": [
+          43,
+          32,
+          33
+        ],
+        "stubble": true,
+        "sleeve": "long",
+        "tie": [
+          255,
+          255,
+          255
+        ],
+        "feet": "shoe",
+        "cape": true,
+        "cape_color": [
+          222,
+          197,
+          255
+        ],
+        "emblem": true,
+        "emblem_text": "SV",
+        "emblem_color": [
+          255,
+          255,
+          255
+        ],
+        "emblem_ink": [
+          91,
+          20,
+          149
+        ]
+      },
+      "voz": 121,
+      "heroi": true
+    },
+    "lourdes": {
+      "nome": "Lourdes Batista",
+      "descricao": "Mãe falecida de Dário, 71 anos. Fundou o bar da família e quer curtir a aposentadoria que perdeu. Bordão — Já morri de trabalhar uma vez.",
+      "visual": {
+        "body": "f",
+        "skin": [
+          145,
+          84,
+          55
+        ],
+        "top": [
+          242,
+          115,
+          46
+        ],
+        "hair": "short",
+        "hc": [
+          235,
+          231,
+          216
+        ],
+        "shades": true,
+        "flowers": true,
+        "feet": "sandal"
+      },
+      "voz": 246
+    },
+    "ivo": {
+      "nome": "Ivo Reis",
+      "descricao": "Marido de Dário, 42 anos, cozinheiro do bar. Tem horror a improviso e três planos pra cada desastre. Bordão — No meu turno, assombração lava copo.",
+      "visual": {
+        "body": "m",
+        "skin": [
+          236,
+          187,
+          151
+        ],
+        "top": [
+          36,
+          84,
+          83
+        ],
+        "hair": "messy",
+        "hc": [
+          81,
+          53,
+          32
+        ],
+        "belly": true,
+        "apron": [
+          221,
+          196,
+          159
+        ],
+        "feet": "shoe"
+      },
+      "voz": 149
+    }
+  },
+  "episodios": [
+    {
+      "n": 1,
+      "titulo": "MAMÃE TÁ ON",
+      "sinopse": "Às três e cinquenta e nove, Dário ressuscita Lourdes pra saber onde ela guardou a escritura do bar. Ela gasta o minuto inteiro reclamando do preço do bolinho e some apontando pra uma foto de praia."
+    },
+    {
+      "n": 2,
+      "titulo": "SOL DE DIA ÚTIL",
+      "sinopse": "Dário leva a mãe à praia atrás de uma pista e descobre que o dedo apontava mesmo era pra uma vontade de pegar sol. Entre dois mergulhos, Lourdes conta que perdeu o bar numa partida de sueca."
+    },
+    {
+      "n": 3,
+      "titulo": "TRUCO É OUTRO JOGO",
+      "sinopse": "Dário passa a manhã treinando blefe até Ivo explicar que na sueca ele vai ter que arrumar um parceiro. Lourdes topa jogar a revanche se o filho trouxer de volta a dupla adversária."
+    },
+    {
+      "n": 4,
+      "titulo": "FIRMA RECONHECIDA",
+      "sinopse": "Os dois falecidos eram clientes de Dário e as certidões originais estão na pasta de serviço urgente desde 1998. A dupla brota no bar e exige o mesmo juiz da partida, que ainda por cima tá vivo."
+    },
+    {
+      "n": 5,
+      "titulo": "O JUIZ PEDE VISTA",
+      "sinopse": "O juiz reconhece a assinatura na aposta, mas pede os óculos pra distinguir um bar de um lar. Ivo amplia a foto do papel no celular e descobre que o prêmio era o Bar do Méier com tudo dentro."
+    },
+    {
+      "n": 6,
+      "titulo": "TUDO DENTRO",
+      "sinopse": "Ivo tira até o gelo do bar e Lourdes manda devolver os dois adversários que ele botou na calçada. Com o placar empatado e um ás na mão, Dário vê o relógio marcar quatro em ponto na véspera de um feriadão."
+    },
+    {
+      "n": 7,
+      "titulo": "EMENDA PARLAMENTAR",
+      "sinopse": "Dário passa quatro dias segurando o ás até Ivo lembrar que dava pra guardar a carta no bolso. Na terça, Lourdes volta, vê o naipe e manda o filho perder de propósito."
+    },
+    {
+      "n": 8,
+      "titulo": "MORTO NÃO PAGA CONTA",
+      "sinopse": "Dário perde e Lourdes entrega aos vencedores o Bar do Méier, a miniatura de madeira da foto, com os copinhos e tudo. Assim que Lourdes tira a escritura do bar de verdade de trás da foto, chega uma caixa de certidões e um pedido de orçamento pra reunir todas as formações de uma escola de samba."
+    }
+  ]
+}

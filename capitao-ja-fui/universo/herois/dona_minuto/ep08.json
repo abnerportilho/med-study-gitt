@@ -1,0 +1,529 @@
+{
+  "n": 8,
+  "titulo": "PASSA O PONTO",
+  "proximo": "ESTORNO EM MASSA",
+  "cenas": [
+    {
+      "shot": "wide",
+      "musica": "novela",
+      "elenco": [
+        {
+          "id": "neide",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "happy"
+        },
+        {
+          "id": "cida",
+          "pos": "R",
+          "pose": "phone",
+          "expr": "shock"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "cida",
+          "texto": "Neide?! Tu tá me ligando daqui?"
+        },
+        {
+          "fala": "neide",
+          "texto": "Queria ver se tu atendia rápido. Passou."
+        },
+        {
+          "fala": "cida",
+          "texto": "Tu vai pagar duzentos e dez pra desfazer o quê?"
+        },
+        {
+          "fala": "neide",
+          "texto": "A primeira garfada. Quero comer ela duas vezes."
+        },
+        {
+          "fala": "cida",
+          "texto": "Come duas, ué."
+        },
+        {
+          "fala": "neide",
+          "texto": "A segunda eu já sei que tá boa."
+        }
+      ],
+      "local": "lanchonete",
+      "placa": "17H57 • ÚLTIMA VOLTA R$ 210"
+    },
+    {
+      "shot": "split",
+      "musica": "none",
+      "elenco": [
+        {
+          "id": "cida",
+          "pos": "L",
+          "pose": "cross",
+          "expr": "suspicious"
+        },
+        {
+          "id": "neide",
+          "pos": "R",
+          "pose": "hold",
+          "expr": "sad"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "cida",
+          "texto": "Só eu vou lembrar da primeira, dona Neide."
+        },
+        {
+          "fala": "neide",
+          "texto": "Melhor ainda. Vou ter duas surpresas."
+        },
+        {
+          "fala": "neide",
+          "texto": "Quarenta anos aqui, Cida. Hoje eu quero sentir a estreia."
+        },
+        {
+          "fala": "cida",
+          "texto": "Então espera um minuto depois do PIX. Pra tu lembrar do trato."
+        },
+        {
+          "som": "pix"
+        },
+        {
+          "notificacao": [
+            "PIX • NEIDE LUZ",
+            "R$ 210 • Saldo R$ 1.010"
+          ],
+          "cor": "verde"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "beto",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "smug"
+        },
+        {
+          "id": "neide",
+          "pos": "C",
+          "pose": "hold",
+          "expr": "happy"
+        },
+        {
+          "id": "cida",
+          "pos": "R",
+          "pose": "hips",
+          "expr": "normal"
+        }
+      ],
+      "beats": [
+        {
+          "narrador": "Um minuto depois. A chapa silencia."
+        },
+        {
+          "fala": "beto",
+          "texto": "Cronômetro valendo. Vai na fé, coroa."
+        },
+        {
+          "fala": "neide",
+          "texto": "Hum... Tu queimou a pontinha da banana."
+        },
+        {
+          "fala": "cida",
+          "texto": "Ih, pegou no fundo. Foi mal."
+        },
+        {
+          "fala": "neide",
+          "texto": "Era assim que meu pai fazia pra mim."
+        },
+        {
+          "pausa": 1.0
+        },
+        {
+          "fala": "neide",
+          "texto": "Caramba. Eu tinha esquecido dele na cozinha."
+        }
+      ],
+      "local": "lanchonete",
+      "placa": "17H58 • DESPEDIDA"
+    },
+    {
+      "shot": "close",
+      "musica": "epic",
+      "elenco": [
+        {
+          "id": "cida",
+          "pos": "C",
+          "pose": "strain",
+          "expr": "cry"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "cida",
+          "texto": "Dá pra segurar aqui só mais um tiquinho?"
+        },
+        {
+          "falha": "cida"
+        },
+        {
+          "notificacao": [
+            "DONA MINUTO",
+            "Pausa indisponível"
+          ],
+          "cor": "vermelho"
+        },
+        {
+          "fala": "cida",
+          "texto": "Então vai. Um minuto inteirinho pra ela."
+        },
+        {
+          "som": "charge"
+        },
+        {
+          "puf": "cida",
+          "acao": "some",
+          "palavra": "TIC!"
+        },
+        {
+          "puf": "cida",
+          "acao": "aparece",
+          "palavra": "CAT!"
+        },
+        {
+          "onomatopeia": "VUUUSH!"
+        },
+        {
+          "notificacao": [
+            "EXTRATO",
+            "− R$ 10 • Saldo R$ 1.000"
+          ],
+          "cor": "vermelho"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "beto",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "smug"
+        },
+        {
+          "id": "neide",
+          "pos": "C",
+          "pose": "hold",
+          "expr": "happy"
+        },
+        {
+          "id": "cida",
+          "pos": "R",
+          "pose": "hips",
+          "expr": "normal"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "beto",
+          "texto": "Cronômetro valendo. Vai na fé, coroa."
+        },
+        {
+          "fala": "neide",
+          "texto": "Hum... Tu queimou a pontinha da banana."
+        },
+        {
+          "fala": "cida",
+          "texto": "Foi de propósito."
+        },
+        {
+          "fala": "neide",
+          "texto": "Era assim que meu pai fazia pra mim."
+        },
+        {
+          "muda": "cida",
+          "pose": "face",
+          "expr": "cry"
+        },
+        {
+          "fala": "neide",
+          "texto": "Ué, tu conheceu meu pai?"
+        },
+        {
+          "fala": "cida",
+          "texto": "Agora conheci."
+        }
+      ],
+      "local": "lanchonete",
+      "placa": "17H58 • DESPEDIDA"
+    },
+    {
+      "shot": "split",
+      "musica": "novela",
+      "elenco": [
+        {
+          "id": "cida",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "happy"
+        },
+        {
+          "id": "neide",
+          "pos": "C",
+          "pose": "give",
+          "expr": "happy"
+        },
+        {
+          "id": "beto",
+          "pos": "R",
+          "pose": "up2",
+          "expr": "starry"
+        }
+      ],
+      "beats": [
+        {
+          "som": "pix"
+        },
+        {
+          "notificacao": [
+            "ENTRADA • NEIDE",
+            "− R$ 1.000 • Saldo R$ 0"
+          ],
+          "cor": "vermelho"
+        },
+        {
+          "fala": "cida",
+          "texto": "Mil na tua mão. Confere aí."
+        },
+        {
+          "fala": "neide",
+          "texto": "Certinho. A chave é tua. Como fechou o caixa?"
+        },
+        {
+          "fala": "cida",
+          "texto": "Zerado. Devo dez ao Beto e um salário a mim."
+        },
+        {
+          "fala": "neide",
+          "texto": "Até que enfim tu apareceu no caderno."
+        },
+        {
+          "som": "fanfare"
+        }
+      ]
+    },
+    {
+      "shot": "fantasia",
+      "musica": "fantasia",
+      "elenco": [
+        {
+          "id": "cida",
+          "pos": "L",
+          "pose": "up2",
+          "expr": "happy"
+        },
+        {
+          "id": "neide",
+          "pos": "C",
+          "pose": "up",
+          "expr": "happy"
+        },
+        {
+          "id": "beto",
+          "pos": "R",
+          "pose": "give",
+          "expr": "smug"
+        }
+      ],
+      "beats": [
+        {
+          "narrador": "Ascende ao trono de aço inox a senhora de todo o tempo!"
+        },
+        {
+          "fala": "cida",
+          "texto": "Minha primeira ordem como dona é aumentar o intervalo."
+        },
+        {
+          "fala": "beto",
+          "texto": "Pra quanto?"
+        },
+        {
+          "fala": "cida",
+          "texto": "Pra um."
+        }
+      ],
+      "chuva": "confete"
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "cida",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "happy"
+        },
+        {
+          "id": "beto",
+          "pos": "C",
+          "pose": "give",
+          "expr": "smug"
+        },
+        {
+          "id": "neide",
+          "pos": "R",
+          "pose": "nails",
+          "expr": "happy"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "neide",
+          "texto": "Me vê um frango com banana queimada, patroa."
+        },
+        {
+          "fala": "beto",
+          "texto": "Primeira venda! Vinte em espécie."
+        },
+        {
+          "fala": "cida",
+          "texto": "Dez da tua entrega. Dez pra mim."
+        },
+        {
+          "som": "cash"
+        },
+        {
+          "fala": "neide",
+          "texto": "E o lucro?"
+        },
+        {
+          "fala": "cida",
+          "texto": "Tá almoçando. Deixa ela."
+        },
+        {
+          "som": "ring"
+        }
+      ],
+      "local": "lanchonete",
+      "placa": "SÁBADO • INAUGURAÇÃO DA CIDA"
+    },
+    {
+      "shot": "celular",
+      "musica": "none",
+      "elenco": [],
+      "beats": [
+        {
+          "fala": "telefone",
+          "texto": "Detectamos cobranças indevidas. O estorno será feito na unidade original."
+        },
+        {
+          "som": "ping"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Para recusar, toque em cancelar até ontem."
+        },
+        {
+          "som": "lock"
+        },
+        {
+          "notificacao": [
+            "ESTORNO AUTOMÁTICO",
+            "Devolvendo minutos..."
+          ],
+          "cor": "vermelho"
+        }
+      ],
+      "tela": {
+        "tipo": "chat",
+        "de": "BANCO • REVISÃO DE TARIFAS",
+        "texto": "Quer de volta cada minuto cobrado indevidamente?"
+      }
+    },
+    {
+      "shot": "mapa",
+      "musica": "epic",
+      "elenco": [],
+      "beats": [
+        {
+          "onomatopeia": "TAC! TIC!"
+        },
+        {
+          "narrador": "O planeta inteiro começa a girar de ré."
+        },
+        {
+          "notificacao": [
+            "CALENDÁRIO",
+            "SÁBADO → SEXTA → QUINTA"
+          ],
+          "cor": "vermelho"
+        }
+      ],
+      "pinos": [
+        "Sydney",
+        "Lisboa",
+        "Realengo",
+        "Campo Grande"
+      ],
+      "desbloqueado": "Campo Grande"
+    },
+    {
+      "shot": "wide",
+      "musica": "novela",
+      "elenco": [
+        {
+          "id": "beto",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "panic"
+        },
+        {
+          "id": "cida",
+          "pos": "C",
+          "pose": "point",
+          "expr": "shock"
+        },
+        {
+          "id": "neide",
+          "pos": "R",
+          "pose": "cross",
+          "expr": "suspicious"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "beto",
+          "texto": "Coé, por que meu calendário tá arrancando folha sozinho?"
+        },
+        {
+          "fala": "cida",
+          "texto": "Eu queria meus dez conto, não a semana passada!"
+        },
+        {
+          "som": "sting"
+        },
+        {
+          "notificacao": [
+            "CALENDÁRIO",
+            "TERÇA → SEGUNDA → DOMINGO"
+          ],
+          "cor": "vermelho"
+        },
+        {
+          "fala": "neide",
+          "texto": "Garota, quem te deu a chave do meu ponto?"
+        },
+        {
+          "congela": true
+        }
+      ],
+      "local": "lanchonete",
+      "placa": "QUARTA-FEIRA"
+    }
+  ]
+}

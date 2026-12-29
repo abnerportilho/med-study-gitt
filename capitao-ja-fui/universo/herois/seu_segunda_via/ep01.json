@@ -1,0 +1,411 @@
+{
+  "n": 1,
+  "titulo": "MAMÃE TÁ ON",
+  "proximo": "SOL DE DIA ÚTIL",
+  "cenas": [
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "beats": [
+        {
+          "fala": "ivo",
+          "texto": "Amor, cadê a escritura? O banco fecha às quatro."
+        },
+        {
+          "fala": "dario",
+          "texto": "Tô catando desde cedo. Achei até teu brinco de pressão."
+        },
+        {
+          "fala": "ivo",
+          "texto": "Era da tua mãe."
+        },
+        {
+          "fala": "dario",
+          "texto": "Usava escondido, né, safado?"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Usava. Foca."
+        }
+      ],
+      "local": "bar",
+      "placa": "REALENGO • QUINTA",
+      "elenco": [
+        {
+          "id": "ivo",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "angry"
+        },
+        {
+          "id": "dario",
+          "pos": "R",
+          "pose": "phone",
+          "expr": "suspicious"
+        }
+      ]
+    },
+    {
+      "shot": "celular",
+      "musica": "sad",
+      "beats": [
+        {
+          "som": "ping"
+        },
+        {
+          "fala": "telefone",
+          "texto": "A foto do teto caído eu já recebi, seu Dário."
+        },
+        {
+          "fala": "telefone",
+          "texto": "Preciso da prova de que o teto é de vocês."
+        }
+      ],
+      "tela": {
+        "tipo": "chat",
+        "de": "GERENTE",
+        "texto": "Sem escritura, sem crédito pra obra."
+      }
+    },
+    {
+      "shot": "close",
+      "musica": "epic",
+      "beats": [
+        {
+          "narrador": "No Méier, um homem aprendeu a rasgar o véu da morte."
+        },
+        {
+          "fala": "dario",
+          "texto": "Tá na mão. Certidão de óbito da mamãe."
+        },
+        {
+          "falha": "dario"
+        },
+        {
+          "som": "scratch"
+        },
+        {
+          "fala": "dario",
+          "texto": "Peraí. Essa aqui é a xerox da funerária."
+        }
+      ],
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "C",
+          "pose": "hold",
+          "expr": "smug"
+        }
+      ]
+    },
+    {
+      "shot": "fantasia",
+      "musica": "fantasia",
+      "beats": [
+        {
+          "narrador": "Com o original, até os antigos reis se erguerão!"
+        },
+        {
+          "fala": "dario",
+          "texto": "Coé, faraó! Onde tu guardou o ouro?"
+        },
+        {
+          "som": "cash"
+        },
+        {
+          "fala": "dario",
+          "texto": "Pra ontem vai ter taxa."
+        }
+      ],
+      "chuva": "confete",
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "C",
+          "pose": "up",
+          "expr": "starry"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "epic",
+      "beats": [
+        {
+          "fala": "dario",
+          "texto": "Original! Bate o ponto aí, mãe!"
+        },
+        {
+          "som": "charge"
+        },
+        {
+          "puf": "lourdes",
+          "acao": "aparece",
+          "palavra": "TUM!"
+        },
+        {
+          "onomatopeia": "VOLTOU!"
+        },
+        {
+          "notificacao": [
+            "PONTO CELESTIAL",
+            "Lourdes • saída às 16h"
+          ],
+          "cor": "verde"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Oito conto?"
+        },
+        {
+          "fala": "dario",
+          "texto": "Mãe?"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "OITO CONTO?!"
+        }
+      ],
+      "local": "bar",
+      "placa": "15H59",
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "L",
+          "pose": "give",
+          "expr": "strain"
+        },
+        {
+          "id": "lourdes",
+          "pos": "C",
+          "pose": "hips",
+          "expr": "suspicious"
+        },
+        {
+          "id": "ivo",
+          "pos": "R",
+          "pose": "cross",
+          "expr": "shock"
+        }
+      ]
+    },
+    {
+      "shot": "split",
+      "musica": "novela",
+      "beats": [
+        {
+          "fala": "dario",
+          "texto": "Onde a senhora enfiou a escritura do bar?"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Nesse bolinho aí tem o quê? Um quarto e sala?"
+        },
+        {
+          "fala": "dario",
+          "texto": "Tem bacalhau."
+        },
+        {
+          "fala": "lourdes",
+          "texto": "E o resto do peixe, tá pagando faculdade?"
+        }
+      ],
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "L",
+          "pose": "shrug",
+          "expr": "shock"
+        },
+        {
+          "id": "lourdes",
+          "pos": "R",
+          "pose": "point",
+          "expr": "furious"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "beats": [
+        {
+          "fala": "ivo",
+          "texto": "Sogra, viu quanto tá o azeite?"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Vi. Tu fritou um só e jogou a lata fora?"
+        },
+        {
+          "fala": "dario",
+          "texto": "Faltam vinte segundos, pô!"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "A esse preço dá tempo de vender nenhum."
+        }
+      ],
+      "local": "bar",
+      "placa": "BOLINHO • R$ 8",
+      "elenco": [
+        {
+          "id": "ivo",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "suspicious"
+        },
+        {
+          "id": "lourdes",
+          "pos": "C",
+          "pose": "cross",
+          "expr": "angry"
+        },
+        {
+          "id": "dario",
+          "pos": "R",
+          "pose": "phone",
+          "expr": "panic"
+        }
+      ]
+    },
+    {
+      "shot": "close",
+      "musica": "sad",
+      "beats": [
+        {
+          "fala": "lourdes",
+          "texto": "E essa bolinha mirrada aqui?"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Na minha época, dois desse e o peão perdia o busão."
+        },
+        {
+          "som": "heartbeat"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Tinha que sentar pra digerir, meu filho!"
+        }
+      ],
+      "elenco": [
+        {
+          "id": "lourdes",
+          "pos": "C",
+          "pose": "point",
+          "expr": "suspicious"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "none",
+      "beats": [
+        {
+          "fala": "dario",
+          "texto": "Onde, mãe? Aponta pelo menos!"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Ó, com oito conto eu ia era pra…"
+        },
+        {
+          "puf": "lourdes",
+          "acao": "some",
+          "palavra": "FUI!"
+        },
+        {
+          "som": "thud"
+        },
+        {
+          "fala": "ivo",
+          "texto": "A foto da praia! O dedo tava na foto!"
+        },
+        {
+          "fala": "dario",
+          "texto": "Mãe, volta aqui!"
+        },
+        {
+          "falha": "dario"
+        },
+        {
+          "notificacao": [
+            "EXPEDIENTE ENCERRADO",
+            "Dia útil • 10h às 16h"
+          ],
+          "cor": "vermelho"
+        }
+      ],
+      "local": "bar",
+      "placa": "16H00",
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "L",
+          "pose": "point",
+          "expr": "panic"
+        },
+        {
+          "id": "lourdes",
+          "pos": "C",
+          "pose": "point",
+          "expr": "angry"
+        },
+        {
+          "id": "ivo",
+          "pos": "R",
+          "pose": "shrug",
+          "expr": "shock"
+        }
+      ]
+    },
+    {
+      "shot": "split",
+      "musica": "epic",
+      "beats": [
+        {
+          "fala": "ivo",
+          "texto": "Amanhã, dez horas, bate o ponto dela de novo."
+        },
+        {
+          "fala": "dario",
+          "texto": "Na praia? Com a certidão original?"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Bota num saquinho, cria."
+        },
+        {
+          "fala": "dario",
+          "texto": "E a obra?"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Vendi um bolinho. Já dá pra comprar um balde."
+        },
+        {
+          "som": "rimshot"
+        },
+        {
+          "fala": "dario",
+          "texto": "Amplia aí… Que troço é esse no colo dela?"
+        }
+      ],
+      "elenco": [
+        {
+          "id": "ivo",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "sly"
+        },
+        {
+          "id": "dario",
+          "pos": "R",
+          "pose": "hold",
+          "expr": "deflated"
+        }
+      ]
+    }
+  ]
+}

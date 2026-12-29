@@ -1,0 +1,399 @@
+{
+  "n": 3,
+  "titulo": "DESDIZ AÍ",
+  "proximo": "ATACADO DO REMORSO",
+  "cenas": [
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "cida",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "panic"
+        },
+        {
+          "id": "beto",
+          "pos": "R",
+          "pose": "hold",
+          "expr": "normal"
+        }
+      ],
+      "beats": [
+        {
+          "narrador": "O destino de um casamento cabe num balão de áudio."
+        },
+        {
+          "fala": "cida",
+          "texto": "Beto, marca vinte no relógio. Corre!"
+        },
+        {
+          "fala": "beto",
+          "texto": "Já tá em vinte e três, patroa."
+        },
+        {
+          "fala": "telefone",
+          "texto": "Eu tô meio alto. Tu aceita vale-chope?"
+        },
+        {
+          "fala": "cida",
+          "texto": "Trinta no PIX, mozão. E para de respirar no microfone!"
+        }
+      ],
+      "local": "rua"
+    },
+    {
+      "shot": "celular",
+      "musica": "onibus",
+      "elenco": [],
+      "beats": [
+        {
+          "som": "ping"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Aí, encaminhei pra tu ouvir."
+        },
+        {
+          "fala": "telefone",
+          "texto": "No fim tem um arroto. Dá pra salvar só o começo?"
+        },
+        {
+          "narrador": "Trinta e dois segundos."
+        }
+      ],
+      "tela": {
+        "tipo": "chat",
+        "de": "NOIVO 🍺",
+        "texto": "Foi mal, amor. Tava com a Jéssica, a Ju e a Dani."
+      }
+    },
+    {
+      "shot": "close",
+      "musica": "epic",
+      "elenco": [
+        {
+          "id": "cida",
+          "pos": "C",
+          "pose": "phone",
+          "expr": "angry"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "cida",
+          "texto": "Cadê o PIX, abençoado?"
+        },
+        {
+          "falha": "cida"
+        },
+        {
+          "notificacao": [
+            "CONTA VAZIA",
+            "Volta indisponível"
+          ],
+          "cor": "vermelho"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Tô botando a senha. Ih, essa é do portão."
+        },
+        {
+          "fala": "cida",
+          "texto": "PELO AMOR DE DEUS, USA O DEDO!",
+          "estilo": "grito"
+        },
+        {
+          "som": "pix"
+        },
+        {
+          "notificacao": [
+            "PIX RECEBIDO",
+            "R$ 30 • Saldo R$ 30"
+          ],
+          "cor": "verde"
+        }
+      ]
+    },
+    {
+      "shot": "split",
+      "musica": "epic",
+      "elenco": [
+        {
+          "id": "beto",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "panic"
+        },
+        {
+          "id": "cida",
+          "pos": "R",
+          "pose": "strain",
+          "expr": "strain"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "beto",
+          "texto": "Cinquenta e sete!"
+        },
+        {
+          "fala": "cida",
+          "texto": "Não manda mais nada, hein!"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Pode deixar, mãe."
+        },
+        {
+          "fala": "beto",
+          "texto": "Cinquenta e nove!"
+        },
+        {
+          "som": "charge"
+        },
+        {
+          "puf": "cida",
+          "acao": "some",
+          "palavra": "TIC!"
+        },
+        {
+          "puf": "cida",
+          "acao": "aparece",
+          "palavra": "CAT!"
+        },
+        {
+          "onomatopeia": "ZUUUP!"
+        },
+        {
+          "notificacao": [
+            "VOLTA",
+            "− R$ 10 • Restam R$ 20"
+          ],
+          "cor": "vermelho"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "none",
+      "elenco": [
+        {
+          "id": "neide",
+          "pos": "L",
+          "pose": "point",
+          "expr": "suspicious"
+        },
+        {
+          "id": "cida",
+          "pos": "C",
+          "pose": "phone",
+          "expr": "shock"
+        },
+        {
+          "id": "beto",
+          "pos": "R",
+          "pose": "hold",
+          "expr": "normal"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "neide",
+          "texto": "Tu vai deixar esse fígado no sol?"
+        },
+        {
+          "fala": "cida",
+          "texto": "Beto, corre na esquina! Tira o celular do noivo!"
+        },
+        {
+          "fala": "beto",
+          "texto": "Que noivo, doida?"
+        },
+        {
+          "fala": "cida",
+          "texto": "O de véu de papel higiênico!"
+        },
+        {
+          "som": "whoosh"
+        }
+      ],
+      "local": "lanchonete",
+      "placa": "SEGUNDA CHANCE • R$ 30"
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "beto",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "panic"
+        },
+        {
+          "id": "cida",
+          "pos": "R",
+          "pose": "point",
+          "expr": "angry"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "beto",
+          "texto": "Tá ali enchendo o peito pra gravar!"
+        },
+        {
+          "fala": "cida",
+          "texto": "Ô, CAMISA DE FLAMENGO! LARGA O BOTÃO!",
+          "estilo": "grito"
+        },
+        {
+          "som": "thud"
+        },
+        {
+          "fala": "beto",
+          "texto": "Largou. E derrubou o espetinho."
+        },
+        {
+          "fala": "cida",
+          "texto": "Bota ele na linha."
+        }
+      ],
+      "local": "rua"
+    },
+    {
+      "shot": "close",
+      "musica": "novela",
+      "elenco": [
+        {
+          "id": "cida",
+          "pos": "C",
+          "pose": "phone",
+          "expr": "suspicious"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "telefone",
+          "texto": "Coé, como tu sabia que eu ia mandar áudio?"
+        },
+        {
+          "fala": "cida",
+          "texto": "Já mandou, já pagou, já apaguei. Confia na tia."
+        },
+        {
+          "fala": "telefone",
+          "texto": "Caraca, valeu! Tu salvou meu casório."
+        },
+        {
+          "muda": "cida",
+          "pose": "down",
+          "expr": "happy"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Fiz que nem tu falou. Botei no teclado."
+        },
+        {
+          "som": "scratch"
+        }
+      ]
+    },
+    {
+      "shot": "celular",
+      "musica": "novela",
+      "elenco": [],
+      "beats": [
+        {
+          "fala": "telefone",
+          "texto": "Ficou mais chique, né? Até botei vírgula."
+        },
+        {
+          "som": "sting"
+        },
+        {
+          "narrador": "O corretor salvou o acento de Jéssica."
+        }
+      ],
+      "tela": {
+        "tipo": "chat",
+        "de": "PRINT DO NOIVO",
+        "texto": "Foi mal, amor. Tava com a Jéssica, a Ju e a Dani. 💍"
+      }
+    },
+    {
+      "shot": "split",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "cida",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "deflated"
+        },
+        {
+          "id": "beto",
+          "pos": "C",
+          "pose": "shrug",
+          "expr": "smug"
+        },
+        {
+          "id": "neide",
+          "pos": "R",
+          "pose": "cross",
+          "expr": "happy"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "cida",
+          "texto": "Pelo menos entrou trinta, saiu dez. Vinte limpos!"
+        },
+        {
+          "fala": "neide",
+          "texto": "Lucro eu aceito até em moeda."
+        },
+        {
+          "fala": "beto",
+          "texto": "E minha corrida até a esquina?"
+        },
+        {
+          "fala": "cida",
+          "texto": "Tu foi de chinelo da firma, já tá pago."
+        }
+      ]
+    },
+    {
+      "shot": "celular",
+      "musica": "epic",
+      "elenco": [],
+      "beats": [
+        {
+          "som": "ping"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Aqui é a Dani. A Ju me passou teu contato."
+        },
+        {
+          "fala": "telefone",
+          "texto": "Onze noivas, onze barracos. Tu atende geral de uma vez?"
+        },
+        {
+          "som": "ping"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Ah, e o noivo é da Jéssica."
+        }
+      ],
+      "tela": {
+        "tipo": "chat",
+        "de": "NOIVAS DE CAMPO GRANDE • 11 participantes",
+        "texto": "Faz preço pro grupo?"
+      }
+    }
+  ]
+}

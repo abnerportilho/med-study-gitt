@@ -419,6 +419,16 @@ def limb(d, pts, w, col):
         d.ellipse((p[0] - w / 2, p[1] - w / 2, p[0] + w / 2, p[1] + w / 2), fill=col)
 
 
+def register(cid, spec):
+    """registra personagem vindo do roteiro (cores em listas viram tuplas)."""
+    st = {}
+    for k, v in spec.items():
+        st[k] = tuple(v) if isinstance(v, list) else v
+    base = dict(body="m", skin=SK_ED, top=BLU, bottom=(60, 60, 70), sleeve="short", hair="short", hc=BLK, feet="shoe", feetc=BLK)
+    base.update(st)
+    STY[cid] = base
+
+
 def human(kind, expr="normal", pose="down", talk=False, t=0.0, look=0, sweat=False, tear=0.0):
     st = STY[kind]
     L = Image.new("RGBA", (600, 1000), (0, 0, 0, 0))
@@ -432,8 +442,9 @@ def human(kind, expr="normal", pose="down", talk=False, t=0.0, look=0, sweat=Fal
     if st.get("cape"):
         wv = math.sin(t * 5.5) * 26
         wv2 = math.sin(t * 5.5 + 1.3) * 18
+        CAPE = tuple(st.get("cape_color", RED))
         cape = [(212, 395 + oy), (388, 395 + oy), (478 + wv, 900), (300, 930 + wv2), (122 - wv, 900)]
-        d.polygon(cape, fill=RED, outline=BLK, width=ow)
+        d.polygon(cape, fill=CAPE, outline=BLK, width=ow)
         d.line([(260, 420 + oy), (200 - wv * 0.6, 880)], fill=(140, 28, 36), width=8)
         d.line([(340, 420 + oy), (400 + wv * 0.6, 880)], fill=(140, 28, 36), width=8)
         # bainha de cortina (argolas)
@@ -485,9 +496,10 @@ def human(kind, expr="normal", pose="down", talk=False, t=0.0, look=0, sweat=Fal
             d.polygon([(285, 395 + oy), (315, 395 + oy), (322, 600 + oy), (300, 640 + oy), (278, 600 + oy)], fill=st["tie"], outline=BLK, width=5)
             d.polygon([(260, 392 + oy), (300, 450 + oy), (340, 392 + oy)], fill=WHT, outline=BLK, width=5)
         if st.get("emblem"):
-            d.ellipse((242, 415 + oy, 358, 531 + oy), fill=YEL, outline=BLK, width=7)
-            f = F(78)
-            d.text((300 - f.getlength("JF") / 2, 432 + oy), "JF", font=f, fill=RED, stroke_width=3, stroke_fill=BLK)
+            et = st.get("emblem_text", "JF")
+            d.ellipse((242, 415 + oy, 358, 531 + oy), fill=tuple(st.get("emblem_color", YEL)), outline=BLK, width=7)
+            f = F(78 if len(et) <= 2 else 54)
+            d.text((300 - f.getlength(et) / 2, 432 + oy + (0 if len(et) <= 2 else 14)), et, font=f, fill=tuple(st.get("emblem_ink", RED)), stroke_width=3, stroke_fill=BLK)
             # desbotado / remendo
             d.rectangle((350, 600 + oy, 385, 630 + oy), fill=(95, 140, 180), outline=BLK, width=3)
     else:

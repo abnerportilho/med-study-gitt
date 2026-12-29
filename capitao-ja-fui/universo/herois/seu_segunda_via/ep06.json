@@ -1,0 +1,435 @@
+{
+  "n": 6,
+  "titulo": "TUDO DENTRO",
+  "proximo": "EMENDA PARLAMENTAR",
+  "cenas": [
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "beats": [
+        {
+          "fala": "dario",
+          "texto": "Mozão, meu saco tá pingando."
+        },
+        {
+          "fala": "ivo",
+          "texto": "Falei pra botar o gelo em dois sacos."
+        },
+        {
+          "fala": "dario",
+          "texto": "Tu tirou até a pia, mermão!"
+        },
+        {
+          "fala": "ivo",
+          "texto": "E descobri que a pia segurava a parede."
+        },
+        {
+          "som": "thud"
+        }
+      ],
+      "local": "rua",
+      "placa": "QUINTA • VÉSPERA DE FERIADÃO",
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "deflated"
+        },
+        {
+          "id": "ivo",
+          "pos": "R",
+          "pose": "point",
+          "expr": "strain"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "epic",
+      "beats": [
+        {
+          "fala": "dario",
+          "texto": "Originais na mão. Volta, tropa!"
+        },
+        {
+          "puf": "lourdes",
+          "acao": "aparece",
+          "palavra": "TUM!"
+        },
+        {
+          "onomatopeia": "POF! POF!"
+        },
+        {
+          "notificacao": [
+            "PONTO",
+            "Três jogadores de volta"
+          ],
+          "cor": "verde"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Cadê o bar?"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Na calçada. Levei os dois da oficina também."
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Devolve os caras, Ivo!"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Mas tu ouviu o juiz. Tudo dentro!"
+        }
+      ],
+      "local": "bar",
+      "placa": "10H • PONTO",
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "L",
+          "pose": "give",
+          "expr": "strain"
+        },
+        {
+          "id": "lourdes",
+          "pos": "C",
+          "pose": "cross",
+          "expr": "shock"
+        },
+        {
+          "id": "ivo",
+          "pos": "R",
+          "pose": "hips",
+          "expr": "smug"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "none",
+      "beats": [
+        {
+          "fala": "lourdes",
+          "texto": "Como é que eu jogo com os caras na rua?"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Pela janela?"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "E cadê a janela?"
+        },
+        {
+          "pausa": 1.0
+        },
+        {
+          "fala": "ivo",
+          "texto": "Encostada ali no poste."
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Traz os dois. E quatro caixotes pra sentar."
+        }
+      ],
+      "local": "rua",
+      "elenco": [
+        {
+          "id": "ivo",
+          "pos": "L",
+          "pose": "point",
+          "expr": "suspicious"
+        },
+        {
+          "id": "lourdes",
+          "pos": "R",
+          "pose": "hips",
+          "expr": "angry"
+        }
+      ]
+    },
+    {
+      "shot": "celular",
+      "musica": "funk",
+      "beats": [
+        {
+          "som": "ring"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Primeira mão dos irmãos. Segunda da Lourdes."
+        },
+        {
+          "fala": "telefone",
+          "texto": "Quem puxar mais de sessenta agora leva o bar."
+        }
+      ],
+      "tela": {
+        "tipo": "chat",
+        "de": "JUIZ • MESA 4",
+        "texto": "Melhor de três • sem conversa"
+      }
+    },
+    {
+      "shot": "wide",
+      "musica": "novela",
+      "beats": [
+        {
+          "narrador": "Nove vazas depois, cada dupla soma cinquenta e quatro pontos."
+        },
+        {
+          "fala": "ivo",
+          "texto": "Última rodada. Tá tudo igual, amor."
+        },
+        {
+          "fala": "dario",
+          "texto": "Mãe, se eu…"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Shhh!"
+        },
+        {
+          "fala": "dario",
+          "texto": "Mas eu…"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Se tu der sinal, eu te boto de castigo."
+        },
+        {
+          "fala": "ivo",
+          "texto": "Ele já tá de castigo. Sentou no caixote de quiabo."
+        }
+      ],
+      "local": "bar",
+      "placa": "15H55 • 1 A 1",
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "panic"
+        },
+        {
+          "id": "lourdes",
+          "pos": "C",
+          "pose": "cross",
+          "expr": "closed"
+        },
+        {
+          "id": "ivo",
+          "pos": "R",
+          "pose": "phone",
+          "expr": "suspicious"
+        }
+      ]
+    },
+    {
+      "shot": "close",
+      "musica": "epic",
+      "beats": [
+        {
+          "som": "heartbeat"
+        },
+        {
+          "fala": "dario",
+          "texto": "Onze pontos na minha mão, papai."
+        },
+        {
+          "narrador": "Um ás. A distância entre a glória e vender quentinha no sinal."
+        },
+        {
+          "fala": "dario",
+          "texto": "Hoje o pai vai amassar."
+        },
+        {
+          "som": "charge"
+        }
+      ],
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "C",
+          "pose": "hold",
+          "expr": "starry"
+        }
+      ]
+    },
+    {
+      "shot": "fantasia",
+      "musica": "fantasia",
+      "beats": [
+        {
+          "fala": "dario",
+          "texto": "Pode botar a pia de volta, meu gostoso!"
+        },
+        {
+          "fala": "ivo",
+          "texto": "E a gente vai comemorar onde?"
+        },
+        {
+          "fala": "dario",
+          "texto": "Em casa. Tu leva a mesa, eu levo a cama."
+        },
+        {
+          "fala": "ivo",
+          "texto": "A cama tá na rua também?"
+        },
+        {
+          "som": "scratch"
+        }
+      ],
+      "chuva": "confete",
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "L",
+          "pose": "up2",
+          "expr": "happy"
+        },
+        {
+          "id": "ivo",
+          "pos": "R",
+          "pose": "give",
+          "expr": "starry"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "none",
+      "beats": [
+        {
+          "fala": "ivo",
+          "texto": "JOGA, DÁRIO!",
+          "estilo": "grito"
+        },
+        {
+          "fala": "dario",
+          "texto": "Toma esse…"
+        },
+        {
+          "som": "lock"
+        },
+        {
+          "puf": "lourdes",
+          "acao": "some",
+          "palavra": "FUI!"
+        },
+        {
+          "onomatopeia": "TRIM!"
+        },
+        {
+          "notificacao": [
+            "16H00",
+            "Três saídas automáticas"
+          ],
+          "cor": "vermelho"
+        },
+        {
+          "fala": "dario",
+          "texto": "…ás?"
+        },
+        {
+          "falha": "dario"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Sumiu até a graxa dos caras."
+        }
+      ],
+      "local": "bar",
+      "placa": "15H59 E 59",
+      "elenco": [
+        {
+          "id": "ivo",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "panic"
+        },
+        {
+          "id": "dario",
+          "pos": "C",
+          "pose": "hold",
+          "expr": "shock"
+        },
+        {
+          "id": "lourdes",
+          "pos": "R",
+          "pose": "point",
+          "expr": "panic"
+        }
+      ]
+    },
+    {
+      "shot": "celular",
+      "musica": "sad",
+      "beats": [
+        {
+          "fala": "telefone",
+          "texto": "Ninguém mexe na mão até a volta dos jogadores."
+        },
+        {
+          "fala": "telefone",
+          "texto": "Amanhã é feriado. Segunda emendou lá em cima."
+        },
+        {
+          "fala": "telefone",
+          "texto": "Terça a gente se fala."
+        }
+      ],
+      "tela": {
+        "tipo": "chat",
+        "de": "JUIZ DA PARTIDA",
+        "texto": "Jogo suspenso"
+      }
+    },
+    {
+      "shot": "split",
+      "musica": "novela",
+      "beats": [
+        {
+          "fala": "dario",
+          "texto": "Quatro dias sem mexer a mão?"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Ih, lá vem."
+        },
+        {
+          "fala": "dario",
+          "texto": "Amor, tu lembra o que tu jurou no altar?"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Lembro. Na saúde e na doença."
+        },
+        {
+          "fala": "dario",
+          "texto": "Então abre minha braguilha que eu tô apertado."
+        },
+        {
+          "som": "sting"
+        }
+      ],
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "panic"
+        },
+        {
+          "id": "ivo",
+          "pos": "R",
+          "pose": "face",
+          "expr": "deflated"
+        }
+      ]
+    }
+  ]
+}

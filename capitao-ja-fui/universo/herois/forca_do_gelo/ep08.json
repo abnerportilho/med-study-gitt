@@ -1,0 +1,450 @@
+{
+  "n": 8,
+  "titulo": "DE LADINHO",
+  "proximo": "DE QUEM É O GELO?",
+  "cenas": [
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "happy"
+        },
+        {
+          "id": "nando",
+          "pos": "R",
+          "pose": "point",
+          "expr": "suspicious"
+        }
+      ],
+      "beats": [
+        {
+          "som": "ring"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Alô, teste! Quem aqui guarda lugar na mesa do bar?"
+        },
+        {
+          "onomatopeia": "ÊÊÊ!"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Então guarda bem firme e leva ele lá pra frente!"
+        },
+        {
+          "fala": "jo",
+          "texto": "Cada um pega a própria cadeira! A saideira é do outro lado!"
+        },
+        {
+          "fala": "nando",
+          "texto": "Ih, o da ponta já levou duas!"
+        },
+        {
+          "fala": "jo",
+          "texto": "A outra é pro pé com gota, pai."
+        }
+      ],
+      "local": "bar",
+      "placa": "KARAOKÊ • 11H05"
+    },
+    {
+      "shot": "wide",
+      "musica": "epic",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "L",
+          "pose": "strain",
+          "expr": "strain"
+        },
+        {
+          "id": "nando",
+          "pos": "R",
+          "pose": "give",
+          "expr": "strain"
+        }
+      ],
+      "beats": [
+        {
+          "narrador": "De mesa em mesa, um boteco migra pela faixa."
+        },
+        {
+          "fala": "jo",
+          "texto": "Freezer no carrinho de chope. Vai na manha!"
+        },
+        {
+          "fala": "nando",
+          "texto": "E o peixe?"
+        },
+        {
+          "fala": "jo",
+          "texto": "Tá indo de isopor com a rapaziada."
+        },
+        {
+          "fala": "nando",
+          "texto": "Esse aí tá mais bem servido que eu."
+        }
+      ],
+      "local": "rua",
+      "placa": "MUTIRÃO • 11H24"
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "L",
+          "pose": "face",
+          "expr": "panic"
+        },
+        {
+          "id": "nando",
+          "pos": "R",
+          "pose": "point",
+          "expr": "smug"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "jo",
+          "texto": "Balcão não passa. Faltam dois dedos, pai."
+        },
+        {
+          "fala": "nando",
+          "texto": "Esperei tua vida toda pra tu me perguntar isso."
+        },
+        {
+          "fala": "jo",
+          "texto": "Vai, seu Fernando. Cabe?"
+        },
+        {
+          "zoom": "nando"
+        },
+        {
+          "fala": "nando",
+          "texto": "Cabe sim, de ladinho."
+        },
+        {
+          "som": "whoosh"
+        },
+        {
+          "onomatopeia": "FLOP!"
+        },
+        {
+          "fala": "jo",
+          "texto": "Passou! Porra, meu coroa é um gênio!"
+        }
+      ],
+      "local": "bar",
+      "placa": "11H46 • ÚLTIMA PEÇA"
+    },
+    {
+      "shot": "celular",
+      "musica": "epic",
+      "elenco": [],
+      "beats": [
+        {
+          "som": "pix"
+        },
+        {
+          "notificacao": [
+            "PIX RECEBIDO",
+            "R$ 700"
+          ],
+          "cor": "verde"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Tudo entregue. Até o peixe. Só faltou o limão."
+        }
+      ],
+      "tela": {
+        "tipo": "chat",
+        "de": "FREITAS",
+        "texto": "Serviço concluído • 11h53"
+      }
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "rute",
+          "pos": "L",
+          "pose": "give",
+          "expr": "happy"
+        },
+        {
+          "id": "jo",
+          "pos": "C",
+          "pose": "phone",
+          "expr": "starry"
+        },
+        {
+          "id": "nando",
+          "pos": "R",
+          "pose": "up2",
+          "expr": "happy"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "jo",
+          "texto": "Novecentos do banco mais seiscentos. Foi!"
+        },
+        {
+          "som": "pix"
+        },
+        {
+          "notificacao": [
+            "CAUÇÃO QUITADA",
+            "Chaves liberadas • 11h57"
+          ],
+          "cor": "verde"
+        },
+        {
+          "fala": "rute",
+          "texto": "Passei na portaria correndo. Abre a mão, amor."
+        },
+        {
+          "fala": "jo",
+          "texto": "Nossa chave! E os cem que sobraram?"
+        },
+        {
+          "fala": "nando",
+          "texto": "Primeira rodada! Trinta copos americanos!"
+        },
+        {
+          "fala": "rute",
+          "texto": "De quê?"
+        },
+        {
+          "fala": "nando",
+          "texto": "De cerveja, pô. Até a marquinha de café."
+        }
+      ],
+      "local": "bar",
+      "placa": "INAUGURAÇÃO"
+    },
+    {
+      "shot": "fantasia",
+      "musica": "fantasia",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "L",
+          "pose": "up2",
+          "expr": "happy"
+        },
+        {
+          "id": "rute",
+          "pos": "R",
+          "pose": "up2",
+          "expr": "starry"
+        }
+      ],
+      "beats": [
+        {
+          "som": "fanfare"
+        },
+        {
+          "narrador": "E ao sétimo dia, o impossível."
+        },
+        {
+          "notificacao": [
+            "AGENDA DE DOMINGO",
+            "Nenhum frete"
+          ],
+          "cor": "verde"
+        },
+        {
+          "fala": "jo",
+          "texto": "Quer fazer o quê hoje, vida?"
+        },
+        {
+          "fala": "rute",
+          "texto": "Deixa eu ouvir esse barulhinho de nada de novo."
+        },
+        {
+          "pausa": 1.4
+        },
+        {
+          "fala": "jo",
+          "texto": "Bonito pra caraca, né?"
+        }
+      ],
+      "chuva": "confete"
+    },
+    {
+      "shot": "wide",
+      "musica": "novela",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "L",
+          "pose": "give",
+          "expr": "happy"
+        },
+        {
+          "id": "rute",
+          "pos": "R",
+          "pose": "hold",
+          "expr": "smug"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "rute",
+          "texto": "O sofá coube certinho. Falei que o fio dava a medida."
+        },
+        {
+          "fala": "jo",
+          "texto": "Bora buscar pão? Hoje eu pago."
+        },
+        {
+          "fala": "rute",
+          "texto": "Com que dinheiro?"
+        },
+        {
+          "fala": "jo",
+          "texto": "Pai devolveu o troco da rodada."
+        },
+        {
+          "fala": "rute",
+          "texto": "Então vai dar pra dividir um pão."
+        }
+      ],
+      "local": "quarto",
+      "placa": "APÊ 302 • DOMINGO"
+    },
+    {
+      "shot": "wide",
+      "musica": "sad",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "L",
+          "pose": "face",
+          "expr": "shock"
+        },
+        {
+          "id": "rute",
+          "pos": "R",
+          "pose": "point",
+          "expr": "suspicious"
+        }
+      ],
+      "beats": [
+        {
+          "som": "ping"
+        },
+        {
+          "onomatopeia": "TLIM!"
+        },
+        {
+          "fala": "jo",
+          "texto": "Ih, carai. A chave caiu no bueiro."
+        },
+        {
+          "fala": "rute",
+          "texto": "Tá ali, ó. Debaixo da quina do prédio."
+        },
+        {
+          "fala": "jo",
+          "texto": "Me ajuda a puxar a grade?"
+        },
+        {
+          "falha": "jo"
+        },
+        {
+          "fala": "jo",
+          "texto": "Nem a grade eu tiro, que beleza."
+        }
+      ],
+      "local": "rua",
+      "placa": "RUA DO SOL • 82"
+    },
+    {
+      "shot": "close",
+      "musica": "epic",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "C",
+          "pose": "up",
+          "expr": "panic"
+        }
+      ],
+      "beats": [
+        {
+          "som": "heartbeat"
+        },
+        {
+          "narrador": "Jô apoia o mindinho na fachada. E Madureira vê o sol por baixo do 302."
+        },
+        {
+          "puf": "jo",
+          "acao": "aparece",
+          "palavra": "VRÁ!"
+        },
+        {
+          "onomatopeia": "GRRROUM!"
+        },
+        {
+          "fala": "jo",
+          "texto": "Rute? Pega a chave que eu tô segurando o prédio!"
+        },
+        {
+          "fala": "jo",
+          "texto": "E vê se o sofá ficou no lugar!"
+        }
+      ]
+    },
+    {
+      "shot": "split",
+      "musica": "novela",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "L",
+          "pose": "up",
+          "expr": "shock"
+        },
+        {
+          "id": "rute",
+          "pos": "R",
+          "pose": "hold",
+          "expr": "panic"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "rute",
+          "texto": "Jô, abaixa isso!"
+        },
+        {
+          "fala": "jo",
+          "texto": "Tu falou comigo e ele tá aqui em cima ainda!"
+        },
+        {
+          "som": "sting"
+        },
+        {
+          "zoom": "rute"
+        },
+        {
+          "fala": "rute",
+          "texto": "Se eu tô de boa contigo... de quem é o gelo?"
+        },
+        {
+          "congela": true
+        }
+      ]
+    }
+  ]
+}

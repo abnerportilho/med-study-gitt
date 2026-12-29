@@ -1,0 +1,349 @@
+{
+  "n": 7,
+  "titulo": "A ÚLTIMA PALAVRA",
+  "proximo": "DE LADINHO",
+  "cenas": [
+    {
+      "shot": "wide",
+      "musica": "epic",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "L",
+          "pose": "up",
+          "expr": "smug"
+        },
+        {
+          "id": "nando",
+          "pos": "R",
+          "pose": "point",
+          "expr": "panic"
+        }
+      ],
+      "beats": [
+        {
+          "som": "charge"
+        },
+        {
+          "puf": "jo",
+          "acao": "aparece",
+          "palavra": "VUM!"
+        },
+        {
+          "onomatopeia": "TLOC!"
+        },
+        {
+          "narrador": "Com dois dedos, Jô suspende o bar inteiro."
+        },
+        {
+          "fala": "nando",
+          "texto": "Abaixa! Tem gente mijando lá dentro!"
+        },
+        {
+          "fala": "jo",
+          "texto": "Foi só pra ver se descolava do chão."
+        },
+        {
+          "fala": "nando",
+          "texto": "E aí?"
+        },
+        {
+          "fala": "jo",
+          "texto": "Descola. O azulejo é que fica."
+        }
+      ],
+      "local": "bar",
+      "placa": "10H55 • MADUREIRA"
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "suspicious"
+        },
+        {
+          "id": "nando",
+          "pos": "R",
+          "pose": "hold",
+          "expr": "sad"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "nando",
+          "texto": "Faz a mudança e depois tu liga."
+        },
+        {
+          "fala": "jo",
+          "texto": "Depois eu ia contar do caminhão também."
+        },
+        {
+          "fala": "nando",
+          "texto": "E contou."
+        },
+        {
+          "fala": "jo",
+          "texto": "Porque ela cobrou, pai. Aí é mole."
+        }
+      ],
+      "local": "rua"
+    },
+    {
+      "shot": "celular",
+      "musica": "none",
+      "elenco": [],
+      "beats": [
+        {
+          "som": "ping"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Rute, peguei um frete de setecentos. Vou atravessar o bar da praça."
+        },
+        {
+          "fala": "telefone",
+          "texto": "Eu usei a grana das duas sem te consultar. Vacilei feio."
+        }
+      ],
+      "tela": {
+        "tipo": "chat",
+        "de": "JÔ",
+        "texto": "Áudio • 0:23"
+      }
+    },
+    {
+      "shot": "close",
+      "musica": "novela",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "C",
+          "pose": "phone",
+          "expr": "sad"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "jo",
+          "texto": "Desculpa. E o prejuízo do caminhão é meu."
+        },
+        {
+          "fala": "jo",
+          "texto": "Eu ia te pedir pra ficar quietinha até meio-dia."
+        },
+        {
+          "fala": "jo",
+          "texto": "Apaguei esse áudio umas dez vezes."
+        },
+        {
+          "fala": "jo",
+          "texto": "Queria mesmo era ouvir tua voz. Te amo, tá?"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "novela",
+      "elenco": [
+        {
+          "id": "rute",
+          "pos": "C",
+          "pose": "phone",
+          "expr": "closed"
+        }
+      ],
+      "beats": [
+        {
+          "narrador": "Do outro lado de Madureira, a palavra mais pesada do universo."
+        },
+        {
+          "fala": "rute",
+          "texto": "Pô, Jordana..."
+        },
+        {
+          "som": "scratch"
+        },
+        {
+          "fala": "rute",
+          "texto": "Caraca, tava no mudo."
+        },
+        {
+          "fala": "rute",
+          "texto": "Agora foi?"
+        }
+      ],
+      "local": "quarto"
+    },
+    {
+      "shot": "split",
+      "musica": "novela",
+      "elenco": [
+        {
+          "id": "rute",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "happy"
+        },
+        {
+          "id": "jo",
+          "pos": "R",
+          "pose": "phone",
+          "expr": "shock"
+        }
+      ],
+      "beats": [
+        {
+          "som": "ping"
+        },
+        {
+          "notificacao": [
+            "RUTE",
+            "Áudio • 0:06"
+          ],
+          "cor": "verde"
+        },
+        {
+          "falha": "jo"
+        },
+        {
+          "fala": "rute",
+          "texto": "Eu também te amo, vacilona."
+        },
+        {
+          "fala": "jo",
+          "texto": "Foi. Peguei até tua vizinha batendo bife."
+        },
+        {
+          "fala": "rute",
+          "texto": "E a força?"
+        },
+        {
+          "fala": "jo",
+          "texto": "Foi junto. Fica na linha mais um cadinho?"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "sad",
+      "elenco": [
+        {
+          "id": "nando",
+          "pos": "L",
+          "pose": "strain",
+          "expr": "strain"
+        },
+        {
+          "id": "jo",
+          "pos": "R",
+          "pose": "strain",
+          "expr": "strain"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "nando",
+          "texto": "No três. Um, dois..."
+        },
+        {
+          "som": "thud"
+        },
+        {
+          "fala": "jo",
+          "texto": "Três hérnias. Larga, pai."
+        },
+        {
+          "fala": "nando",
+          "texto": "Nem arranhou o piso."
+        },
+        {
+          "fala": "jo",
+          "texto": "Esse balcão tá chumbado?"
+        },
+        {
+          "fala": "nando",
+          "texto": "Não. Eu que pisei no teu cadarço."
+        }
+      ],
+      "local": "bar",
+      "placa": "11H • FALTA UMA HORA"
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "panic"
+        },
+        {
+          "id": "nando",
+          "pos": "R",
+          "pose": "point",
+          "expr": "shock"
+        }
+      ],
+      "beats": [
+        {
+          "onomatopeia": "ÔÔÔ!"
+        },
+        {
+          "fala": "jo",
+          "texto": "Ih, juntou mó fila na porta."
+        },
+        {
+          "fala": "nando",
+          "texto": "Todo mundo perguntando onde vai ser a saideira."
+        },
+        {
+          "fala": "telefone",
+          "texto": "Jô, abre o vídeo. Deixa eu ver a fila."
+        },
+        {
+          "fala": "jo",
+          "texto": "Tá vendo o tamanho da encrenca, Rute?"
+        }
+      ],
+      "local": "praca",
+      "placa": "FILA DA SAIDEIRA"
+    },
+    {
+      "shot": "close",
+      "musica": "epic",
+      "elenco": [
+        {
+          "id": "rute",
+          "pos": "C",
+          "pose": "phone",
+          "expr": "sly"
+        }
+      ],
+      "beats": [
+        {
+          "som": "bulb"
+        },
+        {
+          "fala": "rute",
+          "texto": "Tô vendo trinta pessoas com sede e trinta cadeiras."
+        },
+        {
+          "fala": "rute",
+          "texto": "E um microfone de karaokê do lado do caixa."
+        },
+        {
+          "fala": "rute",
+          "texto": "Mozão, me bota nesse som que eu vou chamar um bonde."
+        },
+        {
+          "som": "sting"
+        }
+      ]
+    }
+  ]
+}

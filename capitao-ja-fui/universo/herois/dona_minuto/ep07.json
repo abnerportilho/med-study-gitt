@@ -1,0 +1,391 @@
+{
+  "n": 7,
+  "titulo": "PUBLICIDADE PERDIDA",
+  "proximo": "PASSA O PONTO",
+  "cenas": [
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "neide",
+          "pos": "L",
+          "pose": "cross",
+          "expr": "normal"
+        },
+        {
+          "id": "cida",
+          "pos": "C",
+          "pose": "phone",
+          "expr": "deflated"
+        },
+        {
+          "id": "beto",
+          "pos": "R",
+          "pose": "hold",
+          "expr": "sad"
+        }
+      ],
+      "beats": [
+        {
+          "narrador": "Duas dívidas se erguem sobre Campo Grande."
+        },
+        {
+          "fala": "neide",
+          "texto": "Mil do ponto. E duzentos do cachê que a marca ia me pagar."
+        },
+        {
+          "fala": "cida",
+          "texto": "Pô, Neide, gastei duzentos pra defender tua honra!"
+        },
+        {
+          "fala": "neide",
+          "texto": "Minha honra já tava com contrato assinado."
+        },
+        {
+          "fala": "beto",
+          "texto": "E a minha?"
+        },
+        {
+          "fala": "neide",
+          "texto": "Tu ia ganhar o avental."
+        }
+      ],
+      "local": "lanchonete",
+      "placa": "SEXTA • ACERTO ATÉ AS 18H"
+    },
+    {
+      "shot": "celular",
+      "musica": "sad",
+      "elenco": [],
+      "beats": [
+        {
+          "som": "violin"
+        },
+        {
+          "narrador": "O patrimônio de Aparecida Gomes, em sua totalidade."
+        },
+        {
+          "notificacao": [
+            "LEMBRETE • 18H",
+            "Entrada de R$ 1.000"
+          ],
+          "cor": "vermelho"
+        }
+      ],
+      "tela": {
+        "tipo": "banco",
+        "saldo": "R$ 800,00"
+      }
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "cida",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "suspicious"
+        },
+        {
+          "id": "beto",
+          "pos": "R",
+          "pose": "point",
+          "expr": "sly"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "beto",
+          "texto": "Volta até ontem e deixa minha live rolar."
+        },
+        {
+          "fala": "cida",
+          "texto": "Mil quatrocentos e quarenta minutos, vezes dez..."
+        },
+        {
+          "falha": "cida"
+        },
+        {
+          "notificacao": [
+            "SALDO INSUFICIENTE",
+            "Custo • R$ 14.400"
+          ],
+          "cor": "vermelho"
+        },
+        {
+          "fala": "cida",
+          "texto": "Tá vendo? Ontem tá mais caro que um Celta."
+        },
+        {
+          "fala": "beto",
+          "texto": "E se pagar a velha em frango?"
+        },
+        {
+          "som": "bulb"
+        }
+      ],
+      "local": "mercado"
+    },
+    {
+      "shot": "split",
+      "musica": "novela",
+      "elenco": [
+        {
+          "id": "neide",
+          "pos": "L",
+          "pose": "nails",
+          "expr": "suspicious"
+        },
+        {
+          "id": "cida",
+          "pos": "R",
+          "pose": "give",
+          "expr": "happy"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "cida",
+          "texto": "Dez quentinhas de vinte. Fecha os duzentos?"
+        },
+        {
+          "fala": "neide",
+          "texto": "Com farofa de ovo?"
+        },
+        {
+          "fala": "cida",
+          "texto": "E banana à milanesa."
+        },
+        {
+          "fala": "neide",
+          "texto": "Aceito. Leva nove pro meu bingo e guarda a minha."
+        },
+        {
+          "fala": "cida",
+          "texto": "A tua vai caprichada."
+        },
+        {
+          "fala": "neide",
+          "texto": "Quero comer aqui na despedida."
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "cida",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "strain"
+        },
+        {
+          "id": "beto",
+          "pos": "C",
+          "pose": "give",
+          "expr": "panic"
+        },
+        {
+          "id": "neide",
+          "pos": "R",
+          "pose": "point",
+          "expr": "normal"
+        }
+      ],
+      "beats": [
+        {
+          "onomatopeia": "TSSSS!"
+        },
+        {
+          "fala": "beto",
+          "texto": "Vai sair do caixa a grana da compra?"
+        },
+        {
+          "fala": "cida",
+          "texto": "Já tinha tudo na despensa. Agora tenho dez potes vazios."
+        },
+        {
+          "fala": "neide",
+          "texto": "E teu trabalho, tu botou na conta?"
+        },
+        {
+          "fala": "cida",
+          "texto": "Se eu botar meu salário, a firma quebra."
+        },
+        {
+          "fala": "neide",
+          "texto": "Então quem tá quebrada é tu, garota."
+        }
+      ],
+      "local": "lanchonete",
+      "placa": "17H32 • CHAPA LOTADA"
+    },
+    {
+      "shot": "fantasia",
+      "musica": "fantasia",
+      "elenco": [
+        {
+          "id": "cida",
+          "pos": "C",
+          "pose": "up2",
+          "expr": "starry"
+        }
+      ],
+      "beats": [
+        {
+          "narrador": "Pela primeira vez, Cida imagina a própria folha de pagamento."
+        },
+        {
+          "fala": "cida",
+          "texto": "Vale-refeição! Férias! Uma cadeira com encosto!"
+        },
+        {
+          "som": "cash"
+        },
+        {
+          "fala": "cida",
+          "texto": "E eu vou comer sentada, igual gente que veio comer!"
+        },
+        {
+          "som": "door"
+        }
+      ],
+      "chuva": "dinheiro"
+    },
+    {
+      "shot": "wide",
+      "musica": "onibus",
+      "elenco": [
+        {
+          "id": "beto",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "smug"
+        },
+        {
+          "id": "cida",
+          "pos": "R",
+          "pose": "give",
+          "expr": "angry"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "beto",
+          "texto": "Nove pro bingo. Ida é um preço, volta é outra treta."
+        },
+        {
+          "fala": "cida",
+          "texto": "Quanto?"
+        },
+        {
+          "fala": "beto",
+          "texto": "Ué, tu nunca perguntou. Cinco cada perna."
+        },
+        {
+          "fala": "cida",
+          "texto": "Anotei dez. Mas se tu voltar de Uber eu te mato."
+        },
+        {
+          "fala": "beto",
+          "texto": "Ih, virei despesa oficial!"
+        },
+        {
+          "som": "levelup"
+        }
+      ],
+      "local": "rua"
+    },
+    {
+      "shot": "wide",
+      "musica": "none",
+      "elenco": [
+        {
+          "id": "neide",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "happy"
+        },
+        {
+          "id": "cida",
+          "pos": "R",
+          "pose": "phone",
+          "expr": "suspicious"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "neide",
+          "texto": "Nove entregues, uma na chapa. Tamo quites do anúncio."
+        },
+        {
+          "fala": "cida",
+          "texto": "Oitocentos no banco. Faltam duzentos."
+        },
+        {
+          "fala": "neide",
+          "texto": "E a taxa da volta?"
+        },
+        {
+          "fala": "cida",
+          "texto": "Dez. Dessa vez eu boto no preço."
+        },
+        {
+          "som": "ping"
+        },
+        {
+          "notificacao": [
+            "ANÚNCIO PUBLICADO",
+            "Última volta da casa • R$ 210"
+          ],
+          "cor": "verde"
+        }
+      ],
+      "local": "lanchonete",
+      "placa": "17H56 • CACHÊ QUITADO"
+    },
+    {
+      "shot": "close",
+      "musica": "novela",
+      "elenco": [
+        {
+          "id": "cida",
+          "pos": "C",
+          "pose": "phone",
+          "expr": "panic"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "cida",
+          "texto": "Três minutos. Ninguém se arrependeu de nada hoje, não?"
+        },
+        {
+          "som": "cricket"
+        },
+        {
+          "fala": "cida",
+          "texto": "Cadê o povo que bebe e liga pro ex?"
+        },
+        {
+          "som": "ring"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Ainda tem aquela última volta?"
+        },
+        {
+          "fala": "cida",
+          "texto": "Tem! Quem fala?"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Olha pra chapa, minha filha."
+        }
+      ]
+    }
+  ]
+}

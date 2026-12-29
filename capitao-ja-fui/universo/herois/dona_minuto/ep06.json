@@ -1,0 +1,377 @@
+{
+  "n": 6,
+  "titulo": "VINTE MINUTOS DE FAMA",
+  "proximo": "PUBLICIDADE PERDIDA",
+  "cenas": [
+    {
+      "shot": "wide",
+      "musica": "epic",
+      "elenco": [
+        {
+          "id": "cida",
+          "pos": "C",
+          "pose": "phone",
+          "expr": "panic"
+        }
+      ],
+      "beats": [
+        {
+          "narrador": "A dezenove minutos e alguns segundos do início de uma catástrofe culinária..."
+        },
+        {
+          "fala": "cida",
+          "texto": "Que papo é esse de sachê, Beto?"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Abre minha live! Tá no finalzinho."
+        },
+        {
+          "fala": "cida",
+          "texto": "Tu botou meu avental de oncinha?"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Foca na minha mão, pô!"
+        }
+      ],
+      "local": "rua"
+    },
+    {
+      "shot": "celular",
+      "musica": "funk",
+      "elenco": [],
+      "beats": [
+        {
+          "fala": "telefone",
+          "texto": "Amassei o alho, suei a cebola, cantei pro frango..."
+        },
+        {
+          "fala": "telefone",
+          "texto": "E agora, família, o pulo do gato!"
+        },
+        {
+          "som": "fanfare"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Um sachê inteirinho de Tchan de Galinha!"
+        },
+        {
+          "onomatopeia": "TCHAAAN!"
+        }
+      ],
+      "tela": {
+        "tipo": "chat",
+        "de": "REPLAY • BETO NA CHAPA",
+        "texto": "O SEGREDO DO FRANGO DA NEIDE • 3.802 assistindo"
+      }
+    },
+    {
+      "shot": "close",
+      "musica": "novela",
+      "elenco": [
+        {
+          "id": "cida",
+          "pos": "C",
+          "pose": "phone",
+          "expr": "shock"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "cida",
+          "texto": "Pô, a Neide jurou no leito da minha mãe que era erva da horta!"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Tá geral marcando ela! Até o pessoal da horta!"
+        },
+        {
+          "fala": "cida",
+          "texto": "Tu mostrou a marca, vacilão?"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Dei zoom. Pediram no papel."
+        },
+        {
+          "fala": "cida",
+          "texto": "Que papel?!"
+        }
+      ]
+    },
+    {
+      "shot": "celular",
+      "musica": "none",
+      "elenco": [],
+      "beats": [
+        {
+          "som": "heartbeat"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Depois eu explico! Vão acabar com a velha, Cida!"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Apaga só o final!"
+        },
+        {
+          "narrador": "Aos oito segundos de vídeo, o sachê já aparecia no reflexo da panela."
+        }
+      ],
+      "tela": {
+        "tipo": "chat",
+        "de": "BETO",
+        "texto": "00:19:28 AO VIVO 🔴"
+      }
+    },
+    {
+      "shot": "wide",
+      "musica": "epic",
+      "elenco": [
+        {
+          "id": "cida",
+          "pos": "C",
+          "pose": "strain",
+          "expr": "strain"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "cida",
+          "texto": "Tem que cortar pela raiz. Dezenove e meio!"
+        },
+        {
+          "falha": "cida"
+        },
+        {
+          "notificacao": [
+            "DONA MINUTO",
+            "Apenas minutos inteiros"
+          ],
+          "cor": "vermelho"
+        },
+        {
+          "fala": "cida",
+          "texto": "Vinte dá duzentos. É a grana do ponto, moleque!"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Por favor, mana."
+        },
+        {
+          "pausa": 0.7
+        },
+        {
+          "fala": "cida",
+          "texto": "Ai, que ódio de te amar."
+        },
+        {
+          "som": "charge"
+        },
+        {
+          "puf": "cida",
+          "acao": "some",
+          "palavra": "TIC!"
+        },
+        {
+          "puf": "cida",
+          "acao": "aparece",
+          "palavra": "CAT!"
+        },
+        {
+          "onomatopeia": "VRÓÓÓ!"
+        },
+        {
+          "notificacao": [
+            "20 MINUTOS",
+            "− R$ 200 • Saldo R$ 800"
+          ],
+          "cor": "vermelho"
+        }
+      ],
+      "local": "rua"
+    },
+    {
+      "shot": "wide",
+      "musica": "onibus",
+      "elenco": [
+        {
+          "id": "beto",
+          "pos": "L",
+          "pose": "point",
+          "expr": "smug"
+        },
+        {
+          "id": "cida",
+          "pos": "R",
+          "pose": "phone",
+          "expr": "shock"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "beto",
+          "texto": "Vou na frente. Tenho um corre na chapa da Neide."
+        },
+        {
+          "fala": "cida",
+          "texto": "Hoje não! Me dá esse celular aqui!"
+        },
+        {
+          "fala": "beto",
+          "texto": "Tá maluca? A live abre em dez segundos!"
+        },
+        {
+          "fala": "cida",
+          "texto": "Então toma aqui uma foto da minha orelha."
+        },
+        {
+          "som": "lock"
+        },
+        {
+          "fala": "beto",
+          "texto": "Tu cancelou?!"
+        }
+      ],
+      "local": "onibus"
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "beto",
+          "pos": "L",
+          "pose": "cross",
+          "expr": "angry"
+        },
+        {
+          "id": "cida",
+          "pos": "R",
+          "pose": "hips",
+          "expr": "angry"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "beto",
+          "texto": "Era meu lançamento, pô!"
+        },
+        {
+          "fala": "cida",
+          "texto": "Tu ia lançar a reputação da Neide no valão!"
+        },
+        {
+          "fala": "beto",
+          "texto": "Mas o roteiro veio grampeado no avental."
+        },
+        {
+          "fala": "cida",
+          "texto": "E tu segue tudo que tá escrito em pano?"
+        },
+        {
+          "fala": "beto",
+          "texto": "Só quando tem cachê, né, querida."
+        }
+      ],
+      "local": "rua"
+    },
+    {
+      "shot": "wide",
+      "musica": "novela",
+      "elenco": [
+        {
+          "id": "neide",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "suspicious"
+        },
+        {
+          "id": "beto",
+          "pos": "C",
+          "pose": "face",
+          "expr": "sad"
+        },
+        {
+          "id": "cida",
+          "pos": "R",
+          "pose": "point",
+          "expr": "panic"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "neide",
+          "texto": "Cadê os três mil e oitocentos que eu paguei pra entrar?"
+        },
+        {
+          "fala": "cida",
+          "texto": "Pera. Tu comprou a audiência?"
+        },
+        {
+          "fala": "neide",
+          "texto": "Paguei o impulsionamento, ué. Meu anúncio, meu dinheiro."
+        },
+        {
+          "fala": "beto",
+          "texto": "Falei que tinha papel!"
+        },
+        {
+          "fala": "cida",
+          "texto": "Mas tu ia entregar o segredo da família!"
+        }
+      ],
+      "local": "lanchonete",
+      "placa": "HOJE • FRANGO DA CASA"
+    },
+    {
+      "shot": "split",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "neide",
+          "pos": "L",
+          "pose": "shrug",
+          "expr": "smug"
+        },
+        {
+          "id": "cida",
+          "pos": "R",
+          "pose": "face",
+          "expr": "deflated"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "neide",
+          "texto": "Minha família vende tempero há quanto tempo, Cida?"
+        },
+        {
+          "fala": "cida",
+          "texto": "Sei lá. Desde tua avó?"
+        },
+        {
+          "fala": "neide",
+          "texto": "Desde terça. Sou embaixadora do sachê."
+        },
+        {
+          "som": "rimshot"
+        },
+        {
+          "fala": "cida",
+          "texto": "Me dá um minuto que eu pioro."
+        },
+        {
+          "fala": "neide",
+          "texto": "Nem vem. Amanhã é sexta e tu me deve dois pagamentos."
+        },
+        {
+          "som": "sting"
+        }
+      ]
+    }
+  ]
+}

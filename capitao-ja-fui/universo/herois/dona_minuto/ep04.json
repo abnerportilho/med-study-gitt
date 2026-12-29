@@ -1,0 +1,439 @@
+{
+  "n": 4,
+  "titulo": "ATACADO DO REMORSO",
+  "proximo": "HORA DO RUSH",
+  "cenas": [
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "cida",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "smug"
+        },
+        {
+          "id": "beto",
+          "pos": "C",
+          "pose": "hold",
+          "expr": "suspicious"
+        },
+        {
+          "id": "neide",
+          "pos": "R",
+          "pose": "cross",
+          "expr": "normal"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "beto",
+          "texto": "Ué, no atacado fica mais caro?"
+        },
+        {
+          "fala": "cida",
+          "texto": "Já tentou marcar uma hora com onze pessoas no zap?"
+        },
+        {
+          "fala": "neide",
+          "texto": "Quarenta tá barato."
+        },
+        {
+          "fala": "telefone",
+          "texto": "Fechou. Onze PIX a caminho."
+        },
+        {
+          "som": "pix"
+        },
+        {
+          "notificacao": [
+            "PACOTE NOIVAS",
+            "11 × R$ 40 • Saldo R$ 460"
+          ],
+          "cor": "verde"
+        }
+      ],
+      "local": "lanchonete",
+      "placa": "INDIVIDUAL 30 • GRUPO 40 POR CABEÇA"
+    },
+    {
+      "shot": "celular",
+      "musica": "novela",
+      "elenco": [],
+      "beats": [
+        {
+          "fala": "telefone",
+          "texto": "Ele pisou na bola e eu mandei um foi mal, amor."
+        },
+        {
+          "fala": "telefone",
+          "texto": "Hoje no ensaio vai rolar de novo. A gente amolece, pô."
+        },
+        {
+          "narrador": "Cida prepara a primeira operação coletiva de resgate do amor-próprio."
+        }
+      ],
+      "tela": {
+        "tipo": "chat",
+        "de": "DANI • ADMIN",
+        "texto": "A gente pediu desculpa por cobrar respeito. Bateu mó ódio."
+      }
+    },
+    {
+      "shot": "close",
+      "musica": "epic",
+      "elenco": [
+        {
+          "id": "cida",
+          "pos": "C",
+          "pose": "phone",
+          "expr": "sly"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "cida",
+          "texto": "Anota no braço antes do ensaio. Lê o braço antes de falar."
+        },
+        {
+          "fala": "telefone",
+          "texto": "Escrevo o quê?"
+        },
+        {
+          "fala": "cida",
+          "texto": "TU TÁ CERTA, PORRA!",
+          "estilo": "grito"
+        },
+        {
+          "som": "ping"
+        },
+        {
+          "fala": "telefone",
+          "texto": "E se a gente pedir desculpa mesmo assim?"
+        },
+        {
+          "fala": "cida",
+          "texto": "Aí eu puxo geral de volta pra antes da fala."
+        }
+      ]
+    },
+    {
+      "shot": "mapa",
+      "musica": "onibus",
+      "elenco": [],
+      "beats": [
+        {
+          "narrador": "Dez minutos depois, onze transmissões ao vivo. Um relógio oficial."
+        },
+        {
+          "narrador": "E um atraso de seis segundos no wi-fi da lanchonete."
+        }
+      ],
+      "pinos": [
+        "Bangu",
+        "Santa Cruz",
+        "Realengo",
+        "Campo Grande"
+      ],
+      "desbloqueado": "Campo Grande"
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "neide",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "angry"
+        },
+        {
+          "id": "beto",
+          "pos": "C",
+          "pose": "phone",
+          "expr": "panic"
+        },
+        {
+          "id": "cida",
+          "pos": "R",
+          "pose": "point",
+          "expr": "suspicious"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "beto",
+          "texto": "Elas tão na deixa. Liga o roteador da frente!"
+        },
+        {
+          "fala": "neide",
+          "texto": "Pra quê gastar luz com dois?"
+        },
+        {
+          "fala": "cida",
+          "texto": "Caraca, Neide, tu é muito mão de vaca!"
+        },
+        {
+          "som": "hit"
+        },
+        {
+          "fala": "neide",
+          "texto": "Repete, Aparecida."
+        },
+        {
+          "fala": "cida",
+          "texto": "Foi mal, falei sem pensar."
+        }
+      ],
+      "local": "lanchonete"
+    },
+    {
+      "shot": "split",
+      "musica": "novela",
+      "elenco": [
+        {
+          "id": "beto",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "shock"
+        },
+        {
+          "id": "cida",
+          "pos": "C",
+          "pose": "strain",
+          "expr": "panic"
+        },
+        {
+          "id": "neide",
+          "pos": "R",
+          "pose": "cross",
+          "expr": "furious"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "telefone",
+          "texto": "Foi mal, amor!"
+        },
+        {
+          "fala": "beto",
+          "texto": "Onze foi mal no fone. Doze com o teu!"
+        },
+        {
+          "fala": "cida",
+          "texto": "Volta meio minuto!"
+        },
+        {
+          "falha": "cida"
+        },
+        {
+          "notificacao": [
+            "SEM FRAÇÃO",
+            "Selecione minutos inteiros"
+          ],
+          "cor": "vermelho"
+        },
+        {
+          "fala": "neide",
+          "texto": "E tu ainda tá usando minha toma..."
+        },
+        {
+          "fala": "cida",
+          "texto": "Um inteiro, vai!"
+        },
+        {
+          "som": "charge"
+        },
+        {
+          "puf": "cida",
+          "acao": "some",
+          "palavra": "TIC!"
+        },
+        {
+          "puf": "cida",
+          "acao": "aparece",
+          "palavra": "CAT!"
+        },
+        {
+          "onomatopeia": "VRAAAP!"
+        },
+        {
+          "notificacao": [
+            "EXTRATO",
+            "− R$ 10 • Saldo R$ 450"
+          ],
+          "cor": "vermelho"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "neide",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "angry"
+        },
+        {
+          "id": "beto",
+          "pos": "C",
+          "pose": "phone",
+          "expr": "panic"
+        },
+        {
+          "id": "cida",
+          "pos": "R",
+          "pose": "point",
+          "expr": "suspicious"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "beto",
+          "texto": "Elas tão na deixa. Liga o roteador da frente!"
+        },
+        {
+          "fala": "neide",
+          "texto": "Pra quê gastar luz com dois?"
+        },
+        {
+          "fala": "cida",
+          "texto": "Porque a senhora é uma mulher muito..."
+        },
+        {
+          "pausa": 1.0
+        },
+        {
+          "fala": "cida",
+          "texto": "...econômica. Beto, grita no fone!"
+        },
+        {
+          "fala": "beto",
+          "texto": "LEIAM O BRAÇO!",
+          "estilo": "grito"
+        }
+      ],
+      "local": "lanchonete"
+    },
+    {
+      "shot": "celular",
+      "musica": "epic",
+      "elenco": [],
+      "beats": [
+        {
+          "som": "fanfare"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Meu noivo leu meu braço e falou que eu tô certa."
+        },
+        {
+          "fala": "telefone",
+          "texto": "Tem como deixar ele assim?"
+        },
+        {
+          "narrador": "Milagres exigem novo orçamento."
+        }
+      ],
+      "tela": {
+        "tipo": "chat",
+        "de": "DANI • ADMIN",
+        "texto": "11 de 11 de boca fechada. Ninguém pediu desculpa!"
+      }
+    },
+    {
+      "shot": "split",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "neide",
+          "pos": "L",
+          "pose": "nails",
+          "expr": "sly"
+        },
+        {
+          "id": "cida",
+          "pos": "R",
+          "pose": "hips",
+          "expr": "smug"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "neide",
+          "texto": "Onze vezes quarenta. Tu fez quatrocentos e quarenta no meu balcão?"
+        },
+        {
+          "fala": "cida",
+          "texto": "Menos dez da volta. E a senhora nem ficou bolada comigo."
+        },
+        {
+          "fala": "neide",
+          "texto": "Por quê? Tu fez o quê?"
+        },
+        {
+          "fala": "cida",
+          "texto": "Nada. Te amo."
+        },
+        {
+          "fala": "neide",
+          "texto": "Também te amo. Aluguel é cem por minuto."
+        },
+        {
+          "som": "cash"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "onibus",
+      "elenco": [
+        {
+          "id": "cida",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "suspicious"
+        },
+        {
+          "id": "beto",
+          "pos": "R",
+          "pose": "hold",
+          "expr": "shock"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "beto",
+          "texto": "Tu vai atender aqui dentro, na moral?"
+        },
+        {
+          "fala": "cida",
+          "texto": "Aqui eu pago uma passagem e fico até o ponto final."
+        },
+        {
+          "som": "thud"
+        },
+        {
+          "onomatopeia": "TUM!"
+        },
+        {
+          "fala": "beto",
+          "texto": "Anota a hora desse quebra-mola."
+        },
+        {
+          "fala": "cida",
+          "texto": "Pra quê?"
+        },
+        {
+          "fala": "beto",
+          "texto": "Tu vai sacar."
+        }
+      ],
+      "local": "onibus",
+      "placa": "CAMPO GRANDE • REALENGO"
+    }
+  ]
+}

@@ -1,0 +1,421 @@
+{
+  "n": 7,
+  "titulo": "EMENDA PARLAMENTAR",
+  "proximo": "MORTO NÃO PAGA CONTA",
+  "cenas": [
+    {
+      "shot": "wide",
+      "musica": "sad",
+      "beats": [
+        {
+          "narrador": "Primeiro dia de vigília. Um homem protege o destino de uma família."
+        },
+        {
+          "fala": "dario",
+          "texto": "Coça meu nariz aqui, mô."
+        },
+        {
+          "fala": "ivo",
+          "texto": "Usa a outra mão."
+        },
+        {
+          "fala": "dario",
+          "texto": "Tá segurando o pulso dessa."
+        },
+        {
+          "fala": "ivo",
+          "texto": "Eu casei com um tripé."
+        }
+      ],
+      "local": "quarto",
+      "placa": "SEXTA • FERIADO",
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "strain"
+        },
+        {
+          "id": "ivo",
+          "pos": "R",
+          "pose": "cross",
+          "expr": "deflated"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "onibus",
+      "beats": [
+        {
+          "fala": "dario",
+          "texto": "Encosta o cartão pra mim, rapidão."
+        },
+        {
+          "fala": "ivo",
+          "texto": "De novo? Tu vai aonde?"
+        },
+        {
+          "fala": "dario",
+          "texto": "Dar uma volta. Tô ficando maluco em casa."
+        },
+        {
+          "som": "thud"
+        },
+        {
+          "fala": "dario",
+          "texto": "Ih, o ás dobrou!"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Dobrou foi minha coluna nessa freada, mané."
+        }
+      ],
+      "local": "onibus",
+      "placa": "SÁBADO",
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "panic"
+        },
+        {
+          "id": "ivo",
+          "pos": "R",
+          "pose": "point",
+          "expr": "angry"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "beats": [
+        {
+          "fala": "ivo",
+          "texto": "Fiz churrasco. Quer linguiça?"
+        },
+        {
+          "fala": "dario",
+          "texto": "Na boquinha, por gentileza."
+        },
+        {
+          "fala": "ivo",
+          "texto": "Abre bem."
+        },
+        {
+          "som": "scratch"
+        },
+        {
+          "fala": "dario",
+          "texto": "Isso é pão puro!"
+        },
+        {
+          "fala": "ivo",
+          "texto": "A carne é pra quem ajudar a virar."
+        }
+      ],
+      "local": "laje",
+      "placa": "DOMINGO",
+      "elenco": [
+        {
+          "id": "ivo",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "suspicious"
+        },
+        {
+          "id": "dario",
+          "pos": "R",
+          "pose": "hold",
+          "expr": "smug"
+        }
+      ]
+    },
+    {
+      "shot": "fantasia",
+      "musica": "fantasia",
+      "beats": [
+        {
+          "narrador": "Na quarta madrugada, a mão já era patrimônio nacional."
+        },
+        {
+          "fala": "dario",
+          "texto": "Vão fazer uma estátua minha lá na Central."
+        },
+        {
+          "fala": "dario",
+          "texto": "A galera vai passar a mão no ás pra dar sorte."
+        },
+        {
+          "som": "cash"
+        },
+        {
+          "fala": "dario",
+          "texto": "Cinco conto a esfregada."
+        }
+      ],
+      "chuva": "confete",
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "C",
+          "pose": "hold",
+          "expr": "starry"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "epic",
+      "beats": [
+        {
+          "fala": "dario",
+          "texto": "Certidão da mamãe no balcão. Vai que cola."
+        },
+        {
+          "falha": "dario"
+        },
+        {
+          "onomatopeia": "TIC!"
+        },
+        {
+          "notificacao": [
+            "RECESSO",
+            "Retorno na terça"
+          ],
+          "cor": "vermelho"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Até o além emendou. Quem votou essa parada?"
+        },
+        {
+          "fala": "dario",
+          "texto": "A bancada do pé junto."
+        },
+        {
+          "som": "rimshot"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Tu tá com a mão roxa, Dário."
+        }
+      ],
+      "local": "bar",
+      "placa": "SEGUNDA • 10H",
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "strain"
+        },
+        {
+          "id": "ivo",
+          "pos": "R",
+          "pose": "phone",
+          "expr": "suspicious"
+        }
+      ]
+    },
+    {
+      "shot": "split",
+      "musica": "none",
+      "beats": [
+        {
+          "fala": "ivo",
+          "texto": "Por que tu não guarda no bolso?"
+        },
+        {
+          "pausa": 1.5
+        },
+        {
+          "fala": "dario",
+          "texto": "O juiz falou pra não mexer na mão."
+        },
+        {
+          "fala": "ivo",
+          "texto": "Na mão do jogo, criatura."
+        },
+        {
+          "fala": "dario",
+          "texto": "E tu só me fala isso agora?"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Tu só ficou roxo agora."
+        }
+      ],
+      "elenco": [
+        {
+          "id": "ivo",
+          "pos": "L",
+          "pose": "point",
+          "expr": "normal"
+        },
+        {
+          "id": "dario",
+          "pos": "R",
+          "pose": "hold",
+          "expr": "shock"
+        }
+      ]
+    },
+    {
+      "shot": "close",
+      "musica": "sad",
+      "beats": [
+        {
+          "som": "violin"
+        },
+        {
+          "fala": "dario",
+          "texto": "Tomei banho com uma sacola de mercado no braço."
+        },
+        {
+          "fala": "dario",
+          "texto": "E ainda fiz propaganda de graça pro hortifrúti."
+        }
+      ],
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "C",
+          "pose": "face",
+          "expr": "cry"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "beats": [
+        {
+          "fala": "dario",
+          "texto": "Três originais. Bate o ponto, geral!"
+        },
+        {
+          "puf": "lourdes",
+          "acao": "aparece",
+          "palavra": "TÁ!"
+        },
+        {
+          "onomatopeia": "PÁ! PÁ!"
+        },
+        {
+          "notificacao": [
+            "MESA 4",
+            "Jogo retomado"
+          ],
+          "cor": "verde"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Que saudade do sol! E aí, cadê tua carta?"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Ás de copas?",
+          "expr": "suspicious"
+        },
+        {
+          "fala": "dario",
+          "texto": "Onze pontinhos. Vai cantar, hein!"
+        }
+      ],
+      "local": "bar",
+      "placa": "TERÇA • 10H",
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "L",
+          "pose": "give",
+          "expr": "normal"
+        },
+        {
+          "id": "lourdes",
+          "pos": "C",
+          "pose": "hips",
+          "expr": "happy"
+        },
+        {
+          "id": "ivo",
+          "pos": "R",
+          "pose": "phone",
+          "expr": "sly"
+        }
+      ]
+    },
+    {
+      "shot": "celular",
+      "musica": "novela",
+      "beats": [
+        {
+          "fala": "telefone",
+          "texto": "O primeiro saiu de paus. Lourdes jogou. O outro cortou de ouros."
+        },
+        {
+          "fala": "telefone",
+          "texto": "Falta tu, Dário."
+        }
+      ],
+      "tela": {
+        "tipo": "chat",
+        "de": "JUIZ • ÁUDIO",
+        "texto": "Reconstituição da mesa"
+      }
+    },
+    {
+      "shot": "split",
+      "musica": "epic",
+      "beats": [
+        {
+          "fala": "lourdes",
+          "texto": "Copas não ganha essa. Joga e perde de propósito."
+        },
+        {
+          "fala": "dario",
+          "texto": "Mas ele mostrou a carta antes! Dá pra reclamar!"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Eu vi. Deixa quieto."
+        },
+        {
+          "fala": "ivo",
+          "texto": "Sogra, a gente vai ficar sem chão!"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Vai nada. O chão do prêmio é de compensado."
+        },
+        {
+          "som": "sting"
+        }
+      ],
+      "elenco": [
+        {
+          "id": "lourdes",
+          "pos": "L",
+          "pose": "point",
+          "expr": "sly"
+        },
+        {
+          "id": "dario",
+          "pos": "C",
+          "pose": "hold",
+          "expr": "shock"
+        },
+        {
+          "id": "ivo",
+          "pos": "R",
+          "pose": "cross",
+          "expr": "panic"
+        }
+      ]
+    }
+  ]
+}

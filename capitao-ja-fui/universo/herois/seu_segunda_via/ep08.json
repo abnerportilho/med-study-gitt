@@ -1,0 +1,495 @@
+{
+  "n": 8,
+  "titulo": "MORTO NÃO PAGA CONTA",
+  "proximo": "A AVENIDA DOS QUE JÁ FORAM",
+  "cenas": [
+    {
+      "shot": "wide",
+      "musica": "epic",
+      "beats": [
+        {
+          "narrador": "O destino do Bar do Méier repousa entre dois dedos dormentes."
+        },
+        {
+          "pausa": 1.0
+        },
+        {
+          "fala": "dario",
+          "texto": "Foi um prazer perder pra esses dois pilantras."
+        },
+        {
+          "onomatopeia": "PÁ!"
+        },
+        {
+          "fala": "dario",
+          "texto": "Ás de copas na mesa."
+        }
+      ],
+      "local": "bar",
+      "placa": "TERÇA • ÚLTIMA CARTA",
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "strain"
+        },
+        {
+          "id": "lourdes",
+          "pos": "C",
+          "pose": "cross",
+          "expr": "closed"
+        },
+        {
+          "id": "ivo",
+          "pos": "R",
+          "pose": "phone",
+          "expr": "panic"
+        }
+      ]
+    },
+    {
+      "shot": "celular",
+      "musica": "novela",
+      "beats": [
+        {
+          "som": "fanfare"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Sem reclamação? Então fechou!"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Bar do Méier pros irmãos. Com tudo dentro."
+        }
+      ],
+      "tela": {
+        "tipo": "chat",
+        "de": "JUIZ • RESULTADO",
+        "texto": "OFICINA 66 × 54 BATISTA"
+      }
+    },
+    {
+      "shot": "split",
+      "musica": "sad",
+      "beats": [
+        {
+          "fala": "ivo",
+          "texto": "Vou vender quentinha. Tu entrega de bike."
+        },
+        {
+          "fala": "dario",
+          "texto": "Eu não sei andar sem rodinha."
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Aê! Tirei esse trambolho da minha vida!"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Foi aqui que eu conheci teu filho!"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Tô ligada. Eu que furei o pneu dele pra tu dar carona."
+        }
+      ],
+      "elenco": [
+        {
+          "id": "ivo",
+          "pos": "L",
+          "pose": "face",
+          "expr": "cry"
+        },
+        {
+          "id": "dario",
+          "pos": "C",
+          "pose": "down",
+          "expr": "sad"
+        },
+        {
+          "id": "lourdes",
+          "pos": "R",
+          "pose": "up2",
+          "expr": "happy"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "beats": [
+        {
+          "fala": "lourdes",
+          "texto": "Pega a caixa em cima do armário."
+        },
+        {
+          "fala": "ivo",
+          "texto": "Armário tá na rua."
+        },
+        {
+          "fala": "lourdes",
+          "texto": "E a caixa?"
+        },
+        {
+          "fala": "ivo",
+          "texto": "A caixa tá na rua de cima. Faltou calçada."
+        },
+        {
+          "som": "whoosh"
+        },
+        {
+          "fala": "dario",
+          "texto": "É o caixote da foto! Tá escrito aqui…"
+        }
+      ],
+      "local": "bar",
+      "placa": "A FOTO DE RAMOS",
+      "elenco": [
+        {
+          "id": "lourdes",
+          "pos": "L",
+          "pose": "point",
+          "expr": "sly"
+        },
+        {
+          "id": "dario",
+          "pos": "C",
+          "pose": "hold",
+          "expr": "suspicious"
+        },
+        {
+          "id": "ivo",
+          "pos": "R",
+          "pose": "cross",
+          "expr": "angry"
+        }
+      ]
+    },
+    {
+      "shot": "close",
+      "musica": "epic",
+      "beats": [
+        {
+          "onomatopeia": "TCHAN!"
+        },
+        {
+          "notificacao": [
+            "BAR DO MÉIER",
+            "Miniatura de madeira • escala 1:20"
+          ],
+          "cor": "verde"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Balcão de cedro, mesinha de pinho…"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "E doze copinhos de cachaça. Conta aí, rapaziada!"
+        },
+        {
+          "som": "cash"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Tudo dentro, conforme combinado."
+        }
+      ],
+      "elenco": [
+        {
+          "id": "lourdes",
+          "pos": "C",
+          "pose": "give",
+          "expr": "smug"
+        }
+      ]
+    },
+    {
+      "shot": "fantasia",
+      "musica": "fantasia",
+      "beats": [
+        {
+          "narrador": "O império dos Batista cabia numa sacola de farmácia."
+        },
+        {
+          "fala": "ivo",
+          "texto": "Eu carreguei um freezer nas costas por causa duma maquete?"
+        },
+        {
+          "fala": "dario",
+          "texto": "Por que tu não falou antes, mãe?"
+        }
+      ],
+      "chuva": "confete",
+      "elenco": [
+        {
+          "id": "ivo",
+          "pos": "L",
+          "pose": "up2",
+          "expr": "cry"
+        },
+        {
+          "id": "dario",
+          "pos": "R",
+          "pose": "face",
+          "expr": "shock"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "none",
+      "beats": [
+        {
+          "fala": "lourdes",
+          "texto": "Tu perguntou? Toda vez que eu volto tu já vem com serviço."
+        },
+        {
+          "fala": "dario",
+          "texto": "É que se eu paro pra conversar, dá quatro horas."
+        },
+        {
+          "fala": "lourdes",
+          "texto": "E se tu não para, dá quatro horas também."
+        },
+        {
+          "pausa": 1.2
+        },
+        {
+          "fala": "dario",
+          "texto": "Quer almoçar comigo, mãe?"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Quero. Sem relógio na mesa."
+        }
+      ],
+      "local": "bar",
+      "placa": "11H",
+      "elenco": [
+        {
+          "id": "lourdes",
+          "pos": "L",
+          "pose": "hips",
+          "expr": "suspicious"
+        },
+        {
+          "id": "dario",
+          "pos": "C",
+          "pose": "shrug",
+          "expr": "sad"
+        },
+        {
+          "id": "ivo",
+          "pos": "R",
+          "pose": "cross",
+          "expr": "deflated"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "beats": [
+        {
+          "fala": "lourdes",
+          "texto": "Ah, antes que eu esqueça… Vira a foto."
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Tira do quadro, apressado."
+        },
+        {
+          "som": "whoosh"
+        },
+        {
+          "onomatopeia": "PLIM!"
+        },
+        {
+          "fala": "dario",
+          "texto": "A escritura! Tava atrás da foto esse tempo todo?"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "E tu querendo cavar Ramos com uma escumadeira."
+        },
+        {
+          "som": "lock"
+        },
+        {
+          "puf": "lourdes",
+          "acao": "some",
+          "palavra": "FUI!"
+        },
+        {
+          "notificacao": [
+            "16H00",
+            "Fim do expediente"
+          ],
+          "cor": "vermelho"
+        }
+      ],
+      "local": "bar",
+      "placa": "PRATO DO DIA • CAMARÃO",
+      "elenco": [
+        {
+          "id": "ivo",
+          "pos": "L",
+          "pose": "give",
+          "expr": "happy"
+        },
+        {
+          "id": "lourdes",
+          "pos": "C",
+          "pose": "hold",
+          "expr": "sly"
+        },
+        {
+          "id": "dario",
+          "pos": "R",
+          "pose": "point",
+          "expr": "happy"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "novela",
+      "beats": [
+        {
+          "som": "door"
+        },
+        {
+          "som": "thud"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Amor, chegou uma caixa de certidões de óbito!"
+        },
+        {
+          "fala": "dario",
+          "texto": "Tudo original. Quem mandou?"
+        },
+        {
+          "som": "ring"
+        }
+      ],
+      "local": "rua",
+      "placa": "ENTREGA • VOLUME 1 DE 40",
+      "elenco": [
+        {
+          "id": "ivo",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "shock"
+        },
+        {
+          "id": "dario",
+          "pos": "R",
+          "pose": "phone",
+          "expr": "suspicious"
+        }
+      ]
+    },
+    {
+      "shot": "celular",
+      "musica": "epic",
+      "beats": [
+        {
+          "fala": "telefone",
+          "texto": "Seu Segunda Via, dá pra reunir todo mundo que já desfilou?"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Até as baterias antigas. A gente entra domingo à meia-noite."
+        }
+      ],
+      "tela": {
+        "tipo": "chat",
+        "de": "GRES UNIDOS DO REALENGO",
+        "texto": "Orçamento • todas as formações desde a fundação"
+      }
+    },
+    {
+      "shot": "wide",
+      "musica": "none",
+      "beats": [
+        {
+          "fala": "dario",
+          "texto": "Ponto da mãe com a original. Preciso de uma opinião."
+        },
+        {
+          "puf": "lourdes",
+          "acao": "aparece",
+          "palavra": "TUM!"
+        },
+        {
+          "fala": "dario",
+          "texto": "Domingo à meia-noite dá, mãe?"
+        },
+        {
+          "falha": "dario"
+        },
+        {
+          "notificacao": [
+            "AGENDA",
+            "Somente dias úteis • 10h às 16h"
+          ],
+          "cor": "vermelho"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Já morri de trabalhar uma vez. Só vou de destaque."
+        },
+        {
+          "fala": "ivo",
+          "texto": "E tu vai responder o quê?"
+        },
+        {
+          "zoom": "dario"
+        },
+        {
+          "fala": "dario",
+          "texto": "Pra ontem vai ter taxa."
+        },
+        {
+          "som": "ping"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Fechou. E quanto tu cobra pra ressuscitar a segunda-feira de Carnaval?"
+        },
+        {
+          "som": "sting"
+        },
+        {
+          "congela": true
+        }
+      ],
+      "local": "bar",
+      "placa": "QUARTA • 10H",
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "strain"
+        },
+        {
+          "id": "lourdes",
+          "pos": "C",
+          "pose": "nails",
+          "expr": "smug"
+        },
+        {
+          "id": "ivo",
+          "pos": "R",
+          "pose": "face",
+          "expr": "panic"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,393 @@
+{
+  "n": 2,
+  "titulo": "SOL DE DIA ÚTIL",
+  "proximo": "TRUCO É OUTRO JOGO",
+  "cenas": [
+    {
+      "shot": "mapa",
+      "musica": "epic",
+      "beats": [
+        {
+          "narrador": "Entre todos os paraísos da Terra, um aceitava o vale-transporte."
+        }
+      ],
+      "pinos": [
+        "Ramos",
+        "Miami",
+        "Ibiza"
+      ],
+      "desbloqueado": "Ramos"
+    },
+    {
+      "shot": "wide",
+      "musica": "onibus",
+      "beats": [
+        {
+          "fala": "dario",
+          "texto": "Dá um zoom na foto, mozão."
+        },
+        {
+          "fala": "ivo",
+          "texto": "No colo parece um caixote. Atrás tem um coqueiro torto."
+        },
+        {
+          "fala": "dario",
+          "texto": "Escritura enterrada. Mó papo de pirata."
+        },
+        {
+          "fala": "ivo",
+          "texto": "Tu trouxe a pá?"
+        },
+        {
+          "fala": "dario",
+          "texto": "Peguei tua escumadeira."
+        }
+      ],
+      "local": "onibus",
+      "placa": "SEXTA • 9H50",
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "suspicious"
+        },
+        {
+          "id": "ivo",
+          "pos": "R",
+          "pose": "phone",
+          "expr": "normal"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "beats": [
+        {
+          "falha": "dario"
+        },
+        {
+          "notificacao": [
+            "PONTO",
+            "09h59 • aguarde"
+          ],
+          "cor": "vermelho"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Dá pra devolver antes que tu ache petróleo?"
+        },
+        {
+          "som": "ping"
+        },
+        {
+          "fala": "dario",
+          "texto": "Dez! Original na área!"
+        },
+        {
+          "puf": "lourdes",
+          "acao": "aparece",
+          "palavra": "PLÁ!"
+        },
+        {
+          "onomatopeia": "TCHIBUM!"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Aê, porra! Até que enfim!"
+        }
+      ],
+      "local": "praia",
+      "placa": "PISCINÃO DE RAMOS",
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "L",
+          "pose": "give",
+          "expr": "happy"
+        },
+        {
+          "id": "lourdes",
+          "pos": "C",
+          "pose": "up2",
+          "expr": "happy"
+        },
+        {
+          "id": "ivo",
+          "pos": "R",
+          "pose": "cross",
+          "expr": "angry"
+        }
+      ]
+    },
+    {
+      "shot": "close",
+      "musica": "novela",
+      "beats": [
+        {
+          "fala": "lourdes",
+          "texto": "Me passa o bronzeador e a farofa."
+        },
+        {
+          "fala": "lourdes",
+          "texto": "E tira essa capa daí, tu tá fazendo sombra."
+        },
+        {
+          "som": "whoosh"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Ih, ó a água me chamando!"
+        }
+      ],
+      "elenco": [
+        {
+          "id": "lourdes",
+          "pos": "C",
+          "pose": "nails",
+          "expr": "smug"
+        }
+      ]
+    },
+    {
+      "shot": "split",
+      "musica": "none",
+      "beats": [
+        {
+          "fala": "dario",
+          "texto": "Ela apontou pra cá, não foi?"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Foi. E já tá lá na boia."
+        },
+        {
+          "fala": "dario",
+          "texto": "Cava desse lado, parça."
+        },
+        {
+          "fala": "ivo",
+          "texto": "Achei uma parada dura."
+        },
+        {
+          "fala": "dario",
+          "texto": "O quê?",
+          "expr": "starry"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Meu joelho. Tô ajoelhado nele faz meia hora."
+        }
+      ],
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "L",
+          "pose": "point",
+          "expr": "suspicious"
+        },
+        {
+          "id": "ivo",
+          "pos": "R",
+          "pose": "hold",
+          "expr": "deflated"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "beats": [
+        {
+          "fala": "lourdes",
+          "texto": "Coé, tá fazendo castelinho?"
+        },
+        {
+          "fala": "dario",
+          "texto": "Cadê a pista, mãe? O dedo na foto!"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Eu queria pegar um sol, mané."
+        },
+        {
+          "som": "scratch"
+        },
+        {
+          "fala": "dario",
+          "texto": "E o caixote?"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Meu brinquedinho. Sai da frente do sol, Dário."
+        }
+      ],
+      "local": "praia",
+      "placa": "11H20 • PRIMEIRO MERGULHO",
+      "elenco": [
+        {
+          "id": "lourdes",
+          "pos": "L",
+          "pose": "hips",
+          "expr": "happy"
+        },
+        {
+          "id": "dario",
+          "pos": "R",
+          "pose": "kneel",
+          "expr": "strain"
+        }
+      ]
+    },
+    {
+      "shot": "fantasia",
+      "musica": "fantasia",
+      "beats": [
+        {
+          "narrador": "Lourdes sonhou quarenta anos com a aposentadoria."
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Eu ia gastar meu INSS todinho em camarão."
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Até meu arroto ia ter gosto de alho."
+        },
+        {
+          "som": "violin"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Aí fui de base na véspera."
+        }
+      ],
+      "chuva": "dinheiro",
+      "elenco": [
+        {
+          "id": "lourdes",
+          "pos": "C",
+          "pose": "up2",
+          "expr": "starry"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "sad",
+      "beats": [
+        {
+          "fala": "ivo",
+          "texto": "Toma, sogra. Camarão no alho, do jeito que tu gosta."
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Tu é um genro maneiro, hein."
+        },
+        {
+          "fala": "dario",
+          "texto": "Mãe, preciso botar o bar em garantia."
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Ih, meu filho. Perdi o bar."
+        },
+        {
+          "som": "sting"
+        },
+        {
+          "fala": "dario",
+          "texto": "Como é que se perde um bar?"
+        }
+      ],
+      "local": "praia",
+      "placa": "12H40 • SEGUNDO MERGULHO",
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "L",
+          "pose": "down",
+          "expr": "sad"
+        },
+        {
+          "id": "lourdes",
+          "pos": "C",
+          "pose": "hold",
+          "expr": "normal"
+        },
+        {
+          "id": "ivo",
+          "pos": "R",
+          "pose": "give",
+          "expr": "happy"
+        }
+      ]
+    },
+    {
+      "shot": "split",
+      "musica": "novela",
+      "beats": [
+        {
+          "fala": "lourdes",
+          "texto": "Na sueca. Em noventa e oito."
+        },
+        {
+          "fala": "dario",
+          "texto": "TU APOSTOU O BAR?!",
+          "estilo": "grito"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Apostei. E olha que eu tava com uma mão sinistra."
+        },
+        {
+          "fala": "ivo",
+          "texto": "E os caras nunca vieram buscar?"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Morreram antes. Os dois."
+        },
+        {
+          "pausa": 1.0
+        },
+        {
+          "fala": "dario",
+          "texto": "Então vai ter revanche."
+        },
+        {
+          "fala": "lourdes",
+          "texto": "E tu joga o quê, filho?"
+        },
+        {
+          "fala": "dario",
+          "texto": "Truco!"
+        },
+        {
+          "som": "trombone"
+        }
+      ],
+      "elenco": [
+        {
+          "id": "lourdes",
+          "pos": "L",
+          "pose": "shrug",
+          "expr": "smug"
+        },
+        {
+          "id": "dario",
+          "pos": "C",
+          "pose": "face",
+          "expr": "panic"
+        },
+        {
+          "id": "ivo",
+          "pos": "R",
+          "pose": "cross",
+          "expr": "shock"
+        }
+      ]
+    }
+  ]
+}

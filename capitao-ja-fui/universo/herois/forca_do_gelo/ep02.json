@@ -1,0 +1,354 @@
+{
+  "n": 2,
+  "titulo": "SÓ UM PIANINHO",
+  "proximo": "BIS NO PONTO",
+  "cenas": [
+    {
+      "shot": "wide",
+      "musica": "novela",
+      "elenco": [
+        {
+          "id": "rute",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "angry"
+        },
+        {
+          "id": "jo",
+          "pos": "R",
+          "pose": "phone",
+          "expr": "smug"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "rute",
+          "texto": "Tu botou o vídeo com a minha voz, Jô?"
+        },
+        {
+          "fala": "jo",
+          "texto": "Só o pedacinho que tu fala meu nome."
+        },
+        {
+          "fala": "rute",
+          "texto": "E o título? A BRABA MANDA DESCER?"
+        },
+        {
+          "fala": "jo",
+          "texto": "Foi papai. Vou tirar, relaxa."
+        },
+        {
+          "fala": "rute",
+          "texto": "Tira. Daqui a pouco eu volto a falar contigo."
+        }
+      ],
+      "local": "quarto"
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "nando",
+          "pos": "L",
+          "pose": "point",
+          "expr": "shock"
+        },
+        {
+          "id": "jo",
+          "pos": "R",
+          "pose": "hold",
+          "expr": "suspicious"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "nando",
+          "texto": "Coé, isso aqui abre a asa?"
+        },
+        {
+          "fala": "jo",
+          "texto": "É a tampa, pai. Cadê o carrinho?"
+        },
+        {
+          "fala": "nando",
+          "texto": "Pra quê? Ela ainda tá de mal?"
+        },
+        {
+          "fala": "jo",
+          "texto": "Tá. E tu tá na fila."
+        }
+      ],
+      "local": "rua",
+      "placa": "RETIRADA • MADUREIRA"
+    },
+    {
+      "shot": "fantasia",
+      "musica": "fantasia",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "C",
+          "pose": "up",
+          "expr": "starry"
+        }
+      ],
+      "beats": [
+        {
+          "som": "charge"
+        },
+        {
+          "puf": "jo",
+          "acao": "aparece",
+          "palavra": "TIN!"
+        },
+        {
+          "onomatopeia": "PLIM!"
+        },
+        {
+          "narrador": "Quinhentos quilos na unha do mindinho."
+        },
+        {
+          "fala": "jo",
+          "texto": "Olha o esmalte de nove conto aí, ó."
+        },
+        {
+          "fala": "jo",
+          "texto": "Nem lascou, bebê!"
+        }
+      ],
+      "chuva": "dinheiro"
+    },
+    {
+      "shot": "wide",
+      "musica": "epic",
+      "elenco": [
+        {
+          "id": "nando",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "happy"
+        },
+        {
+          "id": "jo",
+          "pos": "R",
+          "pose": "up",
+          "expr": "smug"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "nando",
+          "texto": "Atravessei! Vem no sinal agora!"
+        },
+        {
+          "fala": "jo",
+          "texto": "Tem um busão colado em mim, pai."
+        },
+        {
+          "fala": "nando",
+          "texto": "Dá passagem!"
+        },
+        {
+          "fala": "jo",
+          "texto": "Tô dando! O desgraçado quer que eu dê sinal!"
+        }
+      ],
+      "local": "rua",
+      "placa": "PONTO DE ÔNIBUS"
+    },
+    {
+      "shot": "celular",
+      "musica": "none",
+      "elenco": [],
+      "beats": [
+        {
+          "som": "ping"
+        },
+        {
+          "notificacao": [
+            "RUTE",
+            "Oi"
+          ],
+          "cor": "vermelho"
+        },
+        {
+          "narrador": "Duas letras. Meia tonelada."
+        }
+      ],
+      "tela": {
+        "tipo": "chat",
+        "de": "RUTE",
+        "texto": "Oi"
+      }
+    },
+    {
+      "shot": "wide",
+      "musica": "epic",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "L",
+          "pose": "strain",
+          "expr": "panic"
+        },
+        {
+          "id": "nando",
+          "pos": "R",
+          "pose": "point",
+          "expr": "panic"
+        }
+      ],
+      "beats": [
+        {
+          "falha": "jo"
+        },
+        {
+          "fala": "jo",
+          "texto": "Perdi a força! Puxa o banco!"
+        },
+        {
+          "fala": "nando",
+          "texto": "Encosta a cauda na mureta!"
+        },
+        {
+          "fala": "jo",
+          "texto": "Vai, vai, vai!"
+        },
+        {
+          "som": "thud"
+        },
+        {
+          "onomatopeia": "DOMMM!"
+        },
+        {
+          "fala": "nando",
+          "texto": "Pousou no ponto. Inteirinho."
+        },
+        {
+          "fala": "jo",
+          "texto": "Eu toquei um ré com a bunda, pai."
+        }
+      ],
+      "local": "rua",
+      "placa": "355 • CENTRO"
+    },
+    {
+      "shot": "close",
+      "musica": "sad",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "C",
+          "pose": "phone",
+          "expr": "deflated"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "jo",
+          "texto": "Patrão, o piano tá no ponto."
+        },
+        {
+          "fala": "telefone",
+          "texto": "No ponto de subir?"
+        },
+        {
+          "fala": "jo",
+          "texto": "No ponto do 355."
+        },
+        {
+          "pausa": 1.2
+        },
+        {
+          "fala": "telefone",
+          "texto": "Te dou até amanhã. O guincho é por tua conta."
+        }
+      ]
+    },
+    {
+      "shot": "split",
+      "musica": "novela",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "sad"
+        },
+        {
+          "id": "rute",
+          "pos": "R",
+          "pose": "phone",
+          "expr": "suspicious"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "rute",
+          "texto": "Apagou mesmo. Valeu, amor."
+        },
+        {
+          "fala": "jo",
+          "texto": "Teu oi derrubou o piano, sabia?"
+        },
+        {
+          "fala": "rute",
+          "texto": "Eu ouvi, só tô esperando fazer sentido."
+        },
+        {
+          "fala": "jo",
+          "texto": "Até no zap corta, cara. Guincho é quatrocentos."
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "nando",
+          "pos": "L",
+          "pose": "give",
+          "expr": "sly"
+        },
+        {
+          "id": "jo",
+          "pos": "R",
+          "pose": "face",
+          "expr": "shock"
+        }
+      ],
+      "beats": [
+        {
+          "som": "cash"
+        },
+        {
+          "fala": "nando",
+          "texto": "Me arruma troco pra cinquenta."
+        },
+        {
+          "fala": "jo",
+          "texto": "Pai, tu vendeu ingresso pra ver o piano parado?"
+        },
+        {
+          "fala": "nando",
+          "texto": "Pra ouvir, filha. Já vendi vinte."
+        },
+        {
+          "fala": "jo",
+          "texto": "E quem vai tocar, doido?"
+        },
+        {
+          "som": "ring"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Jô, por que tem um cartaz com meu nome?"
+        }
+      ],
+      "local": "praca",
+      "placa": "RECITAL • R$ 10"
+    }
+  ]
+}

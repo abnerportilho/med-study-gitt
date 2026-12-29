@@ -1,0 +1,327 @@
+{
+  "n": 6,
+  "titulo": "CRÉDITO NA PRAÇA",
+  "proximo": "A ÚLTIMA PALAVRA",
+  "cenas": [
+    {
+      "shot": "wide",
+      "musica": "sad",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "sad"
+        },
+        {
+          "id": "nando",
+          "pos": "R",
+          "pose": "point",
+          "expr": "suspicious"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "telefone",
+          "texto": "Aprovamos mil e quinhentos reais."
+        },
+        {
+          "fala": "jo",
+          "texto": "Aí, pai! Dá certinho!"
+        },
+        {
+          "fala": "nando",
+          "texto": "Espera o homem respirar, filha."
+        },
+        {
+          "pausa": 1.0
+        },
+        {
+          "fala": "telefone",
+          "texto": "Descontando a porta, liberamos novecentos."
+        }
+      ],
+      "local": "banco",
+      "placa": "ATENDIMENTO POR TELEFONE"
+    },
+    {
+      "shot": "celular",
+      "musica": "none",
+      "elenco": [],
+      "beats": [
+        {
+          "som": "cash"
+        },
+        {
+          "notificacao": [
+            "CONSERTO",
+            "R$ 600"
+          ],
+          "cor": "vermelho"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Avalie de um a cinco sua experiência de entrada e saída."
+        }
+      ],
+      "tela": {
+        "tipo": "chat",
+        "de": "BANCO",
+        "texto": "Crédito líquido • R$ 900"
+      }
+    },
+    {
+      "shot": "close",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "C",
+          "pose": "phone",
+          "expr": "angry"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "jo",
+          "texto": "Entrada foi ampla. Saída foi seiscentos conto."
+        },
+        {
+          "som": "rimshot"
+        },
+        {
+          "fala": "jo",
+          "texto": "E os juros são em cima de quanto?"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Dos mil e quinhentos. A porta também foi financiada."
+        },
+        {
+          "fala": "jo",
+          "texto": "Então bota meu nome no vidro, pô!"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "epic",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "L",
+          "pose": "strain",
+          "expr": "strain"
+        },
+        {
+          "id": "nando",
+          "pos": "R",
+          "pose": "hold",
+          "expr": "deflated"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "nando",
+          "texto": "Pega aí a moldura velha. Alumínio dá uma grana."
+        },
+        {
+          "falha": "jo"
+        },
+        {
+          "fala": "jo",
+          "texto": "Nem mexe. Rute falou comigo no zap."
+        },
+        {
+          "fala": "nando",
+          "texto": "E depois?"
+        },
+        {
+          "fala": "jo",
+          "texto": "Acabei de mandar a foto da dívida. Olha lá, visualizou."
+        }
+      ],
+      "local": "rua",
+      "placa": "VIDRAÇARIA"
+    },
+    {
+      "shot": "close",
+      "musica": "epic",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "C",
+          "pose": "up",
+          "expr": "shock"
+        }
+      ],
+      "beats": [
+        {
+          "som": "charge"
+        },
+        {
+          "puf": "jo",
+          "acao": "aparece",
+          "palavra": "VUPT!"
+        },
+        {
+          "onomatopeia": "ZUM!"
+        },
+        {
+          "narrador": "Rute fecha a cara e o zap. Sobe a moldura. Com o resto da fachada."
+        },
+        {
+          "fala": "jo",
+          "texto": "Ih, voltou! Segura a placa, pai!"
+        },
+        {
+          "fala": "jo",
+          "texto": "Nem olha pro preço dessa aí."
+        }
+      ]
+    },
+    {
+      "shot": "mapa",
+      "musica": "sad",
+      "elenco": [],
+      "beats": [
+        {
+          "narrador": "O mundo ao alcance das mãos. A casa a seiscentos reais de distância."
+        }
+      ],
+      "pinos": [
+        "Madureira",
+        "Paris",
+        "Tóquio"
+      ],
+      "desbloqueado": "Madureira"
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "nando",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "sly"
+        },
+        {
+          "id": "jo",
+          "pos": "R",
+          "pose": "hips",
+          "expr": "sad"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "nando",
+          "texto": "Tão botando tapume na calçada do bar."
+        },
+        {
+          "fala": "jo",
+          "texto": "Qual foi, vão fechar o pé-sujo?"
+        },
+        {
+          "fala": "nando",
+          "texto": "O dono alugou a loja em frente. Tá caçando frete."
+        },
+        {
+          "fala": "jo",
+          "texto": "Pai, sem vender estresse da Rute, hein."
+        },
+        {
+          "fala": "nando",
+          "texto": "Relaxa. Vou vender travessia."
+        }
+      ],
+      "local": "praca",
+      "placa": "PRAÇA • 9H40"
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "nando",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "smug"
+        },
+        {
+          "id": "jo",
+          "pos": "R",
+          "pose": "point",
+          "expr": "shock"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "telefone",
+          "texto": "Setecentos pra levar tudo antes do meio-dia. Depois a obra fecha aqui."
+        },
+        {
+          "fala": "nando",
+          "texto": "Fechou, cumpadi!"
+        },
+        {
+          "fala": "jo",
+          "texto": "Tudo tipo mesa, freezer, balcão de mármore?"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Tudo. Até o meu peixe."
+        },
+        {
+          "fala": "jo",
+          "texto": "O peixe tá onde?"
+        },
+        {
+          "fala": "telefone",
+          "texto": "No freezer, ué."
+        }
+      ],
+      "local": "bar",
+      "placa": "TUDO TEM QUE SAIR"
+    },
+    {
+      "shot": "split",
+      "musica": "novela",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "suspicious"
+        },
+        {
+          "id": "nando",
+          "pos": "R",
+          "pose": "up2",
+          "expr": "happy"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "nando",
+          "texto": "Seiscentos pra chave, cem pra molhar a palavra!"
+        },
+        {
+          "fala": "jo",
+          "texto": "Vou contar pra Rute antes de começar."
+        },
+        {
+          "fala": "nando",
+          "texto": "Mas se ela te responder, como é que tu vai carregar o bar?"
+        },
+        {
+          "som": "heartbeat"
+        },
+        {
+          "fala": "jo",
+          "texto": "Primeiro eu vou deixar ela responder."
+        }
+      ]
+    }
+  ]
+}

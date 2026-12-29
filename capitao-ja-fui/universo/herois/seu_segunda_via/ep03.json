@@ -1,0 +1,404 @@
+{
+  "n": 3,
+  "titulo": "TRUCO É OUTRO JOGO",
+  "proximo": "FIRMA RECONHECIDA",
+  "cenas": [
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "beats": [
+        {
+          "fala": "dario",
+          "texto": "Truco, ladrão!"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Bom dia pra tu também, amor."
+        },
+        {
+          "fala": "dario",
+          "texto": "Repara no olho. Dá pra sacar meu blefe?"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Dá pra sacar que tu dormiu de capa."
+        }
+      ],
+      "local": "quarto",
+      "placa": "SEGUNDA • 6H",
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "L",
+          "pose": "point",
+          "expr": "smug"
+        },
+        {
+          "id": "ivo",
+          "pos": "R",
+          "pose": "hold",
+          "expr": "deflated"
+        }
+      ]
+    },
+    {
+      "shot": "fantasia",
+      "musica": "fantasia",
+      "beats": [
+        {
+          "narrador": "Por três horas, o mestre da ilusão treinou diante do espelho."
+        },
+        {
+          "fala": "dario",
+          "texto": "Seis!"
+        },
+        {
+          "som": "hit"
+        },
+        {
+          "fala": "dario",
+          "texto": "Nove!"
+        },
+        {
+          "som": "hit"
+        },
+        {
+          "fala": "dario",
+          "texto": "Doze!"
+        },
+        {
+          "som": "fanfare"
+        }
+      ],
+      "chuva": "dinheiro",
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "C",
+          "pose": "up",
+          "expr": "sly"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "none",
+      "beats": [
+        {
+          "fala": "ivo",
+          "texto": "Fechou. Doze ovos. Anota aí um quilo de cebola."
+        },
+        {
+          "fala": "dario",
+          "texto": "Pô, tô treinando pra ganhar o bar de volta!"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Na sueca?"
+        },
+        {
+          "fala": "dario",
+          "texto": "Aham. Olha minha cara de zap."
+        },
+        {
+          "fala": "ivo",
+          "texto": "Truco é outro jogo, meu bem."
+        },
+        {
+          "som": "scratch"
+        }
+      ],
+      "local": "bar",
+      "placa": "9H15",
+      "elenco": [
+        {
+          "id": "ivo",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "normal"
+        },
+        {
+          "id": "dario",
+          "pos": "R",
+          "pose": "hips",
+          "expr": "smug"
+        }
+      ]
+    },
+    {
+      "shot": "close",
+      "musica": "epic",
+      "beats": [
+        {
+          "fala": "ivo",
+          "texto": "Sueca é dois contra dois. Arruma um parceiro."
+        },
+        {
+          "fala": "ivo",
+          "texto": "E sem dar sinal, tá ligado?"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Tu pisca pra mim até pra eu pedir a conta."
+        },
+        {
+          "som": "cricket"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Ó lá. Piscou."
+        }
+      ],
+      "elenco": [
+        {
+          "id": "ivo",
+          "pos": "C",
+          "pose": "point",
+          "expr": "suspicious"
+        }
+      ]
+    },
+    {
+      "shot": "split",
+      "musica": "sad",
+      "beats": [
+        {
+          "fala": "dario",
+          "texto": "Fecha comigo, pô. Na saúde e na doença…"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Na derrota tu vira um pé no saco."
+        },
+        {
+          "fala": "dario",
+          "texto": "Caô! Quando?"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Tu pediu VAR no dominó da minha vó."
+        }
+      ],
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "L",
+          "pose": "shrug",
+          "expr": "sad"
+        },
+        {
+          "id": "ivo",
+          "pos": "R",
+          "pose": "cross",
+          "expr": "sly"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "beats": [
+        {
+          "narrador": "A única parceira à altura repousava em paz."
+        },
+        {
+          "fala": "dario",
+          "texto": "Certidão original, ponto de segunda…"
+        },
+        {
+          "som": "charge"
+        },
+        {
+          "puf": "lourdes",
+          "acao": "aparece",
+          "palavra": "PÁ!"
+        },
+        {
+          "onomatopeia": "PRESENTE!"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Alô, é do passeio de escuna?"
+        },
+        {
+          "fala": "dario",
+          "texto": "Mãe, larga isso. Preciso de tu na mesa."
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Já morri de trabalhar uma vez."
+        }
+      ],
+      "local": "escritorio",
+      "placa": "10H • MÉIER",
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "strain"
+        },
+        {
+          "id": "lourdes",
+          "pos": "R",
+          "pose": "phone",
+          "expr": "happy"
+        }
+      ]
+    },
+    {
+      "shot": "close",
+      "musica": "novela",
+      "beats": [
+        {
+          "fala": "dario",
+          "texto": "Uma partida só. Igual quando eu era moleque."
+        },
+        {
+          "fala": "dario",
+          "texto": "Lembra que eu ficava em pé na cadeira pra ver teu jogo?"
+        },
+        {
+          "pausa": 1.0
+        },
+        {
+          "fala": "dario",
+          "texto": "Hoje eu alcanço, tá?"
+        }
+      ],
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "C",
+          "pose": "give",
+          "expr": "sad"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "beats": [
+        {
+          "fala": "lourdes",
+          "texto": "Fechou. Mas quero a dupla original do outro lado."
+        },
+        {
+          "fala": "dario",
+          "texto": "Deixa comigo. Qual o nome das peças?"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Os irmãos da oficina. Tão aí atrás da foto."
+        },
+        {
+          "fala": "ivo",
+          "texto": "Atrás da foto?!"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "No verso, Ivo. Escrevi os nomes."
+        }
+      ],
+      "local": "bar",
+      "placa": "MESA 4",
+      "elenco": [
+        {
+          "id": "lourdes",
+          "pos": "L",
+          "pose": "cross",
+          "expr": "sly"
+        },
+        {
+          "id": "dario",
+          "pos": "C",
+          "pose": "hold",
+          "expr": "happy"
+        },
+        {
+          "id": "ivo",
+          "pos": "R",
+          "pose": "hips",
+          "expr": "normal"
+        }
+      ]
+    },
+    {
+      "shot": "celular",
+      "musica": "sad",
+      "beats": [
+        {
+          "som": "ping"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Para retirar, apresente o protocolo de atendimento."
+        },
+        {
+          "fala": "telefone",
+          "texto": "Prazo estimado de espera, dois dias úteis."
+        }
+      ],
+      "tela": {
+        "tipo": "chat",
+        "de": "ARQUIVO BATISTA",
+        "texto": "Irmãos da oficina • óbitos • retirada pendente"
+      }
+    },
+    {
+      "shot": "wide",
+      "musica": "epic",
+      "beats": [
+        {
+          "fala": "dario",
+          "texto": "Tentei com a foto dos dois. Ó…"
+        },
+        {
+          "falha": "dario"
+        },
+        {
+          "notificacao": [
+            "DOCUMENTO INVÁLIDO",
+            "Apresente os originais"
+          ],
+          "cor": "vermelho"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Essa pasta com teia é de quê?"
+        },
+        {
+          "fala": "dario",
+          "texto": "Serviço urgente."
+        },
+        {
+          "fala": "ivo",
+          "texto": "Urgente desde quando, Dário?"
+        },
+        {
+          "som": "sting"
+        },
+        {
+          "fala": "dario",
+          "texto": "Desde que esses dois bateram as botas."
+        }
+      ],
+      "local": "escritorio",
+      "placa": "URGENTE",
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "panic"
+        },
+        {
+          "id": "ivo",
+          "pos": "R",
+          "pose": "point",
+          "expr": "suspicious"
+        }
+      ]
+    }
+  ]
+}

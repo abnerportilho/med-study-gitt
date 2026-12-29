@@ -1,0 +1,419 @@
+{
+  "n": 4,
+  "titulo": "FIRMA RECONHECIDA",
+  "proximo": "O JUIZ PEDE VISTA",
+  "cenas": [
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "beats": [
+        {
+          "fala": "ivo",
+          "texto": "Olha o protocolo grampeado aqui, cara!"
+        },
+        {
+          "fala": "dario",
+          "texto": "Eu ia ligar pros clientes."
+        },
+        {
+          "fala": "ivo",
+          "texto": "Em 98, Dário!"
+        },
+        {
+          "fala": "dario",
+          "texto": "Liguei. Os dois tinham falecido."
+        },
+        {
+          "fala": "ivo",
+          "texto": "Era serviço de óbito, meu anjo."
+        }
+      ],
+      "local": "escritorio",
+      "placa": "TERÇA • MÉIER",
+      "elenco": [
+        {
+          "id": "ivo",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "shock"
+        },
+        {
+          "id": "dario",
+          "pos": "R",
+          "pose": "face",
+          "expr": "deflated"
+        }
+      ]
+    },
+    {
+      "shot": "close",
+      "musica": "epic",
+      "beats": [
+        {
+          "narrador": "Sob três planos econômicos de poeira, dois originais."
+        },
+        {
+          "fala": "dario",
+          "texto": "Os irmãos me pagaram adiantado em vida."
+        },
+        {
+          "fala": "dario",
+          "texto": "Era pra entregar pras viúvas."
+        },
+        {
+          "som": "thud"
+        },
+        {
+          "fala": "dario",
+          "texto": "Ih, tem um cheque aqui. Será que compensa?"
+        }
+      ],
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "C",
+          "pose": "hold",
+          "expr": "suspicious"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "onibus",
+      "beats": [
+        {
+          "fala": "ivo",
+          "texto": "Tu vai entregar hoje."
+        },
+        {
+          "fala": "dario",
+          "texto": "Depois do jogo. Vou até dar desconto no atraso."
+        },
+        {
+          "fala": "ivo",
+          "texto": "Tu ia cobrar juros de morto?"
+        },
+        {
+          "fala": "dario",
+          "texto": "Pra ontem vai ter taxa."
+        },
+        {
+          "som": "scratch"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Pra ontem tu tá devendo uns trinta anos."
+        }
+      ],
+      "local": "onibus",
+      "placa": "RUMO A REALENGO",
+      "elenco": [
+        {
+          "id": "ivo",
+          "pos": "L",
+          "pose": "cross",
+          "expr": "angry"
+        },
+        {
+          "id": "dario",
+          "pos": "R",
+          "pose": "phone",
+          "expr": "sly"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "epic",
+      "beats": [
+        {
+          "fala": "dario",
+          "texto": "Primeiro o ponto da capitã."
+        },
+        {
+          "puf": "lourdes",
+          "acao": "aparece",
+          "palavra": "TUM!"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Cadê meus fregueses?"
+        },
+        {
+          "fala": "dario",
+          "texto": "Um de cada vez. Encosta a certidão aqui…"
+        },
+        {
+          "som": "charge"
+        },
+        {
+          "onomatopeia": "POF!"
+        },
+        {
+          "notificacao": [
+            "MESA 4",
+            "Primeiro irmão presente"
+          ],
+          "cor": "verde"
+        },
+        {
+          "som": "charge"
+        },
+        {
+          "onomatopeia": "PAF!"
+        },
+        {
+          "notificacao": [
+            "MESA 4",
+            "Segundo irmão presente"
+          ],
+          "cor": "verde"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Ih, brotaram em cima da mesa!"
+        }
+      ],
+      "local": "bar",
+      "placa": "10H • TRÊS ORIGINAIS",
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "L",
+          "pose": "give",
+          "expr": "strain"
+        },
+        {
+          "id": "lourdes",
+          "pos": "C",
+          "pose": "hips",
+          "expr": "happy"
+        },
+        {
+          "id": "ivo",
+          "pos": "R",
+          "pose": "point",
+          "expr": "normal"
+        }
+      ]
+    },
+    {
+      "shot": "split",
+      "musica": "funk",
+      "beats": [
+        {
+          "fala": "lourdes",
+          "texto": "Desce daí, cambada! Bora jogar!"
+        },
+        {
+          "fala": "ivo",
+          "texto": "Os dois tão de graxa até o cotovelo."
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Vieram direto da oficina, ué."
+        },
+        {
+          "fala": "ivo",
+          "texto": "No meu turno, assombração lava copo."
+        }
+      ],
+      "elenco": [
+        {
+          "id": "lourdes",
+          "pos": "L",
+          "pose": "point",
+          "expr": "smug"
+        },
+        {
+          "id": "ivo",
+          "pos": "R",
+          "pose": "cross",
+          "expr": "suspicious"
+        }
+      ]
+    },
+    {
+      "shot": "celular",
+      "musica": "none",
+      "beats": [
+        {
+          "som": "ping"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Qual foi, Lourdes? Sem o juiz daquela noite, nada feito."
+        },
+        {
+          "fala": "telefone",
+          "texto": "Tu marcou ponto com giz até no meu short."
+        }
+      ],
+      "tela": {
+        "tipo": "chat",
+        "de": "GRUPO DA MESA 4",
+        "texto": "Irmãos da Oficina enviaram um áudio"
+      }
+    },
+    {
+      "shot": "wide",
+      "musica": "novela",
+      "beats": [
+        {
+          "fala": "dario",
+          "texto": "Os caras tão aqui do lado mandando áudio?"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "É pra ficar registrado. Ficaram cabreiros comigo."
+        },
+        {
+          "fala": "ivo",
+          "texto": "Por quê?"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Choveu. Apagou o placar. Eu puxei de memória."
+        },
+        {
+          "fala": "ivo",
+          "texto": "E deu quanto?"
+        },
+        {
+          "fala": "lourdes",
+          "texto": "Duzentos a zero."
+        }
+      ],
+      "local": "bar",
+      "placa": "ÁUDIOS NA MESA",
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "suspicious"
+        },
+        {
+          "id": "lourdes",
+          "pos": "C",
+          "pose": "shrug",
+          "expr": "sly"
+        },
+        {
+          "id": "ivo",
+          "pos": "R",
+          "pose": "hold",
+          "expr": "angry"
+        }
+      ]
+    },
+    {
+      "shot": "fantasia",
+      "musica": "fantasia",
+      "beats": [
+        {
+          "narrador": "Nenhuma sepultura resistiria ao chamado do despachante."
+        },
+        {
+          "fala": "dario",
+          "texto": "Manda o nome do juiz. Vou puxar o óbito agora."
+        },
+        {
+          "som": "charge"
+        },
+        {
+          "falha": "dario"
+        },
+        {
+          "notificacao": [
+            "BUSCA SEM RESULTADO",
+            "Nenhum óbito registrado"
+          ],
+          "cor": "vermelho"
+        },
+        {
+          "fala": "dario",
+          "texto": "Ué. Cartório tá de greve?"
+        }
+      ],
+      "chuva": "confete",
+      "elenco": [
+        {
+          "id": "dario",
+          "pos": "C",
+          "pose": "up",
+          "expr": "smug"
+        }
+      ]
+    },
+    {
+      "shot": "celular",
+      "musica": "novela",
+      "beats": [
+        {
+          "som": "ring"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Tô vivo, ô urubu! Para de ligar pra minha mulher!"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Amanhã apito por vídeo. Manda a aposta assinada."
+        }
+      ],
+      "tela": {
+        "tipo": "chat",
+        "de": "JUIZ DA PARTIDA",
+        "texto": "Mensagem de voz • agora"
+      }
+    },
+    {
+      "shot": "wide",
+      "musica": "sad",
+      "beats": [
+        {
+          "fala": "lourdes",
+          "texto": "Tá aqui no guardanapo. Cuidado que tá meio engordurado."
+        },
+        {
+          "fala": "ivo",
+          "texto": "Pera. Isso escrito aqui é um B ou um L?"
+        },
+        {
+          "fala": "dario",
+          "texto": "Qual a diferença?"
+        },
+        {
+          "som": "sting"
+        },
+        {
+          "fala": "ivo",
+          "texto": "A diferença é se a gente perde o emprego ou a casa."
+        }
+      ],
+      "local": "bar",
+      "placa": "15H59",
+      "elenco": [
+        {
+          "id": "lourdes",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "suspicious"
+        },
+        {
+          "id": "dario",
+          "pos": "C",
+          "pose": "face",
+          "expr": "panic"
+        },
+        {
+          "id": "ivo",
+          "pos": "R",
+          "pose": "phone",
+          "expr": "shock"
+        }
+      ]
+    }
+  ]
+}

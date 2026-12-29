@@ -1,0 +1,376 @@
+{
+  "n": 3,
+  "titulo": "BIS NO PONTO",
+  "proximo": "TAXA DE ABORRECIMENTO",
+  "cenas": [
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "rute",
+          "pos": "L",
+          "pose": "hips",
+          "expr": "angry"
+        },
+        {
+          "id": "nando",
+          "pos": "C",
+          "pose": "give",
+          "expr": "smug"
+        },
+        {
+          "id": "jo",
+          "pos": "R",
+          "pose": "face",
+          "expr": "sad"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "rute",
+          "texto": "Técnica de som, seu Nando. Eu plugo o piano."
+        },
+        {
+          "fala": "nando",
+          "texto": "Então pluga, ué."
+        },
+        {
+          "fala": "rute",
+          "texto": "É acústico, abençoado!"
+        },
+        {
+          "fala": "jo",
+          "texto": "Pai, devolve a grana dessa galera."
+        }
+      ],
+      "local": "rua",
+      "placa": "RUTE AO VIVO"
+    },
+    {
+      "shot": "close",
+      "musica": "epic",
+      "elenco": [
+        {
+          "id": "rute",
+          "pos": "C",
+          "pose": "hold",
+          "expr": "sly"
+        }
+      ],
+      "beats": [
+        {
+          "som": "bulb"
+        },
+        {
+          "fala": "rute",
+          "texto": "Pera. O busão freia em mi bemol."
+        },
+        {
+          "fala": "rute",
+          "texto": "Jô, bate naquela tecla preta quando ele parar."
+        },
+        {
+          "fala": "rute",
+          "texto": "Vou gravar um loop maneiro."
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "onibus",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "L",
+          "pose": "point",
+          "expr": "happy"
+        },
+        {
+          "id": "nando",
+          "pos": "R",
+          "pose": "hold",
+          "expr": "shock"
+        }
+      ],
+      "beats": [
+        {
+          "narrador": "Da janela, o maestro aguarda sua deixa."
+        },
+        {
+          "fala": "nando",
+          "texto": "Agora?"
+        },
+        {
+          "fala": "jo",
+          "texto": "Agora! Puxa a cordinha!"
+        },
+        {
+          "som": "ping"
+        },
+        {
+          "onomatopeia": "DING!"
+        },
+        {
+          "fala": "nando",
+          "texto": "Ih, vou ter que descer."
+        }
+      ],
+      "local": "onibus"
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "rute",
+          "pos": "L",
+          "pose": "up",
+          "expr": "happy"
+        },
+        {
+          "id": "jo",
+          "pos": "C",
+          "pose": "hold",
+          "expr": "happy"
+        },
+        {
+          "id": "nando",
+          "pos": "R",
+          "pose": "phone",
+          "expr": "starry"
+        }
+      ],
+      "beats": [
+        {
+          "onomatopeia": "TUM TCHÁ!"
+        },
+        {
+          "fala": "rute",
+          "texto": "Solta o grave da descarga de ar!"
+        },
+        {
+          "fala": "jo",
+          "texto": "Aí, ó! O motorista pediu bis!"
+        },
+        {
+          "fala": "nando",
+          "texto": "Quarenta pagantes! Deu os quatrocentos!"
+        },
+        {
+          "som": "pix"
+        },
+        {
+          "notificacao": [
+            "GUINCHO",
+            "Pago • R$ 400"
+          ],
+          "cor": "verde"
+        },
+        {
+          "fala": "rute",
+          "texto": "E o maestro lá no ponto seguinte, ó."
+        }
+      ],
+      "local": "praca",
+      "placa": "BIS NO PONTO"
+    },
+    {
+      "shot": "wide",
+      "musica": "epic",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "L",
+          "pose": "strain",
+          "expr": "strain"
+        },
+        {
+          "id": "nando",
+          "pos": "R",
+          "pose": "phone",
+          "expr": "happy"
+        }
+      ],
+      "beats": [
+        {
+          "narrador": "Um guincho vence a gravidade. Jô testa a unha."
+        },
+        {
+          "falha": "jo"
+        },
+        {
+          "fala": "jo",
+          "texto": "Ai! Quebrei até o gel."
+        },
+        {
+          "fala": "telefone",
+          "texto": "Piano entregue. Mandei as duas metades."
+        },
+        {
+          "som": "pix"
+        },
+        {
+          "fala": "nando",
+          "texto": "Mil e quinhentos pra cada. Brabo!"
+        }
+      ],
+      "local": "rua",
+      "placa": "ENTREGA"
+    },
+    {
+      "shot": "fantasia",
+      "musica": "fantasia",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "L",
+          "pose": "up",
+          "expr": "smug"
+        },
+        {
+          "id": "nando",
+          "pos": "R",
+          "pose": "up2",
+          "expr": "starry"
+        }
+      ],
+      "beats": [
+        {
+          "narrador": "Na cabeça de Nando, nasce um império."
+        },
+        {
+          "puf": "jo",
+          "acao": "aparece",
+          "palavra": "TCHUM!"
+        },
+        {
+          "onomatopeia": "VRÁ!"
+        },
+        {
+          "fala": "nando",
+          "texto": "Imagina ela bolada um mês, filha."
+        },
+        {
+          "fala": "nando",
+          "texto": "A gente muda o Pão de Açúcar de bairro!"
+        },
+        {
+          "fala": "jo",
+          "texto": "E tu vende o bondinho separado, né?"
+        }
+      ],
+      "chuva": "dinheiro"
+    },
+    {
+      "shot": "wide",
+      "musica": "novela",
+      "elenco": [
+        {
+          "id": "jo",
+          "pos": "L",
+          "pose": "give",
+          "expr": "sad"
+        },
+        {
+          "id": "rute",
+          "pos": "R",
+          "pose": "cross",
+          "expr": "suspicious"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "jo",
+          "texto": "Pai tá viajando. Cortei logo."
+        },
+        {
+          "fala": "rute",
+          "texto": "Se tu precisar de força, tu vai arrumar treta comigo?"
+        },
+        {
+          "fala": "jo",
+          "texto": "Papo reto? Eu morro de medo de tu meter o pé."
+        },
+        {
+          "fala": "jo",
+          "texto": "Se a gente terminar, até o poder acaba."
+        },
+        {
+          "fala": "rute",
+          "texto": "E se pagarem bem?"
+        },
+        {
+          "fala": "jo",
+          "texto": "Nunca vou comprar briga por dinheiro. Te prometo."
+        }
+      ],
+      "local": "laje"
+    },
+    {
+      "shot": "celular",
+      "musica": "none",
+      "elenco": [],
+      "beats": [
+        {
+          "som": "ping"
+        },
+        {
+          "notificacao": [
+            "ADICIONAL DE 10%",
+            "Irritação da nora • R$ 200"
+          ],
+          "cor": "vermelho"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Esse PDF foi pro grupo da família? Ih, rapaz."
+        }
+      ],
+      "tela": {
+        "tipo": "chat",
+        "de": "FREITAS",
+        "texto": "Orçamento • frete R$ 2.000"
+      }
+    },
+    {
+      "shot": "split",
+      "musica": "novela",
+      "elenco": [
+        {
+          "id": "rute",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "sly"
+        },
+        {
+          "id": "jo",
+          "pos": "R",
+          "pose": "face",
+          "expr": "panic"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "rute",
+          "texto": "Jô, olha a última linha."
+        },
+        {
+          "fala": "jo",
+          "texto": "Pelo amor de Deus, não compra essa briga."
+        },
+        {
+          "fala": "rute",
+          "texto": "Comprar? Eu quero é receber."
+        },
+        {
+          "som": "sting"
+        },
+        {
+          "fala": "rute",
+          "texto": "Manda o CNPJ do teu pai."
+        }
+      ]
+    }
+  ]
+}

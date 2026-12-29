@@ -1,0 +1,520 @@
+{
+  "n": 5,
+  "titulo": "HORA DO RUSH",
+  "proximo": "VINTE MINUTOS DE FAMA",
+  "cenas": [
+    {
+      "shot": "wide",
+      "musica": "onibus",
+      "elenco": [
+        {
+          "id": "cida",
+          "pos": "L",
+          "pose": "phone",
+          "expr": "smug"
+        },
+        {
+          "id": "beto",
+          "pos": "R",
+          "pose": "hold",
+          "expr": "suspicious"
+        }
+      ],
+      "beats": [
+        {
+          "narrador": "Quinta-feira. Cinco clientes querem ensaiar um pedido de aumento."
+        },
+        {
+          "fala": "cida",
+          "texto": "Um por minuto. Se o chefe negar, eu volto. Olho na hora marcada!"
+        },
+        {
+          "fala": "beto",
+          "texto": "Cento e vinte por tentativa? Tá salgado."
+        },
+        {
+          "fala": "cida",
+          "texto": "Inclui consultoria. Primeira dica, nunca chama o chefe de paizão."
+        },
+        {
+          "som": "pix"
+        },
+        {
+          "notificacao": [
+            "5 RESERVAS PAGAS",
+            "R$ 600 • Saldo R$ 1.050"
+          ],
+          "cor": "verde"
+        }
+      ],
+      "local": "onibus",
+      "placa": "EXPRESSO DO ARREPENDIMENTO"
+    },
+    {
+      "shot": "close",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "cida",
+          "pos": "C",
+          "pose": "phone",
+          "expr": "happy"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "cida",
+          "texto": "Já passei dos mil. Vou até sentada!"
+        },
+        {
+          "som": "thud"
+        },
+        {
+          "onomatopeia": "TUM!"
+        },
+        {
+          "muda": "cida",
+          "pose": "up",
+          "expr": "shock"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Paizão, quebra essa pra mim?"
+        },
+        {
+          "som": "lock"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Ele cortou meu sábado de folga. Puxa!"
+        },
+        {
+          "fala": "cida",
+          "texto": "Anota aí, Beto. Primeiro pulo."
+        },
+        {
+          "som": "charge"
+        },
+        {
+          "puf": "cida",
+          "acao": "some",
+          "palavra": "TIC!"
+        },
+        {
+          "puf": "cida",
+          "acao": "aparece",
+          "palavra": "CAT!"
+        },
+        {
+          "onomatopeia": "VUPT!"
+        },
+        {
+          "notificacao": [
+            "1ª VOLTA",
+            "Saldo R$ 1.040"
+          ],
+          "cor": "vermelho"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "onibus",
+      "elenco": [
+        {
+          "id": "beto",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "normal"
+        },
+        {
+          "id": "cida",
+          "pos": "R",
+          "pose": "phone",
+          "expr": "panic"
+        }
+      ],
+      "beats": [
+        {
+          "som": "thud"
+        },
+        {
+          "onomatopeia": "TUM!"
+        },
+        {
+          "fala": "beto",
+          "texto": "Anota a hora desse quebra-mola."
+        },
+        {
+          "fala": "cida",
+          "texto": "Segundo pulo. Próximo!"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Ofereci vestir a camisa. Descontaram o uniforme."
+        },
+        {
+          "fala": "cida",
+          "texto": "Mete uma polo tua amanhã."
+        },
+        {
+          "som": "charge"
+        },
+        {
+          "puf": "cida",
+          "acao": "some",
+          "palavra": "TIC!"
+        },
+        {
+          "puf": "cida",
+          "acao": "aparece",
+          "palavra": "CAT!"
+        },
+        {
+          "onomatopeia": "VUPT!"
+        },
+        {
+          "notificacao": [
+            "2ª VOLTA",
+            "Saldo R$ 1.030"
+          ],
+          "cor": "vermelho"
+        }
+      ],
+      "local": "onibus"
+    },
+    {
+      "shot": "wide",
+      "musica": "onibus",
+      "elenco": [
+        {
+          "id": "beto",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "normal"
+        },
+        {
+          "id": "cida",
+          "pos": "R",
+          "pose": "phone",
+          "expr": "deflated"
+        }
+      ],
+      "beats": [
+        {
+          "som": "thud"
+        },
+        {
+          "onomatopeia": "TUM!"
+        },
+        {
+          "fala": "beto",
+          "texto": "Anota a hora desse quebra-mola."
+        },
+        {
+          "fala": "cida",
+          "texto": "Terceiro. Já sei até onde o biscoito vai cair."
+        },
+        {
+          "som": "hit"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Pedi participação nos lucros. Ganhei a senha do prejuízo."
+        },
+        {
+          "fala": "cida",
+          "texto": "Sai desse MEI, garoto!"
+        },
+        {
+          "som": "charge"
+        },
+        {
+          "puf": "cida",
+          "acao": "some",
+          "palavra": "TIC!"
+        },
+        {
+          "puf": "cida",
+          "acao": "aparece",
+          "palavra": "CAT!"
+        },
+        {
+          "onomatopeia": "VUPT!"
+        },
+        {
+          "notificacao": [
+            "3ª VOLTA",
+            "Saldo R$ 1.020"
+          ],
+          "cor": "vermelho"
+        }
+      ],
+      "local": "onibus"
+    },
+    {
+      "shot": "wide",
+      "musica": "onibus",
+      "elenco": [
+        {
+          "id": "beto",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "normal"
+        },
+        {
+          "id": "cida",
+          "pos": "R",
+          "pose": "phone",
+          "expr": "angry"
+        }
+      ],
+      "beats": [
+        {
+          "som": "thud"
+        },
+        {
+          "onomatopeia": "TUM!"
+        },
+        {
+          "fala": "beto",
+          "texto": "Anota a hora desse quebra-mola."
+        },
+        {
+          "fala": "cida",
+          "texto": "Quatro! Motorista, dá uma moral pra minha coluna!"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Pedi vale-transporte. Ele mandou eu vir correndo."
+        },
+        {
+          "fala": "cida",
+          "texto": "Corre pro sindicato, parça!"
+        },
+        {
+          "som": "charge"
+        },
+        {
+          "puf": "cida",
+          "acao": "some",
+          "palavra": "TIC!"
+        },
+        {
+          "puf": "cida",
+          "acao": "aparece",
+          "palavra": "CAT!"
+        },
+        {
+          "onomatopeia": "VUPT!"
+        },
+        {
+          "notificacao": [
+            "4ª VOLTA",
+            "Saldo R$ 1.010"
+          ],
+          "cor": "vermelho"
+        }
+      ],
+      "local": "onibus"
+    },
+    {
+      "shot": "wide",
+      "musica": "onibus",
+      "elenco": [
+        {
+          "id": "beto",
+          "pos": "L",
+          "pose": "hold",
+          "expr": "normal"
+        },
+        {
+          "id": "cida",
+          "pos": "R",
+          "pose": "phone",
+          "expr": "strain"
+        }
+      ],
+      "beats": [
+        {
+          "som": "thud"
+        },
+        {
+          "onomatopeia": "TUM!"
+        },
+        {
+          "fala": "beto",
+          "texto": "Anota a hora desse quebra-mola."
+        },
+        {
+          "fala": "cida",
+          "texto": "Cinco! Tu aí, fala logo!"
+        },
+        {
+          "fala": "telefone",
+          "texto": "Consegui aumento!"
+        },
+        {
+          "fala": "cida",
+          "texto": "Graças a Deus!"
+        },
+        {
+          "fala": "telefone",
+          "texto": "De função, cria. Volta!"
+        },
+        {
+          "falha": "cida"
+        },
+        {
+          "notificacao": [
+            "SEM FRAÇÃO",
+            "30 segundos indisponíveis"
+          ],
+          "cor": "vermelho"
+        },
+        {
+          "fala": "cida",
+          "texto": "Lá se vai meu pastel."
+        },
+        {
+          "som": "charge"
+        },
+        {
+          "puf": "cida",
+          "acao": "some",
+          "palavra": "TIC!"
+        },
+        {
+          "puf": "cida",
+          "acao": "aparece",
+          "palavra": "CAT!"
+        },
+        {
+          "onomatopeia": "VUPT!"
+        },
+        {
+          "notificacao": [
+            "5ª VOLTA",
+            "Saldo R$ 1.000"
+          ],
+          "cor": "vermelho"
+        }
+      ],
+      "local": "onibus"
+    },
+    {
+      "shot": "split",
+      "musica": "none",
+      "elenco": [
+        {
+          "id": "cida",
+          "pos": "L",
+          "pose": "kneel",
+          "expr": "panic"
+        },
+        {
+          "id": "beto",
+          "pos": "R",
+          "pose": "hold",
+          "expr": "normal"
+        }
+      ],
+      "beats": [
+        {
+          "fala": "cida",
+          "texto": "Agora agacha, Beto!"
+        },
+        {
+          "som": "thud"
+        },
+        {
+          "onomatopeia": "TUM!"
+        },
+        {
+          "fala": "beto",
+          "texto": "Anota a hora desse quebra-mola."
+        },
+        {
+          "fala": "cida",
+          "texto": "SEIS! O motorista passou seis vezes no mesmo!"
+        },
+        {
+          "fala": "beto",
+          "texto": "Tá doida? Foi uma só."
+        },
+        {
+          "fala": "cida",
+          "texto": "Então por que eu tô com seis sustos e um biscoito no sutiã?"
+        },
+        {
+          "som": "rimshot"
+        }
+      ]
+    },
+    {
+      "shot": "wide",
+      "musica": "funk",
+      "elenco": [
+        {
+          "id": "cida",
+          "pos": "L",
+          "pose": "up2",
+          "expr": "happy"
+        },
+        {
+          "id": "beto",
+          "pos": "R",
+          "pose": "point",
+          "expr": "smug"
+        }
+      ],
+      "beats": [
+        {
+          "som": "door"
+        },
+        {
+          "fala": "cida",
+          "texto": "Mil certinho! Amanhã eu viro dona!"
+        },
+        {
+          "fala": "beto",
+          "texto": "Vou na frente. Tenho um corre na chapa da Neide."
+        },
+        {
+          "fala": "cida",
+          "texto": "Vai entregar o quê?"
+        },
+        {
+          "fala": "beto",
+          "texto": "Conteúdo, irmã. Conteúdo."
+        },
+        {
+          "som": "whoosh"
+        }
+      ],
+      "local": "rua"
+    },
+    {
+      "shot": "celular",
+      "musica": "novela",
+      "elenco": [],
+      "beats": [
+        {
+          "som": "ring"
+        },
+        {
+          "fala": "telefone",
+          "texto": "E se a Neide perguntar, eu nunca vi esse sachê."
+        },
+        {
+          "som": "sting"
+        }
+      ],
+      "tela": {
+        "tipo": "chat",
+        "de": "BETO • 19 min depois",
+        "texto": "Mana, apaga os últimos VINTE MINUTOS. Na moral."
+      }
+    }
+  ]
+}
